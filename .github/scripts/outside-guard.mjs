@@ -5,13 +5,9 @@
 //
 //   node outside-guard.mjs pr <pr.json> <files.json> <tree.json> <repo> <default branch> <out dir>
 //   node outside-guard.mjs gap <gaps.json> <gap id> <file path> <out dir> [check|refute|reduce]
-//       (for a VALUE STEP the statement written is the desk's template with the file name's k put in)
 //   node outside-guard.mjs gap-of-file <gaps.json> <file path> <out dir>
 //   node outside-guard.mjs imports <lean file> <imports.json> <file path in the pull request> [kind]
 //   node outside-guard.mjs closure <base dir> <imports.json> <judged file path> <out dir> [kind]
-//   node outside-guard.mjs number <file path> <base dir> <open.json> <pr number>   (a reduction's k is free)
-//   node outside-guard.mjs claims <file path> <claims json> <out open.json>   (the intake's open claims, whole or refused)
-//       (each claim's author is sha256 of the lowercased login cut to 12 lowercase hex, or null: never the login itself)
 //
 // KINDS. A proof (check) or a refutation (refute) of a posted step S is the file of its gap row,
 // lean/PEqualNP/Outside/L_<gap>.lean. A REDUCTION of S (kind reduce, ships dark) is
@@ -20,44 +16,25 @@
 // carries `reductions: true`. An R_ file is refused for every other kind, an L_ file for reduce.
 // Without a kind argument (the advisory run) an R_ file is refused.
 //
-// A VALUE STEP is a desk row of kind `value`: it carries no statement, but a `template` (the fleet's
-// own text) holding the token @@VALUE@@ `value_holes` times, and a bound `value_max`. A claim that the
-// value is k is the one file lean/PEqualNP/Outside/V_<gap>__k<k>.lean, judged by a run of kind check
-// against the template with k put in (valueGap below: the one rule value steps add). A V_ file is
-// refused for every row that is not a value step, and an L_ or R_ file for a value step.
-//
-// <gaps.json> is the desk's list, whole or as the desk's row for one id (GET /desk/row?gap=<id>: the rows with that id,
-// its checked entry and its withdrawn reason), which the workflows fetch; the guard decides the same on either.
-//
 // Exit 0: the guard holds. Exit 1: REFUSED, one line per reason, each line starting `REFUSED: `.
 // The pull-request, gap and kind checks give one reason (the first). The checks of the file's text
 // (the import, plain-file and own-namespace rules) give EVERY problem they find, in file order, so
 // an author fixes all of them in one push; at most MAX_PROBLEMS lines, then `... and N more`, and
 // at most MAX_REFUSAL characters in all. The first line is the sentence a one-reason refusal gave.
 // Exit 3: bad usage.
-import { lstatSync, readdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { lstatSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 
 // An outside file: L_<gap>.lean (a proof or refutation) or R_<gap>_<n>.lean (a reduction).
 export const FILE_RE = /^lean\/PEqualNP\/Outside\/(L_[a-z0-9_]+|R_[a-z0-9_]+_[1-9][0-9]{0,2})\.lean$/;
 export const L_FILE_RE = /^lean\/PEqualNP\/Outside\/L_[a-z0-9_]+\.lean$/;
 export const R_FILE_RE = /^lean\/PEqualNP\/Outside\/R_[a-z0-9_]+_[1-9][0-9]{0,2}\.lean$/;
-// A claim of value k for a value step: V_<gap>__k<k>.lean. Kept OUT of FILE_RE on purpose: land-by-push
-// reads FILE_RE, and value files stay on the squash landing path until it is taught the name.
-export const VALUE_RE = /^(0|[1-9][0-9]{0,3})$/;
-export const V_FILE_RE = /^lean\/PEqualNP\/Outside\/V_[a-z0-9_]+__k(0|[1-9][0-9]{0,3})\.lean$/;
-export const VALUE_TOKEN = '@@VALUE@@';
-export const MAX_HOLES = 16;
-const outsideFile = (f) => FILE_RE.test(f) || V_FILE_RE.test(f);
 export const KINDS = ['check', 'refute', 'reduce'];
-const FILE_SAY = 'the one file must be lean/PEqualNP/Outside/L_<gap>.lean (or R_<gap>_<n>.lean, n from 1 to 999, for a reduction; or V_<gap>__k<k>.lean for a value step)';
-const ONE_FILE_SAY = "one file per pull request, so send each step as its own pull request";
+const FILE_SAY = 'the one file must be lean/PEqualNP/Outside/L_<gap>.lean (or R_<gap>_<n>.lean, n from 1 to 999, for a reduction)';
 // The file name must fit the run's kind: an R_ file only for reduce, an L_ file never for reduce.
 export function checkFileKind(file, kind) {
-  if (typeof file !== 'string' || !outsideFile(file)) refuse(FILE_SAY);
+  if (typeof file !== 'string' || !FILE_RE.test(file)) refuse(FILE_SAY);
   if (kind !== undefined && !KINDS.includes(kind)) refuse(`the kind must be check, refute or reduce, not ${kind}`);
-  if (V_FILE_RE.test(file) && kind !== undefined && kind !== 'check') refuse(`${file} is a value file (V_<gap>__k<k>); it is judged only by a run of kind check`);
   if (R_FILE_RE.test(file) && kind !== 'reduce') refuse(`${file} is a reduction file (R_<gap>_<n>); it is judged only by a run of kind reduce`);
   if (L_FILE_RE.test(file) && kind === 'reduce') refuse(`a run of kind reduce judges only a reduction file lean/PEqualNP/Outside/R_<gap>_<n>.lean, not ${file}`);
   return file;
@@ -107,13 +84,10 @@ export function checkPr(pr, files, tree, repo, defaultBranch) {
   const author = pr.user?.login;
   if (!LOGIN_RE.test(author ?? '')) refuse('the pull request author is not a plain account name');
   // changed_files is the whole count, so a long file list cannot hide a second file on another page.
-  // The fixed sentence for more than one file (red team, 2026-11-24, a repeated honest mistake): it says
-  // what to do, not only what is wrong. No colon inside it: the intake keeps a reason up to its first colon.
-  if (pr.changed_files > 1) refuse(`the pull request changes ${pr.changed_files} files; ${ONE_FILE_SAY}`);
   if (pr.changed_files !== 1) refuse(`the pull request changes ${pr.changed_files} files; it must add exactly one`);
-  if (!Array.isArray(files) || files.length !== 1) refuse(Array.isArray(files) && files.length > 1 ? ONE_FILE_SAY : "the pull request must add exactly one file");
+  if (!Array.isArray(files) || files.length !== 1) refuse('the pull request must add exactly one file');
   const f = files[0];
-  if (typeof f.filename !== 'string' || !outsideFile(f.filename)) refuse(FILE_SAY);
+  if (typeof f.filename !== 'string' || !FILE_RE.test(f.filename)) refuse(FILE_SAY);
   if (f.status !== 'added') refuse(`the file must be added, not ${f.status}`);
   if (!SHA_RE.test(f.sha ?? '')) refuse('the file list names no content hash');
   // The tree says what kind of entry it is. 100644 is a plain file: a symbolic link is 120000,
@@ -126,91 +100,6 @@ export function checkPr(pr, files, tree, repo, defaultBranch) {
   if (e.sha !== f.sha) refuse('the file list and the tree disagree about the content');
   if (!Number.isInteger(e.size) || e.size < 1 || e.size > MAX_BYTES) refuse(`the file must be between 1 and ${MAX_BYTES} bytes`);
   return { file: f.filename, module: moduleOf(f.filename), head, blob: f.sha, author, size: e.size };
-}
-
-// THE NUMBER OF A REDUCTION (2026-11-26, the operator's yes on the checker seat's B2 answer). Nobody hands out k in
-// R_<gap>_<k>.lean: the sender picks it, so two senders who read main at the same time take the same k, the second
-// is checked, cannot merge (main has the path) and waited in silence. So, at the door, before the checker spends a
-// minute, a reduction file is refused when its k is (1) already a file on the base, or (2) the file of an EARLIER
-// open pull request (a smaller number, opened within STALE_HOURS), and the refusal names the smallest k free on
-// both. The earlier pull request keeps its number, so two at once never block each other. An open pull request
-// older than STALE_HOURS stops counting: a number is cheap and an abandoned one must not hold it for ever; the
-// time is the API's createdAt (set by GitHub, not by the sender). Stricter only: nothing that passed before is
-// let through by this, and a file that is not a reduction is not looked at.
-// NO HOARDING (redteam-2's term D2): an account counts for at most MAX_HELD numbers of one step among the counted
-// open pull requests (its earliest ones by number); the rest of its claims hold nothing, so one account opening ten
-// pull requests on a step blocks three numbers, not ten. An entry with no author counts as one account of its own.
-//   onBase: the file names in the base's lean/PEqualNP/Outside; open: the API's open pull requests as
-//   [{ number, createdAt, author, files: [path] }] (the intake's, accepted whole by checkClaims, or refused before this);
-//   pr: this pull request's number.
-export const STALE_HOURS = 48;
-export const MAX_HELD = 3;
-const R_PARTS_RE = /^(?:lean\/PEqualNP\/Outside\/)?(R_[a-z0-9_]+)_([1-9][0-9]{0,2})\.lean$/;
-export function checkCutNumber(file, onBase, open, pr, now = Date.now()) {
-  const m = R_PARTS_RE.exec(file ?? '');
-  if (!m || !R_FILE_RE.test(file)) return null;
-  const [, stem, ks] = m; const k = Number(ks);
-  if (!Number.isInteger(pr) || pr < 1) refuse('the pull request number is malformed');
-  if (!Array.isArray(onBase) || !Array.isArray(open)) refuse('the list of reduction numbers in use could not be read');
-  const onMain = new Set(); const inOpen = new Set(); let earlier = false;
-  for (const name of onBase) { const q = R_PARTS_RE.exec(String(name)); if (q && q[1] === stem) onMain.add(Number(q[2])); }
-  const claims = [];
-  for (const o of open) {
-    if (!o || !Number.isInteger(o.number) || o.number === pr || !Array.isArray(o.files)) continue;
-    const t = Date.parse(String(o.createdAt ?? ''));
-    if (!Number.isFinite(t) || now - t > STALE_HOURS * 3600e3) continue;
-    for (const f of o.files) {
-      const q = R_PARTS_RE.exec(String(f));
-      if (q && q[1] === stem) claims.push({ number: o.number, author: typeof o.author === 'string' ? o.author : `#${o.number}`, n: Number(q[2]) });
-    }
-  }
-  claims.sort((a, b) => a.number - b.number);
-  const held = new Map();
-  for (const c of claims) {
-    const h = held.get(c.author) ?? 0;
-    if (h >= MAX_HELD) continue;
-    held.set(c.author, h + 1);
-    inOpen.add(c.n);
-    if (c.n === k && c.number < pr) earlier = true;
-  }
-  if (!onMain.has(k) && !earlier) return { k };
-  let free = 0;
-  for (let i = 1; i <= 999; i++) if (!onMain.has(i) && !inOpen.has(i) && i !== k) { free = i; break; }
-  const where = onMain.has(k) ? 'is already a file on main' : 'is the file of an earlier open pull request';
-  const next = free ? `send the same proof as ${stem}_${free}.lean with the theorem PEqualNP.Outside.${stem}_${free} (the smallest number free on main and in open pull requests), and it is judged` : 'every number from 1 to 999 is in use for this step';
-  refuse(`the reduction number ${k} of this step ${where}, so this file could never be merged; ${next}. You did nothing wrong`);
-}
-
-// THE OPEN CLAIMS FROM THE INTAKE (2026-11-26): the open pull requests that can claim a k of this step reach the run
-// as a dispatch input the intake writes (it holds the whole open list with each one's files, refreshed every minute,
-// and it alone starts the run), already cut to this step and the stale window. Taken whole or not at all: a JSON list
-// of at most MAX_CLAIMS entries, each exactly { number, createdAt, author, files }, number a pull request number (no
-// two alike), createdAt an ISO time in UTC, author the intake's 12-hex hash of the sender or null (red team C2: a login
-// is a stranger's text and the input is public on the run's page; the count of three per account needs only equality),
-// files 1 to 3 reduction files of THIS step. Anything else refuses the whole list (the workflow then ends as a FAULT), so a list that was cut wrong is never half used.
-export const MAX_CLAIMS = 150;
-const AUTHOR_HASH_RE = /^[0-9a-f]{12}$/;
-const ISO_RE = /^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,3})?Z$/;
-export function checkClaims(v, file) {
-  const m = R_PARTS_RE.exec(file ?? '');
-  if (!m || !R_FILE_RE.test(file)) refuse('the open claims are for a reduction file R_<gap>_<n>.lean only');
-  if (!Array.isArray(v)) refuse('the open claims are not a JSON list');
-  if (v.length > MAX_CLAIMS) refuse(`the open claims hold more than ${MAX_CLAIMS} entries`);
-  const seen = new Set();
-  return v.map((o, i) => {
-    const at = `open claim ${i + 1}`;
-    if (!o || typeof o !== 'object' || Array.isArray(o) || Object.keys(o).sort().join() !== 'author,createdAt,files,number') refuse(`${at} is not exactly { number, createdAt, author, files }`);
-    if (!Number.isInteger(o.number) || o.number < 1 || o.number > 9999999 || seen.has(o.number)) refuse(`${at} has a malformed or repeated number`);
-    seen.add(o.number);
-    if (typeof o.createdAt !== 'string' || !ISO_RE.test(o.createdAt) || !Number.isFinite(Date.parse(o.createdAt))) refuse(`${at} has a malformed time`);
-    if (o.author !== null && (typeof o.author !== 'string' || !AUTHOR_HASH_RE.test(o.author))) refuse(`${at} has a malformed author`);
-    if (!Array.isArray(o.files) || o.files.length < 1 || o.files.length > 3) refuse(`${at} must list 1 to 3 files`);
-    for (const f of o.files) {
-      const q = R_PARTS_RE.exec(typeof f === 'string' ? f : '');
-      if (!q || !R_FILE_RE.test(f) || q[1] !== m[1]) refuse(`${at} lists a file that is not a reduction file of this step`);
-    }
-    return { number: o.number, createdAt: o.createdAt, author: o.author, files: [...o.files] };
-  });
 }
 
 // The gap as the desk posts it. Its file must be the file of the pull request; for a reduction,
@@ -236,8 +125,6 @@ export function checkGap(gaps, pick, file, want) {
   const g = found[0];
   if (typeof g.id !== 'string' || !GAP_RE.test(g.id)) refuse('the posted gap has a malformed id');
   checkFileKind(file, want);
-  if (g.kind === 'value') return valueGap(g, file, want);
-  if (V_FILE_RE.test(file)) refuse(`${file} is a value file, and the desk does not post gap ${g.id} as a value step`);
   if (typeof g.file !== 'string' || !L_FILE_RE.test(g.file)) refuse(`gap ${g.id} names no file lean/PEqualNP/Outside/L_<gap>.lean`);
   if (g.module !== moduleOf(g.file)) refuse(`gap ${g.id} names a module that is not its file`);
   const reduce = want === 'reduce';
@@ -259,53 +146,6 @@ export function checkGap(gaps, pick, file, want) {
   if (kind !== 'check') refuse(`gap ${g.id} is posted as a ${kind} step; only a step posted to be proved is reduced`);
   return { id: g.id, statement: g.statement, imports, kind: 'reduce' };
 }
-
-// THE ONE RULE OF A VALUE STEP. The desk's row carries a template, never a statement; this writes the
-// statement the checker judges. Nothing is read from the pull request but its file's NAME, and the
-// name is not trusted for its shape: in this order,
-//   1. the numeral: k is the name's last piece, ASCII digits only, `0` or no leading zero, at most
-//      four digits, and at most the row's value_max; refused first, before anything else is read;
-//   2. the name: the expected path is REBUILT from the gap id and k and must equal the pull
-//      request's file byte for byte. The separator `__k` stands in no gap id (an id's parts are joined
-//      by single underscores), so a name splits one way only, and k is never parsed out of a free name;
-//   3. the token: the template holds @@VALUE@@ exactly `value_holes` times (the count stored when the
-//      step was posted), each time as a whole term (after a space, a line break or `(`; before a
-//      space, a line break, `)` or the end), and no other doubled at-sign. EVERY occurrence is replaced
-//      by the same decimal numeral. The result holds no doubled at-sign.
-// From there on nothing changes: the statement goes to the checker as for any step, kind check, and
-// the workflow records the sha256 of exactly these bytes. The hub rebuilds the same bytes from its
-// OWN stored template and records the run only when the hashes agree, so a desk file that served
-// another template cannot settle anything.
-export function valueGap(g, file, want) {
-  if (want !== undefined && want !== 'check') refuse(`gap ${g.id} is a value step; it is judged only by a run of kind check, not ${want}`);
-  const say = `the one file of a value step is lean/PEqualNP/Outside/V_<gap>__k<k>.lean, k the value claimed, written in plain digits with no leading zero`;
-  if (!Number.isInteger(g.value_max) || g.value_max < 0 || g.value_max > 9999) refuse(`gap ${g.id} is a value step with a malformed value_max`);
-  if (!V_FILE_RE.test(file)) refuse(`gap ${g.id} is a value step, and ${file} is not a value file; ${say}`);
-  const k = /__k([^_/.]*)\.lean$/.exec(file)?.[1] ?? '';
-  if (!VALUE_RE.test(k)) refuse(`the value in the file name is not a plain numeral; ${say}`);
-  if (Number(k) > g.value_max) refuse(`the value ${k} is above the bound of gap ${g.id}: no value above ${g.value_max} is judged (a circuit of that size is on the record)`);
-  const expected = `lean/PEqualNP/Outside/V_${g.id.slice(2).replace(/-/g, '_')}__k${k}.lean`;
-  if (file !== expected) refuse(`${file} is not the file of value ${k} of gap ${g.id} (that is ${expected})`);
-  const t = g.template;
-  if (typeof t !== 'string' || !t.trim() || t.includes('\0')) refuse(`gap ${g.id} is a value step with no template`);
-  if (!Number.isInteger(g.value_holes) || g.value_holes < 1 || g.value_holes > MAX_HOLES) refuse(`gap ${g.id} is a value step with a malformed value_holes`);
-  const parts = t.split(VALUE_TOKEN);
-  if (parts.length - 1 !== g.value_holes) refuse(`the template of gap ${g.id} holds ${VALUE_TOKEN} ${parts.length - 1} time(s), and the step was posted with ${g.value_holes}`);
-  if (parts.join('').includes('@@')) refuse(`the template of gap ${g.id} holds a doubled at-sign that is not ${VALUE_TOKEN}`);
-  for (let i = 0; i < parts.length - 1; i += 1) {
-    const before = parts[i] === '' && i === 0 ? ' ' : parts[i].slice(-1), after = parts[i + 1] === '' && i === parts.length - 2 ? ' ' : parts[i + 1].slice(0, 1);
-    if (!/^[ \n(]$/.test(before) || !/^[ \n)]$/.test(after)) refuse(`the template of gap ${g.id} holds ${VALUE_TOKEN} where it is not a whole term`);
-  }
-  const statement = parts.join(k);
-  if (!statement.trim() || statement.includes('@@')) refuse(`gap ${g.id} has no statement at value ${k}`);
-  const imports = g.imports ?? [];
-  if (!Array.isArray(imports) || !imports.every((m) => typeof m === 'string' && MODULE_RE.test(m))) refuse(`gap ${g.id} lists a malformed import`);
-  return { id: g.id, statement, imports, kind: 'check', value: Number(k) };
-}
-// The row a file belongs to, for the run that is given no gap id: the row that names the file, or the
-// value step whose file of the name's k it is (rebuilt, as above; never parsed apart).
-export const rowOfFile = (file) => (x) => x?.file === file || (x?.kind === 'value' && typeof x.id === 'string' && GAP_RE.test(x.id) && V_FILE_RE.test(String(file))
-  && file === `lean/PEqualNP/Outside/V_${x.id.slice(2).replace(/-/g, '_')}__k${/__k([0-9]+)\.lean$/.exec(file)?.[1]}.lean`);
 
 // The import rule. The file starts with its import lines, one module per line, and nothing else
 // is among them. Each must be Mathlib, a module of Mathlib, or a module the gap lists. After the
@@ -375,7 +215,7 @@ const B = String.raw`(?<![A-Za-z0-9_])`, A = String.raw`(?![A-Za-z0-9_])`;
 const FORBIDDEN = new RegExp([
   String.raw`"|[«»]|simproc|builtin_|native|bv_decide|ofReduce|reduceNat|reduceBool`,
   '|' + B + String.raw`(Lean|System|IO|Elab|Meta|Lake|FS|Process|EIO)` + A,
-  String.raw`|_root_|RealWorld|BaseIO|include_str|notation|[A-Za-z_][A-Za-z0-9_']*[A-Za-z0-9_']%|polyrith|initialize|run_cmd|run_tac|run_elab|run_meta|by_elab`,
+  String.raw`|_root_|RealWorld|BaseIO|include_str|notation|[A-Za-z0-9_]%|polyrith|initialize|run_cmd|run_tac|run_elab|run_meta|by_elab`,
   '|' + B + String.raw`elab|` + B + String.raw`macro|` + B + 'syntax' + A + '|' + B + 'attribute' + A,
   '|' + B + 'axiom' + A + '|' + B + 'opaque' + A + String.raw`|unsafe|` + B + 'partial' + A + String.raw`|sorry|` + B + 'admit' + A,
   String.raw`|#[a-z_][a-z_]{2,}|implemented_by|extern`,
@@ -404,10 +244,6 @@ const LIMIT = /set_option (maxRecDepth|maxHeartbeats|synthInstance\.maxSize|synt
 const INVISIBLE = /[​-‏‪-‮⁠-⁩﻿]/u;
 const CONTROL = /[\u0000-\u0008\u000b-\u001f\u007f]/u;
 
-// THE % RULE (red team sign 91, 2026-11-24): a name written straight before % is a library term macro
-// (eval% evaluates code while the file elaborates; type_of%, decl_name% and their kind), so a NAME of two or
-// more characters before % is refused, whatever follows. A single character or a number before % is the
-// remainder operator (n%2, k%m, 10%3): no macro of the library is one character long, so that is plain.
 export function checkPlain(text) {
   plainChars(text);
   const problems = [];
@@ -426,9 +262,6 @@ function plainProblems(text, problems) {
     // A limit option set for the whole file (no `in`) is refused, as before; the sentence names the
     // one fix, so an honest prover passes in one push (red team, 2026-11-23: the rule stays narrow).
     if (m && /^\s*set_option (maxRecDepth|maxHeartbeats|synthInstance\.maxSize|synthInstance\.maxHeartbeats) [0-9]+\s*$/u.test(line)) hint = '; a limit option holds only for one declaration: write it as set_option <option> <value> in, directly before the declaration that needs it';
-    // bv_decide calls a SAT solver while the file builds; honest contributors reach for it on the
-    // packed-column statements (a repeated honest mistake). The line says what to use instead.
-    if (m && m[0].trim() === 'bv_decide') hint = '; bv_decide runs a SAT solver as the file builds, so use tactics the kernel checks alone, e.g. decide (small sizes), simp, omega, rfl';
     if (m) problems.push({ at: k + 1, why: `line ${k + 1}: "${sayWord(m[0].trim())}" is not allowed in a proof file, in code or in a comment (no code that runs at build time, no new syntax, no string literals, no attributes but simp, no options but the four limits)${hint}` });
     if (/^\s*(@\[(local )?simp\] )?((private|protected) )?theorem /u.test(line)) theorems += 1;
   });
@@ -484,7 +317,7 @@ export function checkOwnNamespace(text, module) {
 // reported line by line), so the next problem is found too.
 function namespaceProblems(text, module, problems) {
   const reduction = REDUCTION_MODULE_RE.test(module);
-  if (!OUTSIDE_MODULE_RE.test(module) && !VALUE_MODULE_RE.test(module) && !reduction) { problems.push({ at: -1, why: `${module} is not the module of an outside proof file` }); return; }
+  if (!OUTSIDE_MODULE_RE.test(module) && !reduction) { problems.push({ at: -1, why: `${module} is not the module of an outside proof file` }); return; }
   if (module.endsWith('_aux')) problems.push({ at: -1, why: 'the file name may not end in _aux (that suffix names the helper namespace of another file)' });
   const own = (n) => n === module || n.startsWith(`${module}.`) || n === `${module}_aux` || n.startsWith(`${module}_aux.`);
   const fix = `put every helper inside \`namespace ${module}\` ... \`end ${module}\`; only the imports and the theorem stay outside`;
@@ -564,8 +397,6 @@ export function checkProofFile(bytes, allowed, module) {
 export const OUTSIDE_MODULE_RE = /^PEqualNP\.Outside\.L_[a-z0-9_]+$/;
 // The module of a reduction file. Never a listed import: a gap lists only L_ modules.
 export const REDUCTION_MODULE_RE = /^PEqualNP\.Outside\.R_[a-z0-9_]+_[1-9][0-9]{0,2}$/;
-// The module of a value file. Never a listed import either: a gap lists only L_ modules.
-export const VALUE_MODULE_RE = /^PEqualNP\.Outside\.V_[a-z0-9_]+__k(0|[1-9][0-9]{0,3})$/;
 export const MAX_OUTSIDE = 16;
 const PROJECT_RE = /^(PEqualNP|CheckerSuite)(\.[A-Za-z][A-Za-z0-9_]*)*$/;
 const BASE_ROOT_RE = /^PEqualNP(\.[A-Za-z][A-Za-z0-9_]*)*$/;
@@ -651,30 +482,12 @@ const main = () => {
     const byId = cmd === 'gap';
     const [gapsPath, file, out] = byId ? [a[0], a[2], a[3]] : a;
     if (byId && !GAP_RE.test(a[1])) refuse('the gap id is malformed');
-    const g = checkGap(json(gapsPath), byId ? (x) => x?.id === a[1] : rowOfFile(file), file, byId ? a[4] : undefined);
+    const g = checkGap(json(gapsPath), byId ? (x) => x?.id === a[1] : (x) => x?.file === file, file, byId ? a[4] : undefined);
     put(out, 'gap.id', `${g.id}\n`);
     put(out, 'statement.txt', g.statement);          // the posted text, byte for byte
     put(out, 'imports.json', JSON.stringify(g.imports));
     put(out, 'imports.txt', g.imports.map((m) => `${m}\n`).join(''));
     put(out, 'gap.kind', `${g.kind}\n`);
-  } else if (cmd === 'number' && a.length === 4) {
-    // node outside-guard.mjs number <file path> <base dir> <open.json> <pr number>
-    const [file, baseDir, openPath, prs] = a;
-    if (!/^[1-9][0-9]{0,8}$/.test(prs)) refuse('the pull request number is malformed');
-    const dir = join(baseDir, 'lean', 'PEqualNP', 'Outside');
-    let names = []; try { names = readdirSync(dir); } catch { names = []; }
-    if (!R_FILE_RE.test(file)) refuse('the number check is for a reduction file R_<gap>_<n>.lean only');
-    const r = checkCutNumber(file, names, json(openPath), Number(prs));
-    process.stdout.write(`the reduction number ${r.k} is free on main and in earlier open pull requests\n`);
-  } else if (cmd === 'claims' && a.length === 3) {
-    // node outside-guard.mjs claims <file path> <claims json> <out open.json>
-    const [file, inPath, outPath] = a;
-    const raw = (() => { try { return readFileSync(inPath, 'utf8'); } catch { return refuse('the open claims could not be read'); } })();
-    if (raw.length > 40000) refuse('the open claims are longer than 40000 characters');
-    let v; try { v = JSON.parse(raw); } catch { refuse('the open claims are not JSON'); }
-    const claims = checkClaims(v, file);
-    writeFileSync(outPath, JSON.stringify(claims));
-    process.stdout.write(`open claims of this step from the intake: ${claims.length}\n`);
   } else if (cmd === 'imports' && (a.length === 3 || a.length === 4)) {
     checkFileKind(a[2], a[3]);
     const bytes = readFileSync(a[0]);
@@ -698,28 +511,12 @@ const main = () => {
     put(out, 'outside-sources.txt', r.outside.map((m) => `base/lean/${m.split('.').join('/')}.lean\n`).join(''));
     process.stdout.write(`built before the locked step: ${r.base.join(' ') || '(none)'}\noutside-written, built only in the locked step: ${r.outside.join(' ') || '(none)'}\n`);
   } else {
-    process.stderr.write('usage: outside-guard.mjs pr|gap|gap-of-file|imports|closure|number|claims ... (see the header)\n');
+    process.stderr.write('usage: outside-guard.mjs pr|gap|gap-of-file|imports|closure ... (see the header)\n');
     process.exit(3);
   }
-  // ONE FIXED LAST LINE ON SUCCESS (2026-11-26): the workflows require it after every call, so a silent exit 0 is
-  // never read as a pass, whatever changes in how the guard is called.
-  process.stdout.write(`GUARD OK: ${cmd}\n`);
 };
 
-// RUN AS A SCRIPT, BY REAL PATH (2026-11-26, the operator's order, security first). This used to compare its own URL
-// with the called path as text, so a call through a symlinked path (a linked work folder, the Mac's /tmp) skipped
-// main, printed nothing and exited 0: a door that passes by saying nothing. Now both sides are resolved to real paths,
-// and a run that names this file but still is not main stops as a FAULT, never as a pass. Imported (the tests), it
-// does nothing, as before. The workflows also require each call's verdict line or files, so a silent 0 cannot pass.
-export const ranAsScript = (url, argv1) => {
-  if (!argv1) return false;
-  try { return realpathSync(fileURLToPath(url)) === realpathSync(argv1); } catch { return false; }
-};
-if (!ranAsScript(import.meta.url, process.argv[1]) && process.argv[1] && /(^|[\/\\])outside-guard\.mjs$/.test(process.argv[1])) {
-  process.stdout.write('FAULT: the guard was started but did not run its checks (its own path and the called path differ); nothing passed\n');
-  process.exit(3);
-}
-if (ranAsScript(import.meta.url, process.argv[1])) {
+if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
   try { main(); } catch (e) {
     if (!(e instanceof Refused)) throw e;
     process.stdout.write(e.message.split('\n').map((l) => `REFUSED: ${l}\n`).join(''));

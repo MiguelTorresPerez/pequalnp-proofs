@@ -1,0 +1,1 @@
+Optional extra text for a step's pull request description: cuerpos/<STEP>.md is appended to the standard body by cola.yml.

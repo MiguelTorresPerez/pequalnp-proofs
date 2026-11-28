@@ -78,12 +78,6 @@ import PEqualNP.Defs.ReadKJoin
 import PEqualNP.Defs.SharedBlockCost
 import PEqualNP.Defs.ReadTwo
 import PEqualNP.Defs.LratEncoding
-import PEqualNP.Defs.Core
-import PEqualNP.Defs.PointTypes
-import PEqualNP.Defs.FactorSubst
-import PEqualNP.Defs.TwoColour
-import PEqualNP.Defs.Represents
-import PEqualNP.Defs.BranchingProgram
 
 /-!
 # The definitions root
