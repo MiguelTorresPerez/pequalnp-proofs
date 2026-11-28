@@ -30,5 +30,7 @@ jobs:
             "- [x] No \`sorry\`, no new \`axiom\`, no \`native_decide\`." \
             "- [x] It builds locally with the pinned toolchain." > body.md
           if [ -f "cuerpos/$STEP.md" ]; then printf '\n' >> body.md; cat "cuerpos/$STEP.md" >> body.md; fi
+          for pg in 1 2; do gh api "repos/open-goat/pequalnp-proofs/pulls?state=open&per_page=100&page=$pg" --jq '.[] | "\(.user.login) \(.title) \(.head.ref)"' >> abiertas.txt 2>/dev/null || true; done
+          if grep -v "^$OWNER " abiertas.txt | grep -E -q "(^|[^0-9A-Za-z])$STEP([^0-9]|$)"; then echo "another open PR already has $STEP: not opening ours"; exit 0; fi
           gh pr create --repo open-goat/pequalnp-proofs --base main \
             --head "$OWNER:$STEP" --title "$STEP" --body-file body.md
