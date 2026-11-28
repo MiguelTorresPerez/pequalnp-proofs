@@ -29,6 +29,22 @@ on:
         description: Leave empty to judge a proof; refute to judge a refutation (only of a step the desk posts as one); reduce to judge a reduction R_<gap>_<n> (only of a step the desk opens to reductions)
         required: false
         type: string
+      pool:
+        description: Leave empty. The intake sends "standard" or one label of the fixed list in runs-on to choose the hosted runner for this one run.
+        required: false
+        type: string
+      cores:
+        description: Leave empty (the checker on two cores, as always). "all" runs a proof or a refutation on every core of the runner; only our own hand dispatches send it (rehearsal of the all-cores change).
+        required: false
+        type: string
+      read:
+        description: 'Leave empty. "on" also runs the read job (the runner reader''s receipt). Off unless the intake''s runner_reader switch or a rehearsal asks for it.'
+        required: false
+        type: string
+      open_claims:
+        description: 'For a reduction only, from the intake: a JSON list of the open pull requests of the same step inside the stale window, [{number, createdAt, author, files}], author the intake 12-hex hash of the sender or null, never a login (an empty list is no claims). A reduction run without it is a FAULT.'
+        required: false
+        type: string
 
 # Least privilege: read the code and read the pull request. This run cannot write anything.
 permissions:
@@ -41,8 +57,19 @@ concurrency:
 
 jobs:
   check:
-    runs-on: ubuntu-24.04
+    # The runner's label is a repository VARIABLE an admin sets (CHECK_RUNNER), so the check can move to a
+    # larger GitHub-hosted runner by a settings change. Unset, it is the standard runner as before. A pull
+    # request cannot set a variable, and this workflow is only ever started from the base repository.
+    # Only a label on the list below is taken: a mistyped or self-hosted label falls back to the standard runner.
+    # The pool input, sent only by the project's own dispatch, may name ONE label of the fixed list (or "standard");
+    # anything else falls to the repository variable if it is on the list, and otherwise to the standard runner.
+    runs-on: ${{ contains(fromJSON('["pnp-4core","pnp-8core","pnp-2core"]'), inputs.pool) && inputs.pool || (inputs.pool != 'standard' && contains(fromJSON('["pnp-4core","pnp-8core","pnp-2core"]'), vars.CHECK_RUNNER) && vars.CHECK_RUNNER || 'ubuntu-24.04') }}
     timeout-minutes: 150
+    # THE CHECK RECORD (27 Nov, red team 14:20Z/14:21Z): one bounded line the verdict step writes ONLY on ACCEPTED, from
+    # values this job validated or computed before the outside step (the read job takes it through needs, bound by
+    # Actions to this job of the same attempt; the intake never reads this job's log for it).
+    outputs:
+      record: ${{ steps.verdict.outputs.record }}
     env:
       # Inputs are free text typed by whoever starts the run. They reach the scripts only as
       # environment variables, and the next step refuses anything but digits and a plain id.
@@ -50,10 +77,22 @@ jobs:
       PR: ${{ inputs.pr }}
       GAP: ${{ inputs.gap }}
       KIND: ${{ inputs.kind }}
+      CORES: ${{ inputs.cores }}
+      OPEN_CLAIMS: ${{ inputs.open_claims }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
-      GAPS_URL: https://data.pequalnp.com/data/desk/gaps.json
+      # THE STEP'S ROW, by id (25 Nov): the desk answers the guard's input cut to the one gap id, so the size of the
+      # desk's list never bounds a check. The address is the desk Worker's workers.dev name, which belongs to the
+      # Cloudflare account and resolves under workers.dev: a change of pequalnp.com's registrar or DNS cannot move it.
+      # The id is put on only after the first step's pattern held. The hub records a verdict only when its
+      # statement_sha256 is the hash of the statement the hub itself holds for the lemma.
+      ROW_URL: https://pequalnp-desk.pequalnp.workers.dev/desk/row?gap=
       API: https://api.github.com
       W: /opt/pnp
+      # THE PINNED ELAN (red team ruling, 2026-11-25): a release version and the sha256 of its
+      # elan-x86_64-unknown-linux-gnu.tar.gz. To bump: pick the release tag, download that asset into an
+      # empty folder, `sha256sum` it (never run it), and change both lines together in one reviewed patch.
+      ELAN_VERSION: v4.4.0
+      ELAN_SHA256: 0e8250aa2be86c7af929ade68db617af9edc8b9ccf6eaf5ece228250d0d032e2
     steps:
       - name: Refuse malformed inputs and a run from another branch
         run: |
@@ -65,6 +104,8 @@ jobs:
           exec > >(tee -a "$RUNNER_TEMP/steps.log") 2>&1
           printf '%s' "$PR" | grep -Eqx '[1-9][0-9]{0,6}' || { echo "REFUSED: pr must be a number"; exit 1; }
           printf '%s' "$GAP" | grep -Eqx 'L-[a-z0-9]+(-[a-z0-9]+)*' || { echo "REFUSED: gap must look like L-gct-101"; exit 1; }
+          case "$CORES" in ''|all) ;; *) echo "REFUSED: cores must be empty or all"; exit 1 ;; esac
+          echo "cores mode: ${CORES:-pinned (two cores)}"
           case "$KIND" in ''|check|refute|reduce) ;; *) echo "REFUSED: kind must be empty, check, refute or reduce"; exit 1 ;; esac
           [ "${#GAP}" -le 64 ] || { echo "REFUSED: gap id too long"; exit 1; }
           # Only the default branch holds the checker and this file as they were reviewed.
@@ -101,8 +142,31 @@ jobs:
           get "git/trees/$head?recursive=1" "$W/api/tree.json"
           # One place decides: exactly one file, added, under lean/PEqualNP/Outside/, the allowed
           # name (so no path can climb out with ..), a plain file, at most 512 KiB, nothing else.
-          node "$W/base/.github/scripts/outside-guard.mjs" pr "$W/api/pr.json" "$W/api/files.json" "$W/api/tree.json" \
+          # THE GUARD MUST SHOW ITS WORK (2026-11-26): a call passes only on exit 0 AND its fixed last line
+          # "GUARD OK: <mode>"; anything else, silence included, stops the run.
+          guard() { local out; out=$(node "$W/base/.github/scripts/outside-guard.mjs" "$@") || { printf '%s\n' "$out"; exit 1; }
+                    printf '%s\n' "$out"; [ "$(printf '%s\n' "$out" | tail -n 1)" = "GUARD OK: $1" ] || { echo "FAULT: the guard did not say GUARD OK: $1; nothing passed"; exit 1; }; }
+          guard pr "$W/api/pr.json" "$W/api/files.json" "$W/api/tree.json" \
             "$GITHUB_REPOSITORY" "$DEFAULT_BRANCH" "$W/in"
+          # THE NUMBER OF A REDUCTION (outside-guard.mjs checkCutNumber): a reduction's k must be free on the base and in
+          # every EARLIER open pull request of the same step, before the checker spends a minute; the refusal names the
+          # free k. The open pull requests that can claim a k come from the intake, which starts this run and holds the
+          # whole open list with each one's files (the input open_claims, already cut to this step and the stale window).
+          # No list call is made here: the whole-list read it replaces ended every reduction run as a FAULT past 2000
+          # open. FAIL CLOSED: a reduction run without the input, or with one the guard does not accept whole
+          # (outside-guard.mjs checkClaims), is a FAULT, never a pass; an empty list [] means no claims. Only for a
+          # reduction file, so a proof or a refutation reads nothing of it. The input reaches the guard as a file.
+          case "$(cat "$W/in/pr.file")" in lean/PEqualNP/Outside/R_*)
+            [ -n "$OPEN_CLAIMS" ] || { echo "FAULT: a reduction run needs the open claims from the intake (input open_claims) and none came; nothing was judged"; exit 1; }
+            [ "${#OPEN_CLAIMS}" -le 40000 ] || { echo "FAULT: the open claims from the intake are longer than 40000 characters; nothing was judged"; exit 1; }
+            printf '%s' "$OPEN_CLAIMS" > "$W/api/claims.in.json"
+            node "$W/base/.github/scripts/outside-guard.mjs" claims "$(cat "$W/in/pr.file")" "$W/api/claims.in.json" "$W/api/open.json" > "$W/api/claims.out" 2>&1 \
+              && [ "$(tail -n 1 "$W/api/claims.out")" = "GUARD OK: claims" ] \
+              || { sed 's/^REFUSED: /  /' "$W/api/claims.out"; echo "FAULT: the open claims from the intake are malformed; nothing was judged"; exit 1; }
+            cat "$W/api/claims.out"
+            guard number "$(cat "$W/in/pr.file")" "$W/base" "$W/api/open.json" "$PR"
+            ;;
+          esac
           [ ! -e "$W/base/$(cat "$W/in/pr.file")" ] || { echo "REFUSED: the file already exists in the base"; exit 1; }
 
       - name: Download that one file as data
@@ -125,18 +189,23 @@ jobs:
         run: |
           set -eu
           exec > >(tee -a "$RUNNER_TEMP/steps.log") 2>&1   # kept for the verdict step
-          # The statement comes from the desk's public list, never from the pull request.
-          curl -sSf --proto '=https' --max-redirs 0 --max-filesize 5000000 -o "$W/in/gaps.json" "$GAPS_URL"
+          # The statement comes from the desk's row for the gap, never from the pull request (retried: a desk deploy can
+          # answer an error for a few seconds; a row that never arrives ends the run as a FAULT, which says nothing about the proof).
+          curl -sSf --proto '=https' --max-redirs 0 --max-filesize 1000000 --retry 3 --retry-all-errors -o "$W/in/gaps.json" "$ROW_URL$GAP"
           # The run's kind goes to the guard, which refuses it unless the desk's row agrees: check or
           # refute as the desk posts the step; reduce only for an R_<gap>_<n> file of a step posted to be
           # proved whose row carries reductions: true (DARK: absent, every reduction run is refused).
-          node "$W/base/.github/scripts/outside-guard.mjs" gap "$W/in/gaps.json" "$GAP" "$(cat "$W/in/pr.file")" "$W/in" "${KIND:-check}"
+          # THE GUARD MUST SHOW ITS WORK (2026-11-26): a call passes only on exit 0 AND its fixed last line
+          # "GUARD OK: <mode>"; anything else, silence included, stops the run.
+          guard() { local out; out=$(node "$W/base/.github/scripts/outside-guard.mjs" "$@") || { printf '%s\n' "$out"; exit 1; }
+                    printf '%s\n' "$out"; [ "$(printf '%s\n' "$out" | tail -n 1)" = "GUARD OK: $1" ] || { echo "FAULT: the guard did not say GUARD OK: $1; nothing passed"; exit 1; }; }
+          guard gap "$W/in/gaps.json" "$GAP" "$(cat "$W/in/pr.file")" "$W/in" "${KIND:-check}"
           # The kind is the desk's, never the caller's alone: a refutation run is only for a refutation step,
           # and a refutation step is only judged as one; a reduction run only for a step open to reductions.
           [ "$(cat "$W/in/gap.kind")" = "${KIND:-check}" ] || { echo "REFUSED: the run's kind is not the kind the desk posts for this step"; exit 1; }
           # Before anything is built: the file may import Mathlib and the modules the gap lists,
           # and every helper sits inside the file's own namespace (named from its path).
-          node "$W/base/.github/scripts/outside-guard.mjs" imports "$W/in/proof.lean" "$W/in/imports.json" "$(cat "$W/in/pr.file")" "$(cat "$W/in/gap.kind")"
+          guard imports "$W/in/proof.lean" "$W/in/imports.json" "$(cat "$W/in/pr.file")" "$(cat "$W/in/gap.kind")"
           # A listed module may itself be outside-written (under PEqualNP.Outside, merged on the
           # base). Such a module runs code when it compiles, like the judged file, so it is never
           # built before the locked step. This splits what the listed modules import, read as
@@ -144,14 +213,16 @@ jobs:
           # (in/outside-imports.txt, built only by the checker's build in the locked step, as the
           # locked account). It refuses an outside module whose text fails the proof-file rules,
           # and a base module that imports an outside one.
-          node "$W/base/.github/scripts/outside-guard.mjs" closure "$W/base" "$W/in/imports.json" "$(cat "$W/in/pr.file")" "$W/in" "$(cat "$W/in/gap.kind")"
+          guard closure "$W/base" "$W/in/imports.json" "$(cat "$W/in/pr.file")" "$W/in" "$(cat "$W/in/gap.kind")"
 
       - name: Install the pinned Lean toolchain
         run: |
           set -eu
           export ELAN_HOME="$W/elan"
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --no-modify-path --default-toolchain none
-          "$ELAN_HOME/bin/elan" toolchain install "$(cat "$W/base/lean/lean-toolchain")"
+          # INSTALLER PIN (red team ruling): elan of a named release, its sha256 checked before anything of it
+          # is extracted or run; any other bytes are a FAULT (.github/scripts/install-elan.sh, which also retries a
+          # failed download: about one run in ten failed on it for twelve minutes on 2026-11-25).
+          sh "$W/base/.github/scripts/install-elan.sh" "$ELAN_VERSION" "$ELAN_SHA256" "$ELAN_HOME" "$(cat "$W/base/lean/lean-toolchain")"
           cd "$W/base/lean"
           # The real binaries of the pinned toolchain, so the check does not depend on a launcher.
           tc=$(dirname "$("$ELAN_HOME/bin/elan" which lake)")
@@ -210,18 +281,41 @@ jobs:
           # load is shared with the files on disk: for a proof that imports all of Mathlib it
           # needs more memory than a standard runner has. Without swap it starves the runner
           # (the run hangs and its log is lost). The swap file belongs to root, mode 0600.
-          # The disk has no room for it until toolsets this run never uses are removed.
-          sudo rm -rf /usr/local/lib/android /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
-          # As large as the emptier disk allows while 6 GB of it stay free, at most 12 GB.
+          # As large as the emptier disk allows while 6 GB of it stay free, at most 12 GB, as before. The file was always
+          # allocated without writing (fallocate); what took most of this step's time (88 s at the median, 26 Nov) was
+          # removing toolsets this run never uses, hundreds of thousands of files, to make room. They are removed now ONLY
+          # when the emptier disk lacks room for the full 12 GB plus the 6 GB kept free, or the root disk has under 6 GB
+          # available, so neither the swap nor the workspace has less room than before. The swap is never smaller
+          # than before: either the full 12 GB without removing anything, or exactly today's size after removing them.
+          t0=$(date +%s)
+          pick() { df -m --output=avail,target / /mnt 2>/dev/null | awk 'NR>1' | sort -rn | awk 'NR==1{print $2}'; }
+          avail() { df -m --output=avail "$1" | awk 'NR==2{print $1}'; }
+          d=$(pick); cleared=no
+          # Kept only when the root disk too (the workspace, where the outside file is built) has 6 GB available
+          # (seat-redteam-1, S2): the old step always freed it, whatever disk then took the swap.
+          if [ $(( $(avail "$d") - 6144 )) -lt 12288 ] || [ "$(avail /)" -lt 6144 ]; then
+            sudo rm -rf /usr/local/lib/android /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
+            cleared=yes; d=$(pick)
+          fi
           df -m / /mnt 2>/dev/null || true
-          d=$(df -m --output=avail,target / /mnt 2>/dev/null | awk 'NR>1' | sort -rn | awk 'NR==1{print $2}')
-          mb=$(( $(df -m --output=avail "$d" | awk 'NR==2{print $1}') - 6144 ))
+          mb=$(( $(avail "$d") - 6144 ))
           [ "$mb" -le 12288 ] || mb=12288
+          made=none; f=
           if [ "$mb" -ge 1024 ]; then
             f="${d%/}/pnp-swap"
-            sudo fallocate -l "${mb}M" "$f" && sudo chmod 600 "$f"
-            sudo mkswap -q "$f" && sudo swapon "$f"
+            # Allocated without writing; if the filesystem refuses swap on such a file, written as zeros instead.
+            if sudo fallocate -l "${mb}M" "$f" && sudo chmod 600 "$f" && sudo mkswap -q "$f" && sudo swapon "$f"; then made=fallocate
+            else
+              sudo swapoff "$f" 2>/dev/null || true; sudo rm -f "$f"
+              if sudo dd if=/dev/zero of="$f" bs=1M count="$mb" status=none && sudo chmod 600 "$f" && sudo mkswap -q "$f" && sudo swapon "$f"; then made=dd; fi
+            fi
+            [ "$made" != none ] || { echo "FAULT: the swap file could not be turned on (fallocate and dd both failed)"; exit 1; }
           fi
+          # Never without swap (seat-redteam-2, S1): a disk with no room for a swap file of at least 1 GB ends the run as a
+          # FAULT too, instead of going on with none.
+          [ "$made" != none ] || { echo "FAULT: no room for a swap file of at least 1 GB"; exit 1; }
+          echo "swap: ${mb} MB at ${f:-nowhere}, made by ${made}; toolsets removed: ${cleared}; this step took $(( $(date +%s) - t0 )) s"
+          swapon --show
           free -m
 
       - name: Put the file in place and lock the tree
@@ -246,12 +340,38 @@ jobs:
             mkdir -p "$W/base/lean/.lake/build/$d/PEqualNP/Outside"
             sudo chown outsider:outsider "$W/base/lean/.lake/build/$d/PEqualNP/Outside"
           done
-          # What the verdict will be about, hashed before the hostile step runs. With it, the
+          # THE LOCKED BUILD'S NAMESPACE (red team, 2026-11-24): on a stock runner the build account can
+          # write hundreds of thousands of existing paths by their file modes. Inside its own mount
+          # namespace every mount is read-only but its own places (locked-ns.sh). Two things first:
+          # world-writable device nodes beyond the seven standard ones are closed (a read-only mount
+          # does not stop a write to a device), and the namespace is made once with a command that
+          # does nothing: a runner where it cannot be made ready stops HERE, before any outside code.
+          odd=$(sudo find /dev -xdev \( -type c -o -type b \) -perm -0002 ! -regex '/dev/\(null\|zero\|full\|random\|urandom\|tty\|ptmx\)' -print 2>/dev/null)
+          if [ -n "$odd" ]; then
+            printf '%s\n' "$odd" | while IFS= read -r x; do sudo chmod 0600 "$x"; done
+            echo "device nodes closed to other accounts (mode 0600): $(printf '%s' "$odd" | tr '\n' ' ' | tr -cd 'A-Za-z0-9_./ -' | cut -c1-400)"
+          fi
+          echo "PNP_RW_DIRS=$W/base/lean/.lake/build/lib/lean/PEqualNP/Outside:$W/base/lean/.lake/build/ir/PEqualNP/Outside" >> "$GITHUB_ENV"
+          mkdir -m 700 -p "$RUNNER_TEMP/builds"
+          PNP_TC_BIN="$TC_BIN" PNP_GITCONFIG="$W/in/gitconfig" PNP_BUILD_LOGS="$RUNNER_TEMP/builds" \
+            PNP_RW_DIRS="$W/base/lean/.lake/build/lib/lean/PEqualNP/Outside:$W/base/lean/.lake/build/ir/PEqualNP/Outside" \
+            sh "$W/base/.github/scripts/lake-locked.sh" probe || { echo "FAULT: the namespace of the locked build could not be made ready on this runner"; exit 1; }
+          # THE CHECKER'S NODE, a copy taken BEFORE any outside code runs, into a directory only this
+          # account can enter, with its hash: the node on the runner's PATH (/usr/local/bin/node) is
+          # writable by the build account by its file mode (tool table, 2026-11-24). A second wall
+          # behind the read-only namespace: the run step checks the hash before it starts the checker.
+          src=$(readlink -f "$(command -v node)")
+          mkdir -m 700 "$RUNNER_TEMP/node"
+          install -m 0700 "$src" "$RUNNER_TEMP/node/node"
+          sha256sum "$RUNNER_TEMP/node/node" | cut -d' ' -f1 > "$RUNNER_TEMP/node.sha256"
+          echo "the checker's node: a copy of $src, sha256 $(cat "$RUNNER_TEMP/node.sha256")"
+          # What the verdict will be about, hashed before the hostile step runs (memory-watch.sh too: it runs
+          # beside the hostile step, like lake-locked.sh). With it, the
           # source of every listed outside module (in/outside-sources.txt: paths the guard wrote,
           # each matching base/lean/PEqualNP/Outside/L_<gap>.lean, so word splitting is safe).
           ( cd "$W" && sha256sum "base/$file" in/statement.txt base/tools/check-lean.mjs base/tools/build.sh \
               base/tools/bin/lake base/lean/CheckLemma.lean base/lean/.lake/build/bin/checklemma \
-              base/.github/scripts/lake-locked.sh $(cat in/outside-sources.txt) ) | tee "$RUNNER_TEMP/before.sha256"
+              base/.github/scripts/lake-locked.sh base/.github/scripts/memory-watch.sh $(cat in/outside-sources.txt) ) | tee "$RUNNER_TEMP/before.sha256"
 
       - name: Run the BASE checker on the file (the only step that runs outside code)
         id: run
@@ -279,11 +399,20 @@ jobs:
               cat "$RUNNER_TEMP"/builds/*/cmd 2>/dev/null
             done ) > "$RUNNER_TEMP/sampler/log" 2>&1 &
           sampler=$!
-          node_bin=$(dirname "$(readlink -f "$(command -v node)")")
+          # SECOND WALL (2026-11-24): from here on, every tool is the system's own. A writable directory
+          # ahead of /usr/bin on the runner's PATH (/usr/local/bin, /opt/pipx_bin) cannot shadow one, and
+          # the checker runs on the node copied before any outside code, checked against its hash now.
+          export PATH=/usr/bin:/bin
+          echo "the checker step runs with PATH=$PATH"
+          node_bin="$RUNNER_TEMP/node"
+          if [ "$(sha256sum "$node_bin/node" | cut -d' ' -f1)" != "$(cat "$RUNNER_TEMP/node.sha256")" ]; then
+            echo "the checker's node copy does not match its hash; no check run" >> "$RUNNER_TEMP/checker.err"
+            echo "code=3" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           cd "$W/base"
           # Full build output, kept by lake-locked.sh. Created and owned by this account, closed
           # to every other one: the locked account can neither list, read nor create files in it.
-          mkdir -m 700 "$RUNNER_TEMP/builds"
+          mkdir -m 700 -p "$RUNNER_TEMP/builds"
           # The same command the project's own records are made with:
           #   node tools/check-lean.mjs <lean file> <statement file> <check|refute|reduce>
           # (the kind is in/gap.kind, written by the guard from the desk's row and the run's input).
@@ -312,6 +441,10 @@ jobs:
           # build compiles first, at most 45 minutes.
           limit=$(( 1200 + 240 * $(grep -c . "$W/in/outside-imports.txt" || true) ))
           [ "$limit" -le 2700 ] || limit=2700
+          # A REDUCTION's own proof only assembles its children, so it is short: of 110 accepted
+          # reduce runs (intake logs, 2026-11-24) the checker step took 58 s at the median and 251 s
+          # at most. Its limit is 600 s, whatever it imports; past it the work belongs in a child.
+          if [ "$(cat "$W/in/gap.kind")" = reduce ]; then limit=600; fi
           echo "time limit for the checker: $limit s"
           # THE MEMORY WATCH (2026-11-23: three public runs lost their machine in this step and left
           # no log; 2026-11-24: one more, L-meta-1690's closing, lost inside its 24-minute limit with
@@ -322,49 +455,135 @@ jobs:
           # use, the checker's memory now and at its peak (its own cgroup, the scope named below).
           # And the machine is never lost silently: when the MACHINE itself runs short (available
           # memory under 5 percent of all of it for two samples in a row, or memory pressure 'full'
-          # over 40 percent for the last minute), the watch ends the checker and the verdict step
-          # reports a FAULT with that line. Not at 90 percent of the checker's own limit: under a
+          # over 40 percent for the last minute while available memory is also under 15 percent for two
+          # samples in a row: W1, 2026-11-25, after two honest checks were ended with 7 GB of 16 available
+          # at pressure full 42 to 46 percent), the watch ends the checker and the verdict step
+          # reports a FAULT with that line (W2: after the checker scope's memory.stat anon, file and shmem,
+          # its memory.events and the swap in use, printed first). Not at 90 percent of the checker's own limit: under a
           # hard limit the checker works at its limit and swaps, which is how a heavy honest proof
           # passes; it is the machine running short that loses a runner.
           unit="pnp-check-$GITHUB_RUN_ID"
+          # The lines that DECIDE how this step ends (machine short, no progress, time limit) go to a
+          # file of their own, written only by this step's own watchers, never by the checker or the
+          # build (red team): checker.err gets a copy, for the reader.
+          MARK="$RUNNER_TEMP/sampler/markers"; : > "$MARK"
           cg="/sys/fs/cgroup/system.slice/$unit.scope"
-          ( low=0; tick=0
-            while sleep 15; do
-              tick=$((tick + 1))
-              total=$(awk '/^MemTotal:/{print $2}' /proc/meminfo); avail=$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)
-              swap=$(awk '/^SwapTotal:/{t=$2} /^SwapFree:/{f=$2} END{print t-f}' /proc/meminfo)
-              now=$(cat "$cg/memory.current" 2>/dev/null || echo 0); peak=$(cat "$cg/memory.peak" 2>/dev/null || echo 0)
-              full=$(awk '/^full/{for(i=1;i<=NF;i++) if($i ~ /^avg60=/){sub("avg60=","",$i); print int($i)}}' /proc/pressure/memory 2>/dev/null || echo 0)
-              [ $((tick % 4)) -eq 0 ] || [ "$avail" -lt $((total / 10)) ] && echo "memory watch t=$(( $(date +%s) - t0 ))s: available $((avail / 1024)) MB of $((total / 1024)), swap used $((swap / 1024)) MB, checker now $((now / 1048576)) MB, peak $((peak / 1048576)) MB of $((cap / 1024)), pressure full $full%"
-              if [ "$avail" -lt $((total / 20)) ]; then low=$((low + 1)); else low=0; fi
-              if [ "$low" -ge 2 ] || [ "${full:-0}" -gt 40 ]; then
-                echo "memory watch: the MACHINE is running short (available $((avail / 1024)) MB, pressure full $full%): ending the checker before the runner is lost" | tee -a "$RUNNER_TEMP/checker.err"
-                sudo systemctl kill --signal=KILL "$unit.scope" 2>/dev/null || true
-                break
-              fi
-            done ) &
+          # THE NO-PROGRESS WATCHDOG (2026-11-24: eleven runs hung for the whole limit). The scope's
+          # CPU time (cpu.stat usage_usec) must grow by at least 2 s in every 8 minutes; a check that
+          # waits on a lock or a queue uses none. Then the scope is ended: a FAULT with that line.
+          # It FAILS OPEN: when the scope's cpu.stat cannot be read, it is off for this run, said in one line.
+          # Both watches run in one script, so their logic is tested (memory-watch.test.mjs, red team 2026-11-25).
+          sh "$W/base/.github/scripts/memory-watch.sh" "$RUNNER_TEMP/sampler" "$cg" "$unit" "$t0" "$cap" "$MARK" "$RUNNER_TEMP/checker.err" &
           watch=$!
+          # THE TIME LIMIT ends the WHOLE checker scope at once (2026-11-24: eleven runs were lost at
+          # the moment the old limit fired, a TERM to node alone, each 45 minutes into the checker
+          # step). One line goes to the live log first, so even a lost machine shows that the limit
+          # was reached and when. `timeout` below stays as a backstop, 60 s later.
+          # It acts only if its full sleep ran out AND the check has not ended (2026-11-24: killing its
+          # sleep at cleanup let it act after a 47 s check). DONE is written the moment the check ends.
+          DONE="$RUNNER_TEMP/sampler/done"
+          ( sleep "$limit" </dev/null >/dev/null 2>&1 || exit 0
+            [ -e "$DONE" ] && exit 0
+            echo "time limit reached: ${limit} s; ending the whole checker scope now" | tee -a "$RUNNER_TEMP/checker.err" "$MARK"
+            sudo /usr/bin/systemctl kill --signal=KILL "$unit.scope" 2>/dev/null || true ) &
+          limiter=$!
+          # THE PEAK, read every second (rehearsal 3, part three: the scope is collected the moment the check ends,
+          # and the 15 s watch sample under-read short checks). memory.peak only grows, so its last read is the true
+          # peak to within one second. Fixed text of ours; nothing of the file reaches it.
+          ( while [ ! -e "$RUNNER_TEMP/sampler/done" ]; do
+              v=$(cat "$cg/memory.peak" 2>/dev/null)
+              case "$v" in ''|*[!0-9]*) ;; *) echo "$v" > "$RUNNER_TEMP/sampler/peak1.tmp" && mv -f "$RUNNER_TEMP/sampler/peak1.tmp" "$RUNNER_TEMP/sampler/peak1" ;; esac
+              sleep 1
+            done ) &
+          peakw=$!
+          # ONE JOB PER MACHINE: no other check can hold the build queue or the build lock here, so a
+          # slot or a lock left by an earlier step can only block this check until its limit
+          # (2026-11-24: eleven runs hung 45 minutes in this step). Clear them, and say what was found.
+          stale_slots=$(ls -d "$W/queue/build-slots"/*/ 2>/dev/null | wc -l | tr -d ' ')
+          stale_lock=no; [ -e "$W/base/lean/.lake/check.lock" ] && stale_lock=yes
+          echo "before the check: build-queue slots held ${stale_slots}, build lock present ${stale_lock}; both cleared"
+          rm -rf "$W/queue/build-slots" "$W/base/lean/.lake/check.lock"
           # Every file the judged build writes must be the locked account's (read below, after it).
           touch "$RUNNER_TEMP/build.marker"
-          sudo systemd-run --quiet --scope --collect --unit="$unit" -p MemoryMax="${cap}K" \
+          # EVERY CORE OF THE RUNNER (2026-11-24): the checker was pinned to two cores since the first version of
+          # this file, from before the larger runners existed, with no reason written; the verdict does not depend
+          # on it (the kernel checks the same terms on any core count, only the speed changes), and the pin made a
+          # larger runner useless to a slow proof. The time limit and the memory cap are unchanged. The thread
+          # count reaches the locked build as PNP_LEAN_THREADS (the checker passes no LEAN_ variable on).
+          ncpu=$(nproc 2>/dev/null || echo 2); case "$ncpu" in ''|*[!0-9]*) ncpu=2 ;; esac
+          [ "$ncpu" -ge 1 ] && [ "$ncpu" -le 64 ] || ncpu=2
+          nthr=$ncpu
+          # GATED (red team, 22:00Z): every core only when OUR dispatch says cores=all; empty (all the intake ever
+          # sends) keeps today's pin exactly: cores 0 and 1, three threads. The default changes in a separate patch.
+          if [ "${CORES:-}" != all ]; then ncpu=2; nthr=3; fi
+          # A REDUCTION keeps today's two cores and three threads (red team C1): its 600 s limit is a verdict
+          # (refused, code 5), measured on two cores, and must not depend on which pool ran it.
+          if [ "$(cat "$W/in/gap.kind")" = reduce ]; then ncpu=2; nthr=3; fi
+          echo "the checker runs on ${ncpu} cores of this runner, ${nthr} Lean threads"
+          sudo /usr/bin/systemd-run --quiet --scope --collect --unit="$unit" -p MemoryMax="${cap}K" \
               --uid="$(id -u)" --gid="$(id -g)" \
-          taskset -c 0,1 env -i HOME="$HOME" LANG=C.UTF-8 PATH="$TC_BIN:$node_bin:/usr/bin:/bin" \
+          /usr/bin/taskset -c "0-$((ncpu - 1))" /usr/bin/env -i HOME="$HOME" LANG=C.UTF-8 PATH="$TC_BIN:$node_bin:/usr/bin:/bin" \
               PEQUALNP_REAL_LAKE="$W/base/.github/scripts/lake-locked.sh" PEQUALNP_HOME="$W/queue" \
-              PNP_TC_BIN="$TC_BIN" PNP_GITCONFIG="$W/in/gitconfig" PNP_BUILD_LOGS="$RUNNER_TEMP/builds" \
-            timeout -k 30 "$limit" node "$W/base/tools/check-lean.mjs" "$W/base/$file" "$W/in/statement.txt" "$(cat "$W/in/gap.kind")" \
+              PNP_TC_BIN="$TC_BIN" PNP_GITCONFIG="$W/in/gitconfig" PNP_BUILD_LOGS="$RUNNER_TEMP/builds" PNP_RW_DIRS="$PNP_RW_DIRS" \
+              PNP_LEAN_THREADS="$nthr" \
+            timeout -k 30 "$((limit + 60))" "$node_bin/node" "$W/base/tools/check-lean.mjs" "$W/base/$file" "$W/in/statement.txt" "$(cat "$W/in/gap.kind")" \
             > "$RUNNER_TEMP/checker.out" 2> "$RUNNER_TEMP/checker.err"
           code=$?
-          kill "$sampler" "$watch" 2>/dev/null
+          touch "$DONE"
+          # For the rehearsal (red team C2, M1): the scope's peak memory beside its cap, and the watch's largest gap.
+          # Each value read into a variable and tested for digits first (red team N1: a file read while it is rewritten).
+          src="read at the end"; pk=$(cat "$cg/memory.peak" 2>/dev/null)
+          printf '%s' "$pk" | grep -Eqx '[0-9]+' || { src="1 s sample"; pk=$(cat "$RUNNER_TEMP/sampler/peak1" 2>/dev/null); }
+          printf '%s' "$pk" | grep -Eqx '[0-9]+' || { src="15 s sample"; pk=$(cat "$RUNNER_TEMP/sampler/peak" 2>/dev/null); }
+          printf '%s' "$pk" | grep -Eqx '[0-9]+' || pk=0
+          mg=$(cat "$RUNNER_TEMP/sampler/maxgap" 2>/dev/null); printf '%s' "$mg" | grep -Eqx '[0-9]+' || mg=unknown
+          echo "checker peak memory $((pk / 1048576)) MB of $((cap / 1024)) MB (${src}); memory watch largest gap between samples ${mg} s"
+          # A check ENDED ON ITS OWN only if the checker wrote its own final line: an ACCEPTED or REJECTED
+          # last line on stdout, or a CHECKER FAULT line on stderr. Only then is a marker of ours ignored;
+          # with no such line the run is a FAULT, whatever exit code the wrapper returned (red team).
+          ended_own() {
+            case "$(tail -n 1 "$RUNNER_TEMP/checker.out" 2>/dev/null)" in ACCEPTED*|REJECTED*) return 0 ;; esac
+            grep -aq '^CHECKER FAULT: ' "$RUNNER_TEMP/checker.err" 2>/dev/null
+          }
+          kill "$limiter" "$watch" "$sampler" "$peakw" 2>/dev/null; pkill -P "$limiter" 2>/dev/null; pkill -P "$watch" 2>/dev/null
           # Ended by the memory watch: a FAULT of the machine, never a verdict on the proof.
-          if grep -q '^memory watch: the MACHINE is running short' "$RUNNER_TEMP/checker.err" 2>/dev/null; then
+          if grep -q '^memory watch: the MACHINE is running short' "$MARK" 2>/dev/null && ! ended_own; then
+            code=137
+          elif grep -q '^no progress: ' "$MARK" 2>/dev/null && ! ended_own; then
+            # Ended by the no-progress watchdog: a FAULT of the run, never a verdict on the proof.
             code=137
           else
             # 124 or 137: the time limit ended the checker. A FAULT, never a verdict on the proof.
+            # The time-limit marker counts only when the checker did not end on its own (no final line).
+            if grep -q '^time limit reached' "$MARK" 2>/dev/null && ! ended_own; then
+              code=124
+              # C3 (red team): a REDUCTION that reached its limit while making progress is the file's
+              # doing: REFUSED with one fixed sentence, never re-run. (A hang ends above, as no progress.)
+              # Only with progress in the last two minutes (fewer than 8 still samples); a reduction that
+              # worked and then hung is our fault: the no-progress FAULT, re-run (red team).
+              if [ "$(cat "$W/in/gap.kind")" = reduce ]; then
+                still_now=$(cat "$RUNNER_TEMP/sampler/still" 2>/dev/null || echo 99)
+                if printf '%s' "$still_now" | grep -Eqx '[0-9]+' && [ "$still_now" -lt 8 ]; then code=5
+                else echo "no progress: the reduction made no progress for the last $((still_now * 15)) s before its limit; a FAULT, not a refusal" | tee -a "$RUNNER_TEMP/checker.err" "$MARK"; code=137; fi
+              fi
+            fi
             case "$code" in 124|137) echo "the checker was stopped after $limit seconds" >> "$RUNNER_TEMP/checker.err" ;; esac
           fi
           # Nothing the compile started may outlive it, and neither may the verifier.
-          sudo pkill -KILL -u outsider || true
+          sudo /usr/bin/pkill -KILL -u outsider || true
           pkill -KILL -f "$W/base/lean/.lake/build/bin/checklemma" || true
+          # A namespace that was not made ready (lake-locked.sh leaves nsfail): the build never ran as
+          # it must. Our fault, never the proof's: a FAULT, whatever the checker said.
+          if ls "$RUNNER_TEMP"/builds/*/nsfail >/dev/null 2>&1; then
+            echo "the namespace of the locked build was not ready for a build; this says nothing about the proof" >> "$RUNNER_TEMP/checker.err"
+            code=3
+          fi
+          # The build's two output directories are writable to it by design (rehearsal 1 of the read-only
+          # patch: a hostile file left a file there). Nothing runs from them; the verifier reads only the
+          # compiled module files. A count of names not of the build's own shape, as a sign, no verdict change.
+          odd_out=$(find "$W/base/lean/.lake/build/lib/lean/PEqualNP/Outside" "$W/base/lean/.lake/build/ir/PEqualNP/Outside" \
+                      -mindepth 1 \( ! -type f -o ! -regex '.*/[LR]_[a-z0-9_]+\(\.[a-z]+\)+' \) -print 2>/dev/null | wc -l | tr -d ' ')
+          echo "files in the build's output directories not of the build's own shape: $odd_out"
           # THE LOCKED BUILD, read from its side effect (red team, 2026-11-24): a compile that ran as
           # this run's account instead of `outsider` would leave files of ours in the build tree.
           # Any file written under lean/.lake/build during the check that the locked account does not
@@ -383,12 +602,16 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
 
       - name: Print the checker's last line, MANIFEST, and the verdict
+        id: verdict
         # Always: whatever stopped the run, its last step says why in one place.
         if: always()
         env:
           CODE: ${{ steps.run.outputs.code }}
           RAN: ${{ steps.run.outcome }}
+          READ: ${{ inputs.read }}
         run: |
+          # SECOND WALL: the system's own tools only, whatever the build left on the runner's PATH.
+          export PATH=/usr/bin:/bin
           set -u
           # Everything below that a pull request can influence (the checker's output, the build
           # output, a guard's reason) is printed ONLY through quoted, between stop-commands and
@@ -435,7 +658,7 @@ jobs:
           # The trusted files must be what they were before the hostile step.
           ( cd "$W" && sha256sum "base/$file" in/statement.txt base/tools/check-lean.mjs base/tools/build.sh \
               base/tools/bin/lake base/lean/CheckLemma.lean base/lean/.lake/build/bin/checklemma \
-              base/.github/scripts/lake-locked.sh $(cat in/outside-sources.txt) ) > "$RUNNER_TEMP/after.sha256"
+              base/.github/scripts/lake-locked.sh base/.github/scripts/memory-watch.sh $(cat in/outside-sources.txt) ) > "$RUNNER_TEMP/after.sha256"
           same=yes; cmp -s "$RUNNER_TEMP/before.sha256" "$RUNNER_TEMP/after.sha256" || same=no
           last=$(tail -n 1 "$RUNNER_TEMP/checker.out")
           manifests=$(grep -c '^MANIFEST {' "$RUNNER_TEMP/checker.out" || true)
@@ -455,8 +678,8 @@ jobs:
           # off, so a line in it cannot pass for an instruction to the runner.
           echo "::stop-commands::$stop"
           echo "----- checker diagnostics (first lines, then tail) -----"
-          head -n 3 "$RUNNER_TEMP/checker.err" | quoted
-          tail -n 30 "$RUNNER_TEMP/checker.err" | quoted
+          grep -av '^checker stage: ' "$RUNNER_TEMP/checker.err" | head -n 3 | quoted
+          grep -av '^checker stage: ' "$RUNNER_TEMP/checker.err" | tail -n 30 | quoted
           # The checker passes on only the last lines of a failed build. The first errors of
           # each build that failed are printed here from the full output lake-locked.sh kept.
           for b in "$RUNNER_TEMP"/builds/*/; do
@@ -520,6 +743,12 @@ jobs:
           else
             grep -aq '^CHILD' "$RUNNER_TEMP/checker.out" || kids_ok=yes
           fi
+          # A reduction that reached its own limit while making progress (code 5): REFUSED, one fixed
+          # sentence, no re-run (red team, 2026-11-24).
+          if [ "$CODE" = 5 ]; then
+            echo "VERDICT: REFUSED (a reduction's own proof must be short: move the work into a child)" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
           verdict=FAULT
           case "$CODE" in
             # The accepted line must name the kind this run was for (check; refute for a refutation step;
@@ -528,6 +757,118 @@ jobs:
             1) case "$last" in REJECTED*) verdict=REJECTED ;; esac ;;
           esac
           echo "VERDICT: $verdict (checker exit $CODE)" | tee -a "$GITHUB_STEP_SUMMARY"
-          [ "$verdict" = ACCEPTED ] && exit 0
+          # RECORD BLOCK START (tools/read-decision.test.py runs this text). With read off nothing runs between the
+          # VERDICT line and the exit: the accepted branch is the old one. With read on, the check record is written in a
+          # subshell with errexit off, its output redirection inside it, and "|| true" after it, so no failure in it can
+          # change the step's exit; a missing or empty record means no receipt (tools/read-receipt.sh refuses it).
+          if [ "$verdict" = ACCEPTED ]; then
+            if [ "${READ:-}" = on ]; then
+              ( set +e
+                # Only validated or before-the-outside-step values, and digests of exactly the lines this step prints for
+                # the hub (each without its "  | ", with one newline): the MANIFEST line(s), the CHILD lines and their
+                # count, and the last line as the "last line" section prints it.
+                if printf '%s %s %s %s' "$fsha" "$ssha" "$(cat "$W/in/pr.head")" "$(cat "$W/in/pr.blob")" | grep -Eqx '[0-9a-f]{64} [0-9a-f]{64} [0-9a-f]{40} [0-9a-f]{40}'; then
+                  msha=$(grep -a '^MANIFEST {' "$RUNNER_TEMP/checker.out" | cut -c1-200000 | sha256sum | cut -d' ' -f1)
+                  csha=$(grep -a '^CHILD ' "$RUNNER_TEMP/checker.out" | tr -d '\000-\010\013-\037\177' | cut -c1-8200 | sha256sum | cut -d' ' -f1)
+                  lsha=$(printf '%s\n' "$last" | tr -d '\000-\010\013-\037\177' | cut -c1-2000 | sha256sum | cut -d' ' -f1)
+                  rec=$(jq -cnS --argjson pr "$PR" --arg gap "$GAP" --arg kind "$(cat "$W/in/gap.kind")" --arg file "$file" \
+                    --arg head "$(cat "$W/in/pr.head")" --arg blob "$(cat "$W/in/pr.blob")" --arg f "$fsha" --arg s "$ssha" \
+                    --arg m "$msha" --argjson n "${children:-0}" --arg c "$csha" --arg l "$lsha" \
+                    '{pr: $pr, gap: $gap, kind: $kind, file: $file, head: $head, blob: $blob, file_sha256: $f, statement_sha256: $s,
+                      manifest_sha256: $m, children: $n, children_sha256: $c, last_sha256: $l, verdict: "ACCEPTED"}')
+                  [ -n "$rec" ] && printf 'record=%s\n' "$rec" >> "$GITHUB_OUTPUT"
+                fi
+              ) || true
+            fi
+            exit 0
+          fi
+          # RECORD BLOCK END
           [ "$verdict" = REJECTED ] && exit 1
           exit 3
+
+  # THE READER, A JOB OF ITS OWN (27 Nov; red team decisions 13:54Z/13:55Z, reviews 14:20Z/14:21Z). The intake lands an
+  # accepted file only on this job's RECEIPT and never holds the file's bytes. This job runs on its own fresh runner after
+  # the check job, never runs contributor code, and shares no workspace, cache, credential or artifact with it: from the
+  # check job it takes only the bounded check record (its output, bound by Actions to that job of this attempt), and
+  # issues no receipt unless that record is ACCEPTED and names the same pull request, head, file and blob this job read
+  # for itself. The parse runs through tools/read-parse.sh in tools/read-sandbox.sh: a clean environment, nobody, no
+  # network, a restricted root holding only /usr (read only), the jail (a read-only copy of the two classifier files and
+  # the one blob, the working directory), /proc and a small /tmp, limits; a nonzero status is a fixed ERROR hold. The RECEIPT is ONE canonical JSON line in this job's own log, "READ-RECEIPT <json>", whose
+  # fields are numbers, hashes, ids this job validated, or words of the closed vocabulary; it names the git objects of
+  # every producer file at this base, which the intake checks against the base and a reviewed allowlist. Nothing the
+  # pull request wrote is printed: the guard's words go to a file.
+  read:
+    needs: check
+    # Only when asked (input read = on): until the rehearsal and the red team clear it, no contributor file is read here.
+    if: success() && inputs.read == 'on'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    env:
+      PR: ${{ inputs.pr }}
+      GAP: ${{ inputs.gap }}
+      CHECK_RECORD: ${{ needs.check.outputs.record }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      API: https://api.github.com
+      W: /opt/pnp-read
+    steps:
+      - name: Refuse malformed inputs and a run from another branch
+        run: |
+          set -eu
+          printf '%s' "$PR" | grep -Eqx '[1-9][0-9]{0,6}' || { echo "READ-JOB: pr must be a number; no receipt"; exit 1; }
+          printf '%s' "$GAP" | grep -Eqx 'L-[a-z0-9]+(-[a-z0-9]+)*' || { echo "READ-JOB: malformed gap; no receipt"; exit 1; }
+          [ "${#GAP}" -le 64 ] || { echo "READ-JOB: gap id too long; no receipt"; exit 1; }
+          [ "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH" ] || { echo "READ-JOB: start this run from $DEFAULT_BRANCH; no receipt"; exit 1; }
+          sudo mkdir -p "$W" && sudo chown "$(id -u):$(id -g)" "$W" && chmod 755 "$W"
+          mkdir -p "$W/in" "$W/api" "$W/rd"
+
+      - name: Check out the BASE only (plain git, no stored credentials)
+        run: |
+          set -eu
+          git init -q "$W/base"
+          git -C "$W/base" fetch -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git -C "$W/base" checkout -q --detach FETCH_HEAD
+          [ "$(git -C "$W/base" rev-parse HEAD)" = "$GITHUB_SHA" ]
+
+      - name: Read the pull request's identity and fetch the one file as data
+        env:
+          GH_TOKEN: ${{ github.token }}   # read only, this step alone
+        run: |
+          set -eu
+          get() { curl -sSf --proto '=https' --max-redirs 0 --max-filesize 20000000 \
+                    -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                    -H "X-GitHub-Api-Version: 2022-11-28" -o "$2" "$API/repos/$GITHUB_REPOSITORY/$1"; }
+          get "pulls/$PR" "$W/api/pr.json"
+          get "pulls/$PR/files?per_page=100" "$W/api/files.json"
+          head=$(jq -r '.head.sha // ""' "$W/api/pr.json")
+          printf '%s' "$head" | grep -Eqx '[0-9a-f]{40}' || { echo "READ-JOB: no head commit; no receipt"; exit 1; }
+          get "git/trees/$head?recursive=1" "$W/api/tree.json"
+          node "$W/base/.github/scripts/outside-guard.mjs" pr "$W/api/pr.json" "$W/api/files.json" "$W/api/tree.json" \
+            "$GITHUB_REPOSITORY" "$DEFAULT_BRANCH" "$W/in" > "$W/api/guard.out" 2>&1 \
+            && [ "$(tail -n 1 "$W/api/guard.out")" = "GUARD OK: pr" ] \
+            || { echo "READ-JOB: the pull request did not pass the guard; no receipt"; exit 1; }
+          blob=$(cat "$W/in/pr.blob")
+          printf '%s' "$blob" | grep -Eqx '[0-9a-f]{40}' || { echo "READ-JOB: no content hash; no receipt"; exit 1; }
+          curl -sSf --proto '=https' --max-redirs 0 --max-filesize 524288 \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" -o "$W/rd/proof.lean" "$API/repos/$GITHUB_REPOSITORY/git/blobs/$blob"
+          [ "$(wc -c < "$W/rd/proof.lean")" -le 524288 ] || { echo "READ-JOB: larger than 512 KiB; no receipt"; exit 1; }
+          [ "$(git hash-object "$W/rd/proof.lean")" = "$blob" ] || { echo "READ-JOB: the bytes are not the named blob; no receipt"; exit 1; }
+          chmod 0444 "$W/rd/proof.lean"
+
+      - name: Read the file as data (tools/read-parse.sh, tools/read-sandbox.sh)
+        run: |
+          # The parse's status is taken by an explicit conditional inside read-parse.sh (this shell runs with errexit),
+          # and anything but 0 discards the output: tools/read-receipt.sh then issues the fixed HOLD with ERROR.
+          judge=$(git -C "$W/base" rev-parse HEAD:tools/check-lean.mjs)
+          bash "$W/base/tools/read-parse.sh" "$W/base/tools" "$W/rd/proof.lean" "$judge" "$W/rd"
+
+      - name: Check the decision and print the receipt
+        run: |
+          set -eu
+          export PATH=/usr/bin:/bin
+          # tools/read-receipt.sh: a nonzero parse status or any line outside the closed vocabulary becomes the fixed
+          # HOLD with ERROR; the check record must be ACCEPTED and name this job's own identity, or no receipt is made.
+          bash "$W/base/tools/read-receipt.sh" "$W/rd/decision.json" "$W/rd/status" "$W/rd/proof.lean" "$W/in" "$W/base"
