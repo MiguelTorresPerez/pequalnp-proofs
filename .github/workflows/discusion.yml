@@ -1,0 +1,26 @@
+name: discusion
+on:
+  push:
+    branches: ['discusion']
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Discussion upstream
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+        run: |
+          RID=$(gh api graphql -f query='query{repository(owner:"open-goat",name:"pequalnp-proofs"){id discussionCategories(first:20){nodes{id name}}}}' --jq '.data.repository.id')
+          gh api graphql -f query='query{repository(owner:"open-goat",name:"pequalnp-proofs"){discussionCategories(first:20){nodes{id name}}}}' --jq '.data.repository.discussionCategories.nodes[]|.name'
+          echo "repo id ok: ${RID:0:4}"
+          if [ -f enviar.md ]; then
+            CAT=$(gh api graphql -f query='query{repository(owner:"open-goat",name:"pequalnp-proofs"){discussionCategories(first:20){nodes{id name}}}}' --jq '.data.repository.discussionCategories.nodes[]|select(.name=="Q&A")|.id')
+            TITLE=$(sed -n '1s/^TITLE: //p' enviar.md)
+            BODY=$(tail -n +3 enviar.md)
+            gh api graphql -f query='mutation($r:ID!,$c:ID!,$t:String!,$b:String!){createDiscussion(input:{repositoryId:$r,categoryId:$c,title:$t,body:$b}){discussion{url}}}' -f r="$RID" -f c="$CAT" -f t="$TITLE" -f b="$BODY" --jq '.data.createDiscussion.discussion.url'
+          else
+            echo "no enviar.md: read-only check"
+          fi
