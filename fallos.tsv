@@ -1,0 +1,56 @@
+L-meta-114226	15:01:58	RES PR_AJENO_ANTES_1
+L-meta-113300	15:01:58	RES PR_AJENO_ANTES_2
+L-meta-113706	15:01:58	RES PR_AJENO_ANTES_1
+L-meta-112842	15:02:06	RES PR_AJENO_ANTES_1
+L-meta-113157	15:02:15	RES PR_AJENO_ANTES_1
+L-meta-112841	15:02:21	RES PR_AJENO_ANTES_1
+L-meta-114198	15:02:27	RES PR_AJENO_ANTES_1
+L-meta-112209	15:02:41	RES PR_AJENO_ANTES_1
+L-meta-113002	15:02:43	RES PR_AJENO_ANTES_1
+L-meta-112583	15:02:45	RES PR_AJENO_ANTES_1
+L-meta-112953	15:02:47	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112961	15:02:53	RES PR_AJENO_ANTES_1
+L-meta-111863	15:03:07	RES PR_AJENO_ANTES_2
+L-meta-112651	15:03:09	RES PR_AJENO_ANTES_1
+L-meta-111890	15:03:12	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112661	15:03:16	RES PR_AJENO_ANTES_1
+L-meta-112316	15:03:30	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112463	15:03:39	RES PR_AJENO_ANTES_1
+L-meta-113001	15:03:41	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112225	15:03:41	RES PR_AJENO_ANTES_1
+L-meta-112254	15:03:43	RES PR_AJENO_ANTES_1
+L-meta-112194	15:03:47	RES PR_AJENO_ANTES_1
+L-meta-112783	15:03:51	RES PR_AJENO_ANTES_1
+L-meta-112179	15:04:02	RES PR_AJENO_ANTES_1
+L-meta-112508	15:04:04	RES PR_AJENO_ANTES_1
+L-meta-111922	15:04:10	RES PR_AJENO_ANTES_1
+L-meta-112290	15:04:10	RES PR_AJENO_ANTES_2
+L-meta-113812	15:04:16	RES PR_AJENO_ANTES_1
+L-meta-112021	15:04:16	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112305	15:04:21	RES PR_AJENO_ANTES_1
+L-meta-112796	15:04:22	RES PR_AJENO_ANTES_1
+L-meta-111948	15:04:27	RES PR_AJENO_ANTES_1
+L-meta-112071	15:04:27	RES PR_AJENO_ANTES_2
+L-meta-113054	15:08:27	RES PR_AJENO_ANTES_1
+L-meta-114050	15:08:43	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112835	15:08:43	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112728	15:08:44	RES PR_AJENO_ANTES_1
+L-meta-113876	15:12:22	RES PR_AJENO_ANTES_1
+L-meta-113722	15:12:34	RES PR_AJENO_ANTES_1
+L-meta-112591	15:12:47	RES PR_AJENO_ANTES_1
+L-meta-113422	15:13:20	RES PR_AJENO_ANTES_1
+L-meta-112087	15:14:31	RES PR_AJENO_ANTES_2
+L-meta-113458	15:15:03	RES PR_AJENO_ANTES_1
+L-meta-113181	15:15:23	RES PR_AJENO_ANTES_1
+L-meta-113004	15:53:52	RES PR_AJENO_ANTES_1
+L-meta-114185	15:54:08	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112936	15:54:08	RES PR_AJENO_ANTES_1
+L-meta-113309	15:54:36	RES PR_AJENO_ANTES_1
+L-meta-113270	15:56:00	RES PR_AJENO_ANTES_1
+L-meta-114227	15:56:19	RES PR_AJENO_ANTES_1
+L-meta-112323	15:56:39	RES PR_AJENO_ANTES_1
+L-meta-114330	15:58:02	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-112083	15:58:18	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
+L-meta-113273	15:58:29	RES PR_AJENO_ANTES_1
+L-meta-113484	15:59:25	RES PR_AJENO_ANTES_1
+L-meta-114359	15:59:38	GEN alueError('table is not anti-monotone') ValueError: table is not anti-monotone 
