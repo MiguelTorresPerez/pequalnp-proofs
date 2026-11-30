@@ -1,0 +1,33 @@
+name: lee
+on:
+  push:
+    branches: ['lee']
+permissions:
+  contents: write
+jobs:
+  l:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lee veredictos de nuestros PRs upstream (solo lectura)
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+        run: |
+          R=open-goat/pequalnp-proofs
+          { [ -f prs.txt ] && tr -cs '0-9' '\n' < prs.txt; for p in 1 2 3; do gh api -X GET search/issues -f q="repo:$R is:pr is:open author:MiguelTorresPerez" -f per_page=100 -f page=$p --jq '.items[].number'; done; } | grep -E '^[0-9]+$' | sort -un > lista.txt
+          printf 'pr\ttitulo\testado\tfusionado\tultimo_commit\tn_coment\tultimo_veredicto\thora_veredicto\tautor\textracto\n' > veredictos.tsv
+          : > comentarios.txt
+          while read n; do
+            pj=$(gh api repos/$R/pulls/$n 2>/dev/null) || continue
+            t=$(echo "$pj" | jq -r .title); st=$(echo "$pj" | jq -r .state); mg=$(echo "$pj" | jq -r '.merged_at // "-"')
+            lc=$(gh api "repos/$R/pulls/$n/commits?per_page=100" --jq '.[-1].commit.committer.date' 2>/dev/null)
+            cj=$(gh api "repos/$R/issues/$n/comments?per_page=100" 2>/dev/null || echo '[]')
+            nc=$(echo "$cj" | jq length)
+            v=$(echo "$cj" | jq -r '[.[] | select(.body|test("ACCEPTED|FAULT|REJECTED|TIMEOUT|time limit|timed out";"i"))] | last | if . then [ (.body|capture("(?<v>ACCEPTED|FAULT|REJECTED)")?.v // "OTRO"), .created_at, .user.login, (.body|gsub("[\\t\\n\\r]+";" ")|.[0:240]) ] | @tsv else "-\t-\t-\t-" end')
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$n" "$t" "$st" "$mg" "$lc" "$nc" "$v" >> veredictos.tsv
+            echo "$cj" | jq -r --arg n "$n" '.[] | "=== #\($n) \(.user.login) \(.author_association) \(.created_at)\n\(.body)"' >> comentarios.txt
+          done < lista.txt
+          wc -l veredictos.tsv
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add veredictos.tsv comentarios.txt lista.txt; git commit -q -m "veredictos $(date -u +%H:%M)" && git push -q origin HEAD:lee || true
