@@ -1,0 +1,26 @@
+name: cierra
+on:
+  push:
+    branches: ['cierra']
+permissions:
+  contents: write
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cierra PRs propios en upstream
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+        run: |
+          : > resultado.txt
+          for n in $(grep -o '^[0-9]\+' cierra.txt); do
+            a=$(gh api repos/open-goat/pequalnp-proofs/pulls/$n --jq '.user.login + " " + .state + " " + .title')
+            set -- $a
+            if [ "$1" = "MiguelTorresPerez" ] && [ "$2" = "open" ]; then
+              gh api -X PATCH repos/open-goat/pequalnp-proofs/pulls/$n -f state=closed --jq '"\(.number) \(.state) \(.title)"' >> resultado.txt 2>&1 || echo "$n ERROR" >> resultado.txt
+            else echo "$n NO_TOCADO ($a)" >> resultado.txt; fi
+          done
+          cat resultado.txt
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add resultado.txt; git commit -q -m "resultado" && git push -q origin HEAD:cierra || true
