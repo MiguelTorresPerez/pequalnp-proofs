@@ -1,0 +1,29 @@
+upstream 45adef367a L-meta-78734 (#84352); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 280 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+vigia hasta 07:24:08
+19:44:10 nuevos 990113 990110 990107 990104 
+20:30:03 parada por control
+fin 20:30:05;       4 SIMULACRO_OK 
+
+== 20:30:05 RES
+      4 SIMULACRO_OK
+L-meta-990104	SIMULACRO_OK	35
+L-meta-990107	SIMULACRO_OK	43
+L-meta-990113	SIMULACRO_OK	45
+L-meta-990110	SIMULACRO_OK	46
+== PUSH_ERR
+== GEN
+      1 STATUS OK 20
+      2 STATUS OK V=
+      1 STATUS OK n=
+19:44:10	990104	STATUS OK 20 puertas 0.00 s lado7	0
+19:44:10	990107	STATUS OK V=7 mono8	0
+19:44:10	990113	STATUS OK V=7 valor8	0
+19:44:10	990110	STATUS OK n=8 N=16 sideneg	0
