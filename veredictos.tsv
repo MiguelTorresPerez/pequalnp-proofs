@@ -1,0 +1,67 @@
+pr	titulo	estado	fusionado	ultimo_commit	n_coment	ultimo_veredicto	hora_veredicto	autor	extracto
+40372	L-meta-26662	open	-	2026-11-27T16:52:16Z	1	ACCEPTED	2026-11-27T18:12:51Z	pequalnp-intake[bot]	Checked on the base repository at commit `75e8ee0864`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46039043188 This is an automatic message. A new commit on this pull request is checked again
+59072	L-meta-57102	open	-	2026-11-28T18:34:40Z	1	ACCEPTED	2026-11-28T21:17:00Z	pequalnp-intake[bot]	Checked on the base repository at commit `a4c4e257a4`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46183676879 This is an automatic message. A new commit on this pull request is checked again
+59101	L-meta-55506	open	-	2026-11-28T18:35:41Z	1	ACCEPTED	2026-11-28T21:14:50Z	pequalnp-intake[bot]	Checked on the base repository at commit `b5b11d95e9`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46183683966 This is an automatic message. A new commit on this pull request is checked again
+59277	L-meta-56885	open	-	2026-11-28T18:37:50Z	1	ACCEPTED	2026-11-28T21:29:28Z	pequalnp-intake[bot]	Checked on the base repository at commit `cf26a1ba66`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46183732411 This is an automatic message. A new commit on this pull request is checked again
+60349	L-meta-54767	open	-	2026-11-28T19:03:49Z	1	ACCEPTED	2026-11-28T22:11:33Z	pequalnp-intake[bot]	Checked on the base repository at commit `7ca758171c`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46189182368 This is an automatic message. A new commit on this pull request is checked again
+60962	L-meta-57587	open	-	2026-11-28T19:40:30Z	1	ACCEPTED	2026-11-28T21:48:27Z	pequalnp-intake[bot]	Checked on the base repository at commit `34bc01e2c3`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46192619994 This is an automatic message. A new commit on this pull request is checked again
+81820	L-meta-71315	open	-	2026-11-29T20:32:00Z	0	-	-	-	-
+89188	L-lib-3091	open	-	2026-11-30T11:09:37Z	3	FAULT	2026-11-30T11:01:49Z	pequalnp-intake[bot]	Checked on the base repository at commit `e3a6969400`. **FAULT (checker exit 3)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46404325742 This is an automatic message. A new commit on this pull request is checked again.
+89585	L-meta-93561	open	-	2026-11-30T12:36:11Z	3	ACCEPTED	2026-11-30T12:33:35Z	pequalnp-intake[bot]	Checked on the base repository at commit `810b648262`. **ACCEPTED (checker exit 0)** Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46404363960 This is an automatic message. A new commit on this pull request is checked again
+94798	L-meta-96399	open	-	2026-11-30T04:12:05Z	0	-	-	-	-
+94965	L-meta-96947	open	-	2026-11-30T04:16:55Z	0	-	-	-	-
+95028	L-meta-96793	open	-	2026-11-30T04:18:34Z	0	-	-	-	-
+95188	L-meta-96805	open	-	2026-11-30T04:24:12Z	0	-	-	-	-
+98827	L-meta-99459	open	-	2026-11-30T06:30:14Z	0	-	-	-	-
+98968	L-meta-99761	open	-	2026-11-30T06:35:11Z	0	-	-	-	-
+100374	L-meta-100810	open	-	2026-11-30T07:01:46Z	0	-	-	-	-
+100499	L-meta-100907	open	-	2026-11-30T15:39:14Z	1	OTRO	2026-11-30T08:08:39Z	pequalnp-intake[bot]	The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.
+101851	L-meta-103014	open	-	2026-11-30T07:26:41Z	0	-	-	-	-
+101858	L-meta-101709	open	-	2026-11-30T07:27:00Z	0	-	-	-	-
+101876	L-meta-103705	open	-	2026-11-30T07:27:02Z	0	-	-	-	-
+102111	L-meta-101848	open	-	2026-11-30T14:59:10Z	1	OTRO	2026-11-30T08:40:15Z	pequalnp-intake[bot]	The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.
+102302	L-meta-103342	open	-	2026-11-30T07:33:41Z	0	-	-	-	-
+102474	L-meta-104045	open	-	2026-11-30T07:36:25Z	0	-	-	-	-
+103209	L-meta-103746	open	-	2026-11-30T07:48:02Z	0	-	-	-	-
+103327	L-meta-103037	open	-	2026-11-30T07:50:52Z	0	-	-	-	-
+103644	L-meta-102998	open	-	2026-11-30T07:56:38Z	0	-	-	-	-
+104493	L-meta-102005	open	-	2026-11-30T08:11:45Z	0	-	-	-	-
+105759	L-meta-105687	open	-	2026-11-30T08:36:05Z	0	-	-	-	-
+105825	L-meta-104927	open	-	2026-11-30T14:52:57Z	1	OTRO	2026-11-30T09:54:16Z	pequalnp-intake[bot]	The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.
+106243	L-meta-105139	open	-	2026-11-30T08:45:24Z	0	-	-	-	-
+106285	L-meta-106042	open	-	2026-11-30T08:46:05Z	0	-	-	-	-
+106336	L-meta-106077	open	-	2026-11-30T15:28:45Z	0	-	-	-	-
+106441	L-meta-106034	open	-	2026-11-30T15:17:58Z	0	-	-	-	-
+107071	L-meta-106722	open	-	2026-11-30T09:08:23Z	0	-	-	-	-
+107159	L-meta-107117	open	-	2026-11-30T09:09:10Z	0	-	-	-	-
+107360	L-meta-106606	open	-	2026-11-30T09:13:06Z	0	-	-	-	-
+107639	L-meta-106738	open	-	2026-11-30T09:16:16Z	0	-	-	-	-
+107655	L-meta-106684	open	-	2026-11-30T09:16:23Z	0	-	-	-	-
+107780	L-meta-107293	open	-	2026-11-30T09:20:02Z	0	-	-	-	-
+107796	L-meta-107286	open	-	2026-11-30T15:24:34Z	0	-	-	-	-
+107810	L-meta-107087	open	-	2026-11-30T15:07:17Z	0	-	-	-	-
+107821	L-meta-107258	open	-	2026-11-30T15:26:41Z	0	-	-	-	-
+107867	L-meta-106576	open	-	2026-11-30T15:47:06Z	0	-	-	-	-
+107882	L-meta-107236	open	-	2026-11-30T09:24:27Z	0	-	-	-	-
+107924	L-meta-107226	open	-	2026-11-30T15:00:48Z	0	-	-	-	-
+107983	L-meta-107250	open	-	2026-11-30T09:30:03Z	0	-	-	-	-
+108480	L-meta-107577	open	-	2026-11-30T15:43:16Z	0	-	-	-	-
+108481	L-meta-108165	open	-	2026-11-30T15:13:45Z	0	-	-	-	-
+108545	L-meta-108097	open	-	2026-11-30T15:05:25Z	0	-	-	-	-
+108616	L-meta-107596	open	-	2026-11-30T09:49:55Z	0	-	-	-	-
+108759	L-meta-108210	open	-	2026-11-30T09:52:11Z	0	-	-	-	-
+108772	L-meta-107816	open	-	2026-11-30T14:48:14Z	0	-	-	-	-
+108817	L-meta-107570	open	-	2026-11-30T09:52:43Z	0	-	-	-	-
+108851	L-meta-107575	open	-	2026-11-30T09:52:59Z	0	-	-	-	-
+109207	L-meta-108054	open	-	2026-11-30T09:58:56Z	0	-	-	-	-
+109221	L-meta-107719	open	-	2026-11-30T15:45:14Z	0	-	-	-	-
+109930	L-meta-108476	open	-	2026-11-30T10:16:37Z	0	-	-	-	-
+110021	L-meta-108650	open	-	2026-11-30T15:09:03Z	0	-	-	-	-
+110075	L-meta-108425	open	-	2026-11-30T15:15:40Z	0	-	-	-	-
+110084	L-meta-109045	open	-	2026-11-30T15:11:52Z	0	-	-	-	-
+110330	L-meta-108667	open	-	2026-11-30T14:57:57Z	1	OTRO	2026-11-30T11:36:57Z	pequalnp-intake[bot]	The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.
+110392	L-meta-108443	open	-	2026-11-30T15:41:09Z	0	-	-	-	-
+110400	L-meta-109142	open	-	2026-11-30T15:36:22Z	0	-	-	-	-
+110686	L-meta-108272	open	-	2026-11-30T10:29:43Z	1	OTRO	2026-11-30T15:42:22Z	pequalnp-intake[bot]	The check of this proof ran past the time limit of 20 minutes. It is being run once more; there is nothing you need to do. This is an automatic message.
+116421	L-meta-95798	open	-	2026-11-30T14:15:44Z	0	-	-	-	-
+118995	L-meta-115100	open	-	2026-11-30T15:47:30Z	0	-	-	-	-
