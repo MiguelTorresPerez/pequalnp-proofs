@@ -1,0 +1,38 @@
+upstream c0c656cba4 L-meta-93944 (#91613); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 275 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+vigia hasta 10:41:59
+23:02:03 nuevos 990161 990158 990155 990152 990149 990146 
+23:02:44 nuevos 25157 
+23:07:04 parada por control
+fin 23:07:06;       6 SIMULACRO_OK 
+
+== 23:07:06 RES
+      6 SIMULACRO_OK
+L-meta-990146	SIMULACRO_OK	32
+L-meta-990149	SIMULACRO_OK	38
+L-meta-990155	SIMULACRO_OK	47
+L-meta-990161	SIMULACRO_OK	50
+L-meta-990158	SIMULACRO_OK	50
+L-meta-990152	SIMULACRO_OK	55
+== PUSH_ERR
+== GEN
+      1 FileNotFound
+      1 STATUS OK 20
+      2 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+23:02:03	990161	STATUS OK V=7 valor8	0
+23:02:03	990158	STATUS OK n=8 N=16 sideneg	0
+23:02:03	990152	STATUS OK neg L_meta_990152 mode=nonmono_fnot nodes=8 bytes=219594 t=0.11s -> /pq/trabajo/gen/L_meta_990152.lean lit3	0
+23:02:05	990146	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.94s dos_salidas	2
+23:02:44	25157	FileNotFoundError: [Errno 2] No such file or directory: '/pq/trabajo/motores/lit3/lit3_pos.cpp' lit3	0
