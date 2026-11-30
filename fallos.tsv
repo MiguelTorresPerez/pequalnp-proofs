@@ -1,0 +1,26 @@
+L-meta-107736	10:50:22	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-107501	10:50:22	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-107391	10:50:28	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-107826	10:50:28	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-107421	10:50:36	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-108059	10:50:36	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-108179	10:50:42	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-107537	10:50:48	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-108174	10:50:48	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-108266	10:50:49	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-108628	10:50:54	RES PR_AJENO_ANTES_3
+L-meta-107415	10:50:55	RES NO_VIVO_O_PR_EN_GAPS
+L-meta-108721	10:51:00	RES PR_AJENO_ANTES_1
+L-meta-108544	10:51:05	RES PR_AJENO_ANTES_1
+L-meta-108443	10:51:08	RES PR_AJENO_ANTES_1
+L-meta-108921	10:51:12	RES PR_AJENO_ANTES_1
+L-meta-108476	10:51:14	RES PR_AJENO_ANTES_1
+L-meta-109045	10:51:17	RES PR_AJENO_ANTES_1
+L-meta-108650	10:51:21	RES PR_AJENO_ANTES_1
+L-meta-109337	11:33:20	RES PR_AJENO_ANTES_1
+L-meta-110088	11:54:41	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-109414	11:54:49	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-109512	11:55:13	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-110010	11:57:51	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-109508	11:58:35	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-109609	11:58:51	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
