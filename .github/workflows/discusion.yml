@@ -19,7 +19,7 @@ jobs:
           if [ -f consulta.txt ]; then
             N=$(head -1 consulta.txt | tr -cd 0-9)
             gh api graphql -f query="query{repository(owner:\"open-goat\",name:\"pequalnp-proofs\"){discussion(number:$N){comments(last:10){totalCount nodes{author{login} createdAt authorAssociation body}}}}}" --jq '.data.repository.discussion.comments | "COMENTARIOS \(.totalCount)", (.nodes[] | "--- \(.author.login) \(.authorAssociation) \(.createdAt)\n\(.body)")'
-            gh api graphql -f query="query{repository(owner:\"open-goat\",name:\"pequalnp-proofs\"){discussion(number:$N){comments(last:20){totalCount nodes{author{login} createdAt authorAssociation body replies(last:10){totalCount nodes{author{login} createdAt body}}}}}}}" > respuesta.json
+            gh api graphql -f query="query{repository(owner:\"open-goat\",name:\"pequalnp-proofs\"){discussion(number:$N){title body createdAt author{login} comments(last:20){totalCount nodes{author{login} createdAt authorAssociation body replies(last:10){totalCount nodes{author{login} createdAt body}}}}}}}" > respuesta.json
             git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
             git add respuesta.json; git commit -q -m "respuesta" && git push -q origin HEAD:discusion || true
           fi
