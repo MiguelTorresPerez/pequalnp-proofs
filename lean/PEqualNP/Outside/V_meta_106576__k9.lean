@@ -489,9 +489,9 @@ theorem frF_size {z lsb T : ℕ} : ∀ {k : ℕ} {S : Finset ℕ}, FrF z lsb T k
     omega
 
 def covF : List ℕ → ℕ → ℕ → Bool
-  | [], o, t0 => decide (o = 0) || decide (t0 = 0)
+  | [], o, t0 => Nat.beq o 0 || Nat.beq t0 0
   | w :: l, o, t0 =>
-    if decide (o = 0) || decide (t0 = 0) then true
+    if Nat.beq o 0 || Nat.beq t0 0 then true
     else
       let ow := o &&& w
       let tw := t0 &&& w
@@ -513,9 +513,9 @@ theorem covF_ok : ∀ (l : List ℕ) (o t0 : ℕ), o < 2 ^ 128 → t0 < 2 ^ 128 
   | [], o, t0, _, _, h => by
     unfold covF
     by_cases ho : o = 0
-    · simp [ho]
+    · subst ho; rfl
     · by_cases ht : t0 = 0
-      · simp [ht]
+      · subst ht; cases o <;> rfl
       · obtain ⟨p, hp⟩ := ex_testBit_ne_zero ho
         obtain ⟨q, hq⟩ := ex_testBit_ne_zero ht
         obtain ⟨w, hw, _⟩ := h p q hp hq
@@ -619,9 +619,18 @@ theorem cstz_canon_iff {z lsb w : ℕ} (hl : z.testBit lsb = true) :
     · rw [← canon_and_eq z lsb w, h, canon_zero]
     · rw [← canon_and_eq z lsb w, h, canon_self z lsb hl]
 
+theorem nat_beq_false {a b : ℕ} : Nat.beq a b = false ↔ a ≠ b := by
+  rw [Bool.eq_false_iff, ne_eq, Nat.beq_eq]
+
+theorem nat_blt_false {a b : ℕ} : Nat.blt a b = false ↔ ¬ (a < b) := by
+  rw [Bool.eq_false_iff, ne_eq, Nat.blt_eq]
+
+theorem nat_ble_false {a b : ℕ} : Nat.ble a b = false ↔ ¬ (a ≤ b) := by
+  rw [Bool.eq_false_iff, ne_eq, Nat.ble_eq]
+
 def cstz (z w : ℕ) : Bool :=
   let x := w &&& z
-  decide (x = 0) || decide (x = z)
+  Nat.beq x 0 || Nat.beq x z
 
 theorem cstz_op4 {z1 lsb1 z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testBit lsb2 = true)
     (d a b : ℕ) (ha : cstz z2 a = true) :
@@ -631,7 +640,7 @@ theorem cstz_op4 {z1 lsb1 z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testB
   rw [heq]
   have hca : canon z2 lsb2 a = 0 := by
     rw [cstz_canon_iff hl2]
-    simpa [cstz] using ha
+    simpa [cstz, Nat.beq_eq] using ha
   rw [hca]
   rcases op4_triv hl2 d' 0 (canon z2 lsb2 b) (canon_zero z2 lsb2) (canon_idem z2 lsb2 b hl2) (Or.inl rfl)
     with h | h | h
@@ -642,10 +651,10 @@ theorem cstz_op4 {z1 lsb1 z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testB
 theorem cstz_op4_2 {z1 lsb1 z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testBit lsb2 = true)
     (d a b : ℕ) (ha : cstz z2 a = true) (hb : cstz z2 b = true) :
     cstz z2 (op4 z1 lsb1 d a b) = true := by
-  rw [cstz, Bool.or_eq_true, decide_eq_true_eq, decide_eq_true_eq, ← cstz_canon_iff hl2]
+  rw [cstz, Bool.or_eq_true, Nat.beq_eq, Nat.beq_eq, ← cstz_canon_iff hl2]
   rcases cstz_op4 hsub hl2 d a b ha with h | h
   · exact h
-  · rw [h, cstz_canon_iff hl2]; simpa [cstz] using hb
+  · rw [h, cstz_canon_iff hl2]; simpa [cstz, Nat.beq_eq] using hb
 
 theorem card_ins_le (z x : ℕ) (U : Finset ℕ) :
     ((insert x U).filter fun w => cstz z w = true).card ≤
@@ -728,7 +737,7 @@ theorem projF {z1 lsb1 T z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testBi
     · push Not at hc
       simp only [Bool.not_eq_true] at hc
       by_cases heqc : canon z2 lsb2 a = canon z2 lsb2 b
-      · have ha0 : canon z2 lsb2 a ≠ 0 := by rw [Ne, cstz_canon_iff hl2]; simpa [cstz] using hc.1
+      · have ha0 : canon z2 lsb2 a ≠ 0 := by rw [Ne, cstz_canon_iff hl2]; simpa [cstz, nat_beq_false] using hc.1
         obtain ⟨d', _, eop⟩ := op4_proj (z1 := z1) (lsb1 := lsb1) hsub hl2 d a b
         have hvin : canon z2 lsb2 (op4 z1 lsb1 d a b) ∈ Cl0 (ImF z2 lsb2 (insert a (insert b U))) := by
           rw [eop]
@@ -772,46 +781,71 @@ theorem projF {z1 lsb1 T z2 lsb2 : ℕ} (hsub : z2 &&& z1 = z2) (hl2 : z2.testBi
 section S
 variable (z0 lsb0 T T1 T0 : ℕ) (R : List ((ℕ × ℕ) × ℕ))
 
-def nw (v : ℕ) (l : List ℕ) : Bool :=
-  !(decide (v = 0)) && !(l.any fun x => decide (x = v))
+def nw (v : ℕ) : List ℕ → Bool
+  | [] => !(Nat.beq v 0)
+  | x :: xs => !(Nat.beq v 0) && !(Nat.beq x v) && nwGo v xs
+where
+  nwGo (v : ℕ) : List ℕ → Bool
+    | [] => true
+    | x :: xs => !(Nat.beq x v) && nwGo v xs
 
-def rmv (a b : ℕ) (l : List ℕ) : List ℕ := l.filter fun x => !(decide (x = a)) && !(decide (x = b))
+def rmv (a b : ℕ) : List ℕ → List ℕ
+  | [] => []
+  | x :: xs => if Nat.beq x a || Nat.beq x b then rmv a b xs else x :: rmv a b xs
 
 def isT (l : List ℕ) : Bool :=
   match l with
-  | [x] => decide (x = T)
+  | [x] => Nat.beq x T
   | _ => false
 
 def klt (d a b d' a' b' : ℕ) : Bool :=
-  decide (a < a') || (decide (a = a') && (decide (b < b') || (decide (b = b') && decide (d < d'))))
+  Nat.blt a a' || (Nat.beq a a' && (Nat.blt b b' || (Nat.beq b b' && Nat.blt d d')))
 
 def alw (pr : ℕ × ℕ × ℕ × ℕ) (d a b : ℕ) : Bool :=
-  decide (pr.1 = 0) || decide (a = pr.1) || decide (b = pr.1) || klt pr.2.1 pr.2.2.1 pr.2.2.2 d a b
+  Nat.beq pr.1 0 || Nat.beq a pr.1 || Nat.beq b pr.1 || klt pr.2.1 pr.2.2.1 pr.2.2.2 d a b
 
 def trivz (rz v : ℕ) (l : List ℕ) : Bool :=
   let vz := v &&& rz
   let vzc := rz - vz
-  decide (vz = 0) || decide (vz = rz) || l.any fun w =>
-    let wz := w &&& rz
-    decide (wz = vz) || decide (wz = vzc)
+  Nat.beq vz 0 || Nat.beq vz rz || go vz vzc l
+where
+  go (vz vzc : ℕ) : List ℕ → Bool
+    | [] => false
+    | w :: ws =>
+      let wz := w &&& rz
+      Nat.beq wz vz || Nat.beq wz vzc || go vz vzc ws
+
+def updGo (v : ℕ) (l : List ℕ) : List ((ℕ × ℕ) × ℕ) → List ℕ → List ℕ
+  | [], _ => []
+  | _, [] => []
+  | e :: rs, n :: ns => (if trivz e.1.1 v l = true then n else n + 1) :: updGo v l rs ns
 
 def upd (v : ℕ) (l : List ℕ) (nz : List ℕ) : List ℕ :=
-  (R.zip nz).map fun e => if trivz e.1.1.1 v l = true then e.2 else e.2 + 1
+  updGo v l R nz
 
-def czc (rz : ℕ) (l : List ℕ) : ℕ := l.countP fun w => cstz rz w
+def czc (rz : ℕ) : List ℕ → ℕ
+  | [] => 0
+  | w :: ws => (if cstz rz w then 1 else 0) + czc rz ws
+
+def bokGo (k : ℕ) (l : List ℕ) : List ((ℕ × ℕ) × ℕ) → List ℕ → Bool
+  | [], _ => true
+  | _, [] => true
+  | e :: rs, n :: ns => Nat.ble (e.2 + czc e.1.1 l) (n + k) && bokGo k l rs ns
 
 def bok (k : ℕ) (l : List ℕ) (nz : List ℕ) : Bool :=
-  (R.zip nz).all fun e => decide (e.1.2 + czc e.1.1.1 l ≤ e.2 + k)
+  bokGo k l R nz
 
 def mkB (d a b : ℕ) (l : List ℕ) (pr : ℕ × ℕ × ℕ × ℕ) (nz : List ℕ) (k : ℕ) :
     List (List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ) :=
-  let v := op4 z0 lsb0 d a b
-  if (alw pr d a b && nw v l) = true then
-    let r := rmv a b l
-    let p2 := (v, d, a, b)
-    let n2 := upd R v l nz
-    ([v :: r, v :: a :: r, v :: b :: r, v :: a :: b :: r].filter fun c => decide (c.length ≤ k + 1)).map
-      fun c => (c, p2, n2)
+  if alw pr d a b = true then
+    let v := op4 z0 lsb0 d a b
+    if nw v l = true then
+      let r := rmv a b l
+      let p2 := (v, d, a, b)
+      let n2 := upd R v l nz
+      ([v :: r, v :: a :: r, v :: b :: r, v :: a :: b :: r].filter fun c => Nat.ble c.length (k + 1)).map
+        fun c => (c, p2, n2)
+    else []
   else []
 
 def kids (k : ℕ) (l : List ℕ) (pr : ℕ × ℕ × ℕ × ℕ) (nz : List ℕ) :
@@ -823,13 +857,39 @@ def kids (k : ℕ) (l : List ℕ) (pr : ℕ × ℕ × ℕ × ℕ) (nz : List ℕ
     else []
 
 def prn (k : ℕ) (l : List ℕ) (nz : List ℕ) : Bool :=
-  decide (k + 2 < l.length) || !(covF l T1 T0) || !(bok R (k + 1) l nz)
+  if Nat.blt (k + 2) l.length then true
+  else if !(bok R (k + 1) l nz) then true
+  else !(covF l T1 T0)
+
+def allPairAux (p : ℕ → ℕ → Bool) (a : ℕ) : List ℕ → Bool
+  | [] => true
+  | b :: ys => (if Nat.blt a b then p a b else if Nat.blt b a then p b a else true) && allPairAux p a ys
+
+def allPair (p : ℕ → ℕ → Bool) : List ℕ → Bool
+  | [] => true
+  | a :: xs => allPairAux p a xs && allPair p xs
 
 def srch (k : ℕ) : List ℕ → (ℕ × ℕ × ℕ × ℕ) → List ℕ → Bool :=
   Nat.rec (motive := fun _ => List ℕ → (ℕ × ℕ × ℕ × ℕ) → List ℕ → Bool)
     (fun l _ _ => !(isT T l))
-    (fun k Rec l pr nz => prn T1 T0 R k l nz ||
-      (kids z0 lsb0 R k l pr nz).all fun e => Rec e.1 e.2.1 e.2.2) k
+    (fun k Rec l pr nz =>
+      if prn T1 T0 R k l nz then true
+      else
+        let lim := k + 1
+        let tryOp (a b d : ℕ) : Bool :=
+          if alw pr d a b then
+            let v := op4 z0 lsb0 d a b
+            if nw v l then
+              let r := rmv a b l
+              let rl := r.length
+              let p2 := (v, d, a, b)
+              let n2 := upd R v l nz
+              (if Nat.ble (rl + 1) lim then Rec (v :: r) p2 n2 else true) &&
+              (if Nat.ble (rl + 2) lim then Rec (v :: a :: r) p2 n2 && Rec (v :: b :: r) p2 n2 else true) &&
+              (if Nat.ble (rl + 3) lim then Rec (v :: a :: b :: r) p2 n2 else true)
+            else true
+          else true
+        allPair (fun a b => tryOp a b 0 && tryOp a b 1 && tryOp a b 2 && tryOp a b 3) l) k
 
 def sJ (j : ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ) : Bool :=
   srch z0 lsb0 T T1 T0 R j.1 j.2.1 j.2.2.1 j.2.2.2
@@ -910,11 +970,11 @@ theorem sJ_of_skipF {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)}
       cases xs with
       | nil =>
         have hnx : x ≠ T := fun h => hT (h ▸ List.mem_cons_self ..)
-        simp [isT, hnx]
+        simp [isT, Nat.beq_eq, hnx]
       | cons y ys => simp [isT]
   | succ k =>
     simp only [skipJF] at hs
-    simp only [sJ, srch, hs, Bool.true_or]
+    simp only [sJ, srch, hs, ite_true]
 
 theorem chkF_of_live {z0 lsb0 T T1 T0 L : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {b : List ℕ}
     {J1 : List (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)}
@@ -934,6 +994,130 @@ theorem chkF_of_live {z0 lsb0 T T1 T0 L : ℕ} {R : List ((ℕ × ℕ) × ℕ)} 
       rw [← hfilt, List.mem_filter]
       exact ⟨hj, by simp [hs]⟩
     exact List.all_eq_true.1 hJ1 j hmem
+
+theorem mem_rmv {a b x : ℕ} : ∀ {l : List ℕ}, x ∈ rmv a b l ↔ x ∈ l ∧ x ≠ a ∧ x ≠ b
+  | [] => by simp [rmv]
+  | y :: ys => by
+    unfold rmv
+    by_cases hy : (Nat.beq y a || Nat.beq y b) = true
+    · rw [if_pos hy]
+      simp only [Bool.or_eq_true, Nat.beq_eq] at hy
+      rw [mem_rmv]
+      constructor
+      · rintro ⟨h1, h2, h3⟩; exact ⟨List.mem_cons_of_mem _ h1, h2, h3⟩
+      · rintro ⟨h1, h2, h3⟩
+        rcases List.mem_cons.1 h1 with rfl | h1
+        · rcases hy with rfl | rfl <;> contradiction
+        · exact ⟨h1, h2, h3⟩
+    · rw [if_neg hy]
+      have hy' : (Nat.beq y a || Nat.beq y b) = false := Bool.eq_false_iff.mpr hy
+      simp only [Bool.or_eq_false_iff, nat_beq_false] at hy'
+      simp only [List.mem_cons, mem_rmv]
+      constructor
+      · rintro (rfl | ⟨h1, h2, h3⟩)
+        · exact ⟨Or.inl rfl, hy'.1, hy'.2⟩
+        · exact ⟨Or.inr h1, h2, h3⟩
+      · rintro ⟨rfl | h1, h2, h3⟩
+        · exact Or.inl rfl
+        · exact Or.inr ⟨h1, h2, h3⟩
+
+theorem allPairAux_true {p : ℕ → ℕ → Bool} {a : ℕ} :
+    ∀ {ys : List ℕ}, allPairAux p a ys = true → ∀ b ∈ ys, a < b → p a b = true
+  | [], _, _, hb, _ => by simp at hb
+  | y :: ys, h, b, hb, hlt => by
+    simp only [allPairAux, Bool.and_eq_true] at h
+    rcases List.mem_cons.1 hb with rfl | hmem
+    · simp only [Nat.blt_eq.mpr hlt, ite_true] at h; exact h.1
+    · exact allPairAux_true h.2 b hmem hlt
+
+theorem allPairAux_true2 {p : ℕ → ℕ → Bool} {b : ℕ} :
+    ∀ {ys : List ℕ}, allPairAux p b ys = true → ∀ a ∈ ys, a < b → p a b = true
+  | [], _, _, ha, _ => by simp at ha
+  | y :: ys, h, a, ha, hlt => by
+    simp only [allPairAux, Bool.and_eq_true] at h
+    rcases List.mem_cons.1 ha with rfl | hmem
+    · have hf : Nat.blt b a = false := nat_blt_false.mpr (by omega)
+      simp only [hf, Bool.false_eq_true, ite_false, Nat.blt_eq.mpr hlt, ite_true] at h; exact h.1
+    · exact allPairAux_true2 h.2 a hmem hlt
+
+theorem allPair_true {p : ℕ → ℕ → Bool} :
+    ∀ {l : List ℕ}, allPair p l = true → ∀ a ∈ l, ∀ b ∈ l, a < b → p a b = true
+  | [], _, _, ha, _, _, _ => by simp at ha
+  | x :: xs, h, a, ha, b, hb, hlt => by
+    simp only [allPair, Bool.and_eq_true] at h
+    rcases List.mem_cons.1 ha with rfl | ha' <;> rcases List.mem_cons.1 hb with rfl | hb'
+    · omega
+    · exact allPairAux_true h.1 b hb' hlt
+    · exact allPairAux_true2 h.1 a ha' hlt
+    · exact allPair_true h.2 a ha' b hb' hlt
+
+theorem allPairAux_of_mem {p : ℕ → ℕ → Bool} {a : ℕ} :
+    ∀ {ys : List ℕ}, (∀ b ∈ ys, a < b → p a b = true) → (∀ b ∈ ys, b < a → p b a = true) →
+      allPairAux p a ys = true
+  | [], _, _ => rfl
+  | y :: ys, h1, h2 => by
+    simp only [allPairAux, Bool.and_eq_true]
+    refine ⟨?_, allPairAux_of_mem (fun b hb => h1 b (List.mem_cons_of_mem _ hb))
+      (fun b hb => h2 b (List.mem_cons_of_mem _ hb))⟩
+    by_cases hlt : a < y
+    · simp [Nat.blt_eq.mpr hlt, h1 y List.mem_cons_self hlt]
+    · have hf : Nat.blt a y = false := nat_blt_false.mpr hlt
+      simp only [hf, Bool.false_eq_true, ite_false]
+      by_cases hy : y < a
+      · simp [Nat.blt_eq.mpr hy, h2 y List.mem_cons_self hy]
+      · have hyf : Nat.blt y a = false := nat_blt_false.mpr hy
+        simp [hyf]
+
+theorem allPair_of_mem {p : ℕ → ℕ → Bool} :
+    ∀ {l : List ℕ}, (∀ a ∈ l, ∀ b ∈ l, a < b → p a b = true) → allPair p l = true
+  | [], _ => rfl
+  | x :: xs, h => by
+    simp only [allPair, Bool.and_eq_true]
+    refine ⟨allPairAux_of_mem (fun b hb => h x List.mem_cons_self b (List.mem_cons_of_mem _ hb))
+      (fun b hb => h b (List.mem_cons_of_mem _ hb) x List.mem_cons_self),
+      allPair_of_mem (fun a ha b hb => h a (List.mem_cons_of_mem _ ha) b (List.mem_cons_of_mem _ hb))⟩
+
+theorem nwGo_ok {v : ℕ} : ∀ {xs : List ℕ}, v ∉ xs → nw.nwGo v xs = true
+  | [], _ => rfl
+  | x :: xs, hv => by
+    simp only [List.mem_cons, not_or] at hv
+    have hx : Nat.beq x v = false := nat_beq_false.mpr (Ne.symm hv.1)
+    simp [nw.nwGo, hx, nwGo_ok hv.2]
+
+theorem nw_ok {v : ℕ} {l : List ℕ} {S : Finset ℕ} (hS : l.toFinset = S) (h : v ∉ Cl0 S) :
+    nw v l = true := by
+  simp only [mem_Cl0, not_or] at h
+  have hv0 : Nat.beq v 0 = false := nat_beq_false.mpr h.2
+  have hvl : v ∉ l := fun hm => h.1 (hS ▸ List.mem_toFinset.2 hm)
+  cases l with
+  | nil => simp [nw, hv0]
+  | cons x xs =>
+    simp only [List.mem_cons, not_or] at hvl
+    have hx : Nat.beq x v = false := nat_beq_false.mpr (Ne.symm hvl.1)
+    simp [nw, hv0, hx, nwGo_ok hvl.2]
+
+theorem mem_mkB {z0 lsb0 k d a b : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {l nz : List ℕ} {pr : ℕ × ℕ × ℕ × ℕ}
+    (ha : a ∈ l) (hb : b ∈ l) (hlt : a < b) (hd : d < 4)
+    (hnw : nw (op4 z0 lsb0 d a b) l = true) (hal : alw pr d a b = true) :
+    ∀ c ∈ [op4 z0 lsb0 d a b :: rmv a b l, op4 z0 lsb0 d a b :: a :: rmv a b l,
+      op4 z0 lsb0 d a b :: b :: rmv a b l, op4 z0 lsb0 d a b :: a :: b :: rmv a b l],
+      c.length ≤ k + 1 →
+      (c, (op4 z0 lsb0 d a b, d, a, b), upd R (op4 z0 lsb0 d a b) l nz) ∈ kids z0 lsb0 R k l pr nz := by
+  intro c hc hlen
+  simp only [kids, List.mem_flatMap]
+  refine ⟨a, ha, b, hb, ?_⟩
+  rw [if_pos hlt]
+  have hm : (c, (op4 z0 lsb0 d a b, d, a, b), upd R (op4 z0 lsb0 d a b) l nz) ∈
+      mkB z0 lsb0 R d a b l pr nz k := by
+    simp only [mkB, hal, ite_true, hnw, List.mem_map, List.mem_filter,
+      Nat.ble_eq, Prod.mk.injEq, true_and, and_true]
+    refine ⟨c, ⟨?_, hlen⟩, rfl⟩
+    simpa using hc
+  rcases (by omega : d = 0 ∨ d = 1 ∨ d = 2 ∨ d = 3) with rfl | rfl | rfl | rfl
+  · simp [hm]
+  · simp [hm]
+  · simp [hm]
+  · simp [hm]
 
 theorem exN_ok {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} :
     ∀ (d : ℕ) (J : List (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)),
@@ -955,31 +1139,105 @@ theorem exN_ok {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} :
     | zero => simpa [ex1] using h2
     | succ k =>
       show srch z0 lsb0 T T1 T0 R (k + 1) l pr nz = true
-      have e : srch z0 lsb0 T T1 T0 R (k + 1) l pr nz = (prn T1 T0 R k l nz ||
-          (kids z0 lsb0 R k l pr nz).all fun e => srch z0 lsb0 T T1 T0 R k e.1 e.2.1 e.2.2) := rfl
+      have e : srch z0 lsb0 T T1 T0 R (k + 1) l pr nz = (if prn T1 T0 R k l nz = true then true else
+          let lim := k + 1
+          let tryOp (a b dd : ℕ) : Bool :=
+            if alw pr dd a b then
+              let v := op4 z0 lsb0 dd a b
+              if nw v l then
+                let r := rmv a b l
+                let rl := r.length
+                let p2 := (v, dd, a, b)
+                let n2 := upd R v l nz
+                (if Nat.ble (rl + 1) lim then srch z0 lsb0 T T1 T0 R k (v :: r) p2 n2 else true) &&
+                (if Nat.ble (rl + 2) lim then srch z0 lsb0 T T1 T0 R k (v :: a :: r) p2 n2 &&
+                  srch z0 lsb0 T T1 T0 R k (v :: b :: r) p2 n2 else true) &&
+                (if Nat.ble (rl + 3) lim then srch z0 lsb0 T T1 T0 R k (v :: a :: b :: r) p2 n2 else true)
+              else true
+            else true
+          allPair (fun a b => tryOp a b 0 && tryOp a b 1 && tryOp a b 2 && tryOp a b 3) l) := rfl
       rw [e]
       by_cases hp : prn T1 T0 R k l nz = true
       · simp [hp]
-      · simp only [ex1, hp, Bool.false_eq_true, if_false, List.all_map] at h2
-        have h3 : (kids z0 lsb0 R k l pr nz).all
-            (fun e => srch z0 lsb0 T T1 T0 R k e.1 e.2.1 e.2.2) = true := by
-          simpa [Function.comp_def, sJ] using h2
-        simp [h3]
+      · simp only [hp, Bool.false_eq_true, ite_false]
+        simp only [ex1, hp, Bool.false_eq_true, if_false, List.all_map] at h2
+        have hk : ∀ x ∈ kids z0 lsb0 R k l pr nz,
+            srch z0 lsb0 T T1 T0 R k x.1 x.2.1 x.2.2 = true := by
+          intro x hx
+          simpa [Function.comp_def, sJ] using List.all_eq_true.1 h2 x hx
+        refine allPair_of_mem fun a ha b hb hlt => ?_
+        have hop : ∀ dd, dd < 4 → (if alw pr dd a b = true then
+            if nw (op4 z0 lsb0 dd a b) l = true then
+              (if Nat.ble ((rmv a b l).length + 1) (k + 1) = true then
+                srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 dd a b :: rmv a b l) (op4 z0 lsb0 dd a b, dd, a, b)
+                  (upd R (op4 z0 lsb0 dd a b) l nz) else true) &&
+              (if Nat.ble ((rmv a b l).length + 2) (k + 1) = true then
+                srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 dd a b :: a :: rmv a b l) (op4 z0 lsb0 dd a b, dd, a, b)
+                  (upd R (op4 z0 lsb0 dd a b) l nz) &&
+                srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 dd a b :: b :: rmv a b l) (op4 z0 lsb0 dd a b, dd, a, b)
+                  (upd R (op4 z0 lsb0 dd a b) l nz) else true) &&
+              (if Nat.ble ((rmv a b l).length + 3) (k + 1) = true then
+                srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 dd a b :: a :: b :: rmv a b l) (op4 z0 lsb0 dd a b, dd, a, b)
+                  (upd R (op4 z0 lsb0 dd a b) l nz) else true)
+            else true else true) = true := by
+          intro dd hdd
+          by_cases hal : alw pr dd a b = true
+          · simp only [hal, ite_true]
+            by_cases hnw : nw (op4 z0 lsb0 dd a b) l = true
+            · simp only [hnw, ite_true]
+              have K := mem_mkB (z0 := z0) (lsb0 := lsb0) (k := k) (R := R) (nz := nz) ha hb hlt hdd hnw hal
+              simp only [Bool.and_eq_true]
+              refine ⟨⟨?_, ?_⟩, ?_⟩
+              · by_cases hlen : Nat.ble ((rmv a b l).length + 1) (k + 1) = true
+                · simp only [hlen, ite_true]
+                  have hle : (rmv a b l).length + 1 ≤ k + 1 := Nat.ble_eq.mp hlen
+                  exact hk _ (K _ (by simp) (by simp only [List.length_cons]; omega))
+                · simp [hlen]
+              · by_cases hlen : Nat.ble ((rmv a b l).length + 2) (k + 1) = true
+                · simp only [hlen, ite_true, Bool.and_eq_true]
+                  have hle : (rmv a b l).length + 2 ≤ k + 1 := Nat.ble_eq.mp hlen
+                  exact ⟨hk _ (K _ (by simp) (by simp only [List.length_cons]; omega)),
+                    hk _ (K _ (by simp) (by simp only [List.length_cons]; omega))⟩
+                · simp [hlen]
+              · by_cases hlen : Nat.ble ((rmv a b l).length + 3) (k + 1) = true
+                · simp only [hlen, ite_true]
+                  have hle : (rmv a b l).length + 3 ≤ k + 1 := Nat.ble_eq.mp hlen
+                  exact hk _ (K _ (by simp) (by simp only [List.length_cons]; omega))
+                · simp [hlen]
+            · simp [hnw]
+          · simp [hal]
+        simp only [Bool.and_eq_true]
+        exact ⟨⟨⟨hop 0 (by omega), hop 1 (by omega)⟩, hop 2 (by omega)⟩, hop 3 (by omega)⟩
 
-theorem mem_rmv {a b x : ℕ} {l : List ℕ} : x ∈ rmv a b l ↔ x ∈ l ∧ x ≠ a ∧ x ≠ b := by
-  simp [rmv, List.mem_filter]
+def ex1Sub (T1 T0 : ℕ) (x : ((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)) :
+    List (((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)) :=
+  (ex1 x.1.1.1 x.1.1.2 (T1 &&& x.1.1.1) (T0 &&& x.1.1.1) x.2.1 x.2.2).map fun j' => (x.1, x.2.1, j')
 
-theorem nw_ok {v : ℕ} {l : List ℕ} {S : Finset ℕ} (hS : l.toFinset = S) (h : v ∉ Cl0 S) :
-    nw v l = true := by
-  simp only [mem_Cl0, not_or] at h
-  obtain ⟨h1, h2⟩ := h
-  have h4 : (l.any fun x => decide (x = v)) = false := by
-    rw [List.any_eq_false]
-    intro x hx e
-    simp only [decide_eq_true_eq] at e
-    subst e
-    exact h1 (by rw [← hS]; exact List.mem_toFinset.2 hx)
-  simp [nw, h2, h4]
+def exNSub (T1 T0 : ℕ) : ℕ →
+    List (((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)) →
+    List (((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ))
+  | 0, J => J
+  | d + 1, J => exNSub T1 T0 d (J.flatMap (ex1Sub T1 T0))
+
+theorem exNSub_ok (T1 T0 : ℕ) :
+    ∀ (d : ℕ) (J : List (((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ))),
+    (exNSub T1 T0 d J).all (fun x => sJ x.1.1.1 x.1.1.2 (canon x.1.1.1 x.1.1.2 T1) (T1 &&& x.1.1.1) (T0 &&& x.1.1.1) x.2.1 x.2.2) = true →
+    J.all (fun x => sJ x.1.1.1 x.1.1.2 (canon x.1.1.1 x.1.1.2 T1) (T1 &&& x.1.1.1) (T0 &&& x.1.1.1) x.2.1 x.2.2) = true := by
+  intro d
+  induction d with
+  | zero => intro J h; exact h
+  | succ d ih =>
+    intro J h
+    have h1 := ih _ h
+    rw [List.all_eq_true] at h1 ⊢
+    intro x hx
+    have hx1 : (ex1 x.1.1.1 x.1.1.2 (T1 &&& x.1.1.1) (T0 &&& x.1.1.1) x.2.1 x.2.2).all
+        (sJ x.1.1.1 x.1.1.2 (canon x.1.1.1 x.1.1.2 T1) (T1 &&& x.1.1.1) (T0 &&& x.1.1.1) x.2.1) = true := by
+      rw [List.all_eq_true]
+      intro j' hj'
+      exact h1 (x.1, x.2.1, j') (List.mem_flatMap.2 ⟨x, hx, List.mem_map.2 ⟨j', hj', rfl⟩⟩)
+    have hx2 := exN_ok 1 [x.2.2] (by simpa [exN] using hx1)
+    simpa using List.all_eq_true.1 hx2 x.2.2 List.mem_cons_self
 
 theorem nodup_single {l : List ℕ} {T : ℕ} (hl : l.Nodup) (h : l.toFinset = {T}) : l = [T] := by
   have hc := List.toFinset_card_of_nodup hl
@@ -991,28 +1249,15 @@ theorem nodup_single {l : List ℕ} {T : ℕ} (hl : l.Nodup) (h : l.toFinset = {
     rw [hx]
   · simp at hc
 
-theorem mem_mkB {z0 lsb0 k d a b : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {l nz : List ℕ} {pr : ℕ × ℕ × ℕ × ℕ}
-    (ha : a ∈ l) (hb : b ∈ l) (hlt : a < b) (hd : d < 4)
-    (hnw : nw (op4 z0 lsb0 d a b) l = true) (hal : alw pr d a b = true) :
-    ∀ c ∈ [op4 z0 lsb0 d a b :: rmv a b l, op4 z0 lsb0 d a b :: a :: rmv a b l,
-      op4 z0 lsb0 d a b :: b :: rmv a b l, op4 z0 lsb0 d a b :: a :: b :: rmv a b l],
-      c.length ≤ k + 1 →
-      (c, (op4 z0 lsb0 d a b, d, a, b), upd R (op4 z0 lsb0 d a b) l nz) ∈ kids z0 lsb0 R k l pr nz := by
-  intro c hc hlen
-  simp only [kids, List.mem_flatMap]
-  refine ⟨a, ha, b, hb, ?_⟩
-  rw [if_pos hlt]
-  have hm : (c, (op4 z0 lsb0 d a b, d, a, b), upd R (op4 z0 lsb0 d a b) l nz) ∈
-      mkB z0 lsb0 R d a b l pr nz k := by
-    simp only [mkB, hnw, hal, Bool.and_self, ite_true, List.mem_map, List.mem_filter,
-      decide_eq_true_eq, Prod.mk.injEq, true_and, and_true]
-    refine ⟨c, ⟨?_, hlen⟩, rfl⟩
-    simpa using hc
-  rcases (by omega : d = 0 ∨ d = 1 ∨ d = 2 ∨ d = 3) with rfl | rfl | rfl | rfl
-  · simp [hm]
-  · simp [hm]
-  · simp [hm]
-  · simp [hm]
+theorem nodup_rmv {a b : ℕ} : ∀ {l : List ℕ}, l.Nodup → (rmv a b l).Nodup
+  | [], _ => List.nodup_nil
+  | y :: ys, h => by
+    rw [List.nodup_cons] at h
+    unfold rmv
+    split_ifs
+    · exact nodup_rmv h.2
+    · rw [List.nodup_cons]
+      exact ⟨fun hm => h.1 (mem_rmv.1 hm).1, nodup_rmv h.2⟩
 
 theorem pick2 {l : List ℕ} {U : Finset ℕ} {a b v : ℕ} {P : List ℕ → Prop} (hab : a ≠ b) (hl : l.Nodup)
     (hS : ∀ x, x ∈ l ↔ x = a ∨ x = b ∨ x ∈ U) (hv : v ∉ l)
@@ -1026,7 +1271,7 @@ theorem pick2 {l : List ℕ} {U : Finset ℕ} {a b v : ℕ} {P : List ℕ → Pr
   have hvr : v ∉ rmv a b l := fun h => hv (mem_rmv.1 h).1
   have har : a ∉ rmv a b l := fun h => (mem_rmv.1 h).2.1 rfl
   have hbr : b ∉ rmv a b l := fun h => (mem_rmv.1 h).2.2 rfl
-  have hr : (rmv a b l).Nodup := hl.filter _
+  have hr : (rmv a b l).Nodup := nodup_rmv hl
   by_cases haU : a ∈ U <;> by_cases hbU : b ∈ U
   · refine ⟨_, ?_, ?_, h4⟩
     · refine List.nodup_cons.2 ⟨?_, List.nodup_cons.2 ⟨?_, List.nodup_cons.2 ⟨hbr, hr⟩⟩⟩
@@ -1212,8 +1457,8 @@ theorem stF_swap {z0 lsb0 : ℕ} {S S1 S2 : Finset ℕ} {d1 a1 b1 d2 a2 b2 : ℕ
 
 theorem klt_total {d a b d' a' b' : ℕ} (h : klt d a b d' a' b' = false) (hne : ¬ (d = d' ∧ a = a' ∧ b = b')) :
     klt d' a' b' d a b = true := by
-  simp only [klt, Bool.or_eq_false_iff, Bool.and_eq_false_iff, decide_eq_false_iff_not] at h
-  simp only [klt, Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq]
+  simp only [klt, Bool.or_eq_false_iff, Bool.and_eq_false_iff, nat_blt_false, nat_beq_false] at h
+  simp only [klt, Bool.or_eq_true, Bool.and_eq_true, Nat.blt_eq, Nat.beq_eq]
   omega
 
 theorem fmF_min {z0 lsb0 T k : ℕ} {S : Finset ℕ} (h : ∃ d a b, FMvF z0 lsb0 T k S d a b) :
@@ -1228,7 +1473,7 @@ theorem fmF_min {z0 lsb0 T k : ℕ} {S : Finset ℕ} (h : ∃ d a b, FMvF z0 lsb
   have hD : ∃ d, FMvF z0 lsb0 T k S d (Nat.find hA) (Nat.find hB) := Nat.find_spec hB
   refine ⟨Nat.find hD, Nat.find hA, Nat.find hB, Nat.find_spec hD, ?_⟩
   intro d' a' b' h'
-  simp only [klt, Bool.or_eq_false_iff, Bool.and_eq_false_iff, decide_eq_false_iff_not]
+  simp only [klt, Bool.or_eq_false_iff, Bool.and_eq_false_iff, nat_blt_false, nat_beq_false]
   have e1 : Nat.find hA ≤ a' := Nat.find_min' hA ⟨d', b', h'⟩
   refine ⟨by omega, ?_⟩
   by_cases ea : a' = Nat.find hA
@@ -1277,16 +1522,20 @@ def BInv (T : ℕ) (R : List ((ℕ × ℕ) × ℕ)) (nz : List ℕ) (S B : Finse
 
 theorem zip_upd (v : ℕ) (l : List ℕ) : ∀ (R : List ((ℕ × ℕ) × ℕ)) (nz : List ℕ), nz.length = R.length →
     R.zip (upd R v l nz) = (R.zip nz).map (fun e => (e.1, if trivz e.1.1.1 v l = true then e.2 else e.2 + 1))
-  | [], _, _ => by simp [upd]
+  | [], _, _ => rfl
   | _ :: _, [], h => by simp at h
   | r :: R, n :: nz, h => by
     have ih := zip_upd v l R nz (by simpa using h)
-    simp only [upd, List.zip_cons_cons, List.map_cons] at ih ⊢
+    simp only [upd, updGo, List.zip_cons_cons, List.map_cons] at ih ⊢
     rw [ih]
 
-theorem len_upd (v : ℕ) (l : List ℕ) (R : List ((ℕ × ℕ) × ℕ)) (nz : List ℕ) (h : nz.length = R.length) :
-    (upd R v l nz).length = R.length := by
-  simp [upd, List.length_zip, h]
+theorem len_upd (v : ℕ) (l : List ℕ) : ∀ (R : List ((ℕ × ℕ) × ℕ)) (nz : List ℕ), nz.length = R.length →
+    (upd R v l nz).length = R.length
+  | [], _, _ => rfl
+  | _ :: _, [], h => by simp at h
+  | r :: R, n :: nz, h => by
+    have ih := len_upd v l R nz (by simpa using h)
+    simpa [upd, updGo] using ih
 
 theorem zip_zero : ∀ (R : List ((ℕ × ℕ) × ℕ)) (e : ((ℕ × ℕ) × ℕ) × ℕ), e ∈ R.zip (R.map fun _ => 0) → e.2 = 0
   | [], _, h => by simp at h
@@ -1307,22 +1556,35 @@ theorem binv_root {T : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {S B : Finset ℕ} 
   · exact mem_ClImF.2 (Or.inl ⟨w, h hw, rfl⟩)
   · exact Or.inr h0
 
+theorem trivz_go_mem {rz v vz vzc : ℕ} (hvz : vz = v &&& rz) (hvzc : vzc = rz - vz) :
+    ∀ {l : List ℕ}, trivz.go rz vz vzc l = true → ∃ w ∈ l, w &&& rz = vz ∨ w &&& rz = vzc
+  | [], h => by simp [trivz.go] at h
+  | w :: ws, h => by
+    simp only [trivz.go, Bool.or_eq_true, Nat.beq_eq] at h
+    rcases h with (hw1 | hw2) | hw3
+    · exact ⟨w, List.mem_cons_self .., Or.inl hw1⟩
+    · exact ⟨w, List.mem_cons_self .., Or.inr hw2⟩
+    · obtain ⟨w', hw', h⟩ := trivz_go_mem hvz hvzc hw3
+      exact ⟨w', List.mem_cons_of_mem _ hw', h⟩
+
 theorem trivz_mem_cl {rz rlsb v : ℕ} (hl : rz.testBit rlsb = true) {l : List ℕ} {S : Finset ℕ}
     (hS : l.toFinset = S) (htr : trivz rz v l = true) :
     canon rz rlsb v ∈ Cl0 (ImF rz rlsb S) := by
-  simp only [trivz, and_sub_eq_xor, Bool.or_eq_true, decide_eq_true_eq, List.any_eq_true] at htr
-  rcases htr with (h0 | h1) | ⟨w, hw, ew | ewc⟩
+  simp only [trivz, Bool.or_eq_true, Nat.beq_eq] at htr
+  rcases htr with (h0 | h1) | hgo
   · exact Or.inr ((cstz_canon_iff hl).2 (Or.inl h0))
   · exact Or.inr ((cstz_canon_iff hl).2 (Or.inr h1))
-  · refine Or.inl (Finset.mem_image.2 ⟨w, by rw [← hS]; exact List.mem_toFinset.2 hw, ?_⟩)
-    rw [← canon_and_eq rz rlsb w, ← canon_and_eq rz rlsb v, ew]
-  · refine Or.inl (Finset.mem_image.2 ⟨w, by rw [← hS]; exact List.mem_toFinset.2 hw, ?_⟩)
-    have ew : (w ^^^ rz) &&& rz = v &&& rz := by
-      apply Nat.eq_of_testBit_eq; intro i
-      have hi := congrArg (fun t => t.testBit i) ewc
-      simp only [Nat.testBit_and, Nat.testBit_xor] at hi ⊢
-      revert hi; cases w.testBit i <;> cases v.testBit i <;> cases rz.testBit i <;> decide
-    rw [← canon_xor rz rlsb w hl, ← canon_and_eq rz rlsb (w ^^^ rz), ew, canon_and_eq]
+  · obtain ⟨w, hw, ew | ewc⟩ := trivz_go_mem rfl rfl hgo
+    · refine Or.inl (Finset.mem_image.2 ⟨w, by rw [← hS]; exact List.mem_toFinset.2 hw, ?_⟩)
+      rw [← canon_and_eq rz rlsb w, ← canon_and_eq rz rlsb v, ew]
+    · refine Or.inl (Finset.mem_image.2 ⟨w, by rw [← hS]; exact List.mem_toFinset.2 hw, ?_⟩)
+      rw [and_sub_eq_xor] at ewc
+      have ew : (w ^^^ rz) &&& rz = v &&& rz := by
+        apply Nat.eq_of_testBit_eq; intro i
+        have hi := congrArg (fun t => t.testBit i) ewc
+        simp only [Nat.testBit_and, Nat.testBit_xor] at hi ⊢
+        revert hi; cases w.testBit i <;> cases v.testBit i <;> cases rz.testBit i <;> decide
+      rw [← canon_xor rz rlsb w hl, ← canon_and_eq rz rlsb (w ^^^ rz), ew, canon_and_eq]
 
 theorem binv_child {z0 lsb0 T v : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {nz l : List ℕ} {S S' B : Finset ℕ}
     (hB : BInv T R nz S B) (hl : l.toFinset = S) (hsub : S' ⊆ insert v S)
@@ -1356,15 +1618,32 @@ theorem binv_child {z0 lsb0 T v : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {nz l : 
   · have h2 := hB _ hrn (q + 1) (hstep r hrR q (hr.mono le_rfl hsub'))
     simpa [Nat.add_assoc, Nat.add_comm 1] using h2
 
+theorem czc_eq_filter (z : ℕ) : ∀ l : List ℕ, czc z l = (l.filter (cstz z)).length
+  | [] => rfl
+  | w :: ws => by
+    unfold czc
+    rw [List.filter_cons]
+    cases hw : cstz z w
+    · simp [czc_eq_filter z ws]
+    · simp [czc_eq_filter z ws, Nat.add_comm]
+
 theorem czc_card {z : ℕ} {l : List ℕ} {S : Finset ℕ} (hl : l.Nodup) (hS : l.toFinset = S) :
     czc z l = (S.filter fun w => cstz z w = true).card := by
-  rw [← hS, ← List.toFinset_filter, List.toFinset_card_of_nodup (hl.filter _), czc, List.countP_eq_length_filter]
+  rw [← hS, ← List.toFinset_filter, List.toFinset_card_of_nodup (hl.filter _), czc_eq_filter z l]
+
+theorem bokGo_eq_all_zip (k : ℕ) (l : List ℕ) :
+    ∀ (R : List ((ℕ × ℕ) × ℕ)) (nz : List ℕ),
+    bokGo k l R nz = (R.zip nz).all fun e => Nat.ble (e.1.2 + czc e.1.1.1 l) (e.2 + k)
+  | [], _ => rfl
+  | _ :: _, [] => rfl
+  | r :: R, n :: nz => by
+    simp only [bokGo, List.zip_cons_cons, List.all_cons, bokGo_eq_all_zip k l R nz]
 
 theorem bok_ok {z0 lsb0 T k : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {nz l : List ℕ} {B : Finset ℕ}
     (hRF : RF z0 T R B) (hB : BInv T R nz l.toFinset B) (hl : l.Nodup)
     (hF : FrF z0 lsb0 T (k + 1) l.toFinset) (hmin : ∀ q < k + 1, ¬ RchF z0 lsb0 T q (Cl0 l.toFinset)) :
     bok R (k + 1) l nz = true := by
-  rw [bok, List.all_eq_true]
+  rw [bok, bokGo_eq_all_zip, List.all_eq_true]
   intro e he
   have hrR : e.1 ∈ R := (List.of_mem_zip he).1
   obtain ⟨hL, hz, htl, himp⟩ := hRF e.1 hrR
@@ -1375,7 +1654,7 @@ theorem bok_ok {z0 lsb0 T k : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {nz l : List
   have h3 : e.1.2 ≤ q + e.2 := by
     by_contra hlt; exact himp _ (by omega) h2
   rw [czc_card hl rfl]
-  simp only [decide_eq_true_eq]
+  simp only [Nat.ble_eq]
   omega
 
 theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B : Finset ℕ}
@@ -1400,8 +1679,23 @@ theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B :
     simp [isT] at hs
   | succ k ih =>
     intro l pr nz hl hs hinv hB ⟨hF, hmin⟩
-    have e : srch z0 lsb0 T T1 T0 R (k + 1) l pr nz = (prn T1 T0 R k l nz ||
-        (kids z0 lsb0 R k l pr nz).all fun e => srch z0 lsb0 T T1 T0 R k e.1 e.2.1 e.2.2) := rfl
+    have e : srch z0 lsb0 T T1 T0 R (k + 1) l pr nz = (if prn T1 T0 R k l nz = true then true else
+        let lim := k + 1
+        let tryOp (a b dd : ℕ) : Bool :=
+          if alw pr dd a b then
+            let v := op4 z0 lsb0 dd a b
+            if nw v l then
+              let r := rmv a b l
+              let rl := r.length
+              let p2 := (v, dd, a, b)
+              let n2 := upd R v l nz
+              (if Nat.ble (rl + 1) lim then srch z0 lsb0 T T1 T0 R k (v :: r) p2 n2 else true) &&
+              (if Nat.ble (rl + 2) lim then srch z0 lsb0 T T1 T0 R k (v :: a :: r) p2 n2 &&
+                srch z0 lsb0 T T1 T0 R k (v :: b :: r) p2 n2 else true) &&
+              (if Nat.ble (rl + 3) lim then srch z0 lsb0 T T1 T0 R k (v :: a :: b :: r) p2 n2 else true)
+            else true
+          else true
+        allPair (fun a b => tryOp a b 0 && tryOp a b 1 && tryOp a b 2 && tryOp a b 3) l) := rfl
     rw [e] at hs
     have hsz := frF_size hF hmin
     rw [List.toFinset_card_of_nodup hl] at hsz
@@ -1412,14 +1706,14 @@ theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B :
       exact ⟨w, List.mem_toFinset.1 hw, hne⟩
     have hbk : bok R (k + 1) l nz = true := bok_ok hRF hB hl hF hmin
     have hp : prn T1 T0 R k l nz = false := by
-      have hd : decide (k + 2 < l.length) = false := decide_eq_false (by omega)
+      have hd : Nat.blt (k + 2) l.length = false := nat_blt_false.mpr (by omega)
       simp [prn, hd, hcv, hbk]
-    rw [hp, Bool.false_or, List.all_eq_true] at hs
+    simp only [hp, Bool.false_eq_true, ite_false] at hs
     obtain ⟨d1, a1, b1, hfm1, hmin1⟩ := fmF_min (frF_fm hF)
     obtain ⟨S1, hst1, hF1⟩ := hfm1
     have hinv1 := invF_child hst1 hmin1
     have hal : alw pr d1 a1 b1 = true := by
-      simp only [alw, Bool.or_eq_true, decide_eq_true_eq]
+      simp only [alw, Bool.or_eq_true, Nat.beq_eq]
       by_cases h0 : pr.1 = 0
       · exact Or.inl (Or.inl (Or.inl h0))
       obtain ⟨hpv, hpe, hno⟩ := hinv h0
@@ -1454,7 +1748,28 @@ theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B :
     have hnw : nw (op4 z0 lsb0 d1 a1 b1) l = true := nw_ok hS hv
     have hvl : op4 z0 lsb0 d1 a1 b1 ∉ l :=
       fun h => hv (Or.inl (by rw [← hS]; exact List.mem_toFinset.2 h))
-    have K := mem_mkB (z0 := z0) (lsb0 := lsb0) (k := k) (R := R) (nz := nz) ha hb hc1ab hc1d hnw hal
+    have hpair := allPair_true hs a1 ha b1 hb hc1ab
+    simp only [Bool.and_eq_true] at hpair
+    have htry : (if alw pr d1 a1 b1 = true then
+        if nw (op4 z0 lsb0 d1 a1 b1) l = true then
+          (if Nat.ble ((rmv a1 b1 l).length + 1) (k + 1) = true then
+            srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 d1 a1 b1 :: rmv a1 b1 l)
+              (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) (upd R (op4 z0 lsb0 d1 a1 b1) l nz) else true) &&
+          (if Nat.ble ((rmv a1 b1 l).length + 2) (k + 1) = true then
+            srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 d1 a1 b1 :: a1 :: rmv a1 b1 l)
+              (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) (upd R (op4 z0 lsb0 d1 a1 b1) l nz) &&
+            srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 d1 a1 b1 :: b1 :: rmv a1 b1 l)
+              (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) (upd R (op4 z0 lsb0 d1 a1 b1) l nz) else true) &&
+          (if Nat.ble ((rmv a1 b1 l).length + 3) (k + 1) = true then
+            srch z0 lsb0 T T1 T0 R k (op4 z0 lsb0 d1 a1 b1 :: a1 :: b1 :: rmv a1 b1 l)
+              (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) (upd R (op4 z0 lsb0 d1 a1 b1) l nz) else true)
+        else true else true) = true := by
+      rcases (by omega : d1 = 0 ∨ d1 = 1 ∨ d1 = 2 ∨ d1 = 3) with rfl | rfl | rfl | rfl
+      · exact hpair.1.1.1
+      · exact hpair.1.1.2
+      · exact hpair.1.2
+      · exact hpair.2
+    simp only [hal, ite_true, hnw, Bool.and_eq_true] at htry
     have hszF : (insert (op4 z0 lsb0 d1 a1 b1) U).card ≤ k + 1 := frF_size hF1 hm'
     obtain ⟨c, hc1, hc2, hcmem⟩ := pick2
       (P := fun c => c ∈ [op4 z0 lsb0 d1 a1 b1 :: rmv a1 b1 l, op4 z0 lsb0 d1 a1 b1 :: a1 :: rmv a1 b1 l,
@@ -1463,7 +1778,22 @@ theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B :
     have hclen : c.length ≤ k + 1 := by
       rw [← List.toFinset_card_of_nodup hc1, hc2]
       exact hszF
-    have hc3 := K c hcmem hclen
+    have hc3 : srch z0 lsb0 T T1 T0 R k c (op4 z0 lsb0 d1 a1 b1, d1, a1, b1)
+        (upd R (op4 z0 lsb0 d1 a1 b1) l nz) = true := by
+      simp only [List.mem_cons, List.mem_nil_iff, or_false] at hcmem
+      rcases hcmem with rfl | rfl | rfl | rfl
+      · have hle : Nat.ble ((rmv a1 b1 l).length + 1) (k + 1) = true := by
+          simpa [List.length, Nat.ble_eq] using hclen
+        simp only [hle, ite_true] at htry; exact htry.1.1
+      · have hle : Nat.ble ((rmv a1 b1 l).length + 2) (k + 1) = true := by
+          simpa [List.length, Nat.ble_eq] using hclen
+        simp only [hle, ite_true, Bool.and_eq_true] at htry; exact htry.1.2.1
+      · have hle : Nat.ble ((rmv a1 b1 l).length + 2) (k + 1) = true := by
+          simpa [List.length, Nat.ble_eq] using hclen
+        simp only [hle, ite_true, Bool.and_eq_true] at htry; exact htry.1.2.2
+      · have hle : Nat.ble ((rmv a1 b1 l).length + 3) (k + 1) = true :=
+          Nat.ble_eq.mpr (by simp only [List.length_cons] at hclen; omega)
+        simp only [hle, ite_true] at htry; exact htry.2
     have hRFp : ∀ e ∈ R, e.1.1 &&& z0 = e.1.1 ∧ e.1.1.testBit e.1.2 = true :=
       fun e he => ⟨(hRF e he).2.1, (hRF e he).2.2.1⟩
     have hB' : BInv T R (upd R (op4 z0 lsb0 d1 a1 b1) l nz) c.toFinset B := by
@@ -1489,7 +1819,7 @@ theorem srch_sound {z0 lsb0 T T1 T0 : ℕ} {R : List ((ℕ × ℕ) × ℕ)} {B :
         · refine .two d' (canon e.1.1 e.1.2 a1) (canon e.1.1 e.1.2 b1) hd' heqc
             (mem_ClImF.2 (Or.inl ⟨a1, by simp, rfl⟩)) (mem_ClImF.2 (Or.inl ⟨b1, by simp, rfl⟩)) ?_
           rw [← heq]; exact hr
-    refine ih c (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) _ hc1 (hs _ hc3) ?_ hB'
+    refine ih c (op4 z0 lsb0 d1 a1 b1, d1, a1, b1) _ hc1 hc3 ?_ hB'
       ⟨by rw [hc2]; exact hF1, by rw [hc2]; exact hm'⟩
     rw [hc2]; exact hinv1
 
@@ -1855,6 +2185,7 @@ theorem enc_lt (g : ℕ → Bool) : ∀ ps : List ℕ, enc g ps < 2 ^ ps.length
     split <;> omega
 
 
+
 def ofL : List ℕ → ℕ
   | [] => 0
   | d :: ds => d + 2 ^ 60 * ofL ds
@@ -1873,16 +2204,19 @@ def pts128 : List ℕ := List.range 128
 
 def xs : List ℕ := [ofL [768614336404564650, 768614336404564650, 170], ofL [922337203685477580, 922337203685477580, 204], ofL [67818912035696880, 1085102592571150095, 240], ofL [1081144290312257280, 4486075893411855, 255], ofL [1152640033925038080, 1148417973697904655, 255], ofL [1152921500311879680, 1152921435887370255, 255], ofL [0, 1152921504606846960, 255]]
 
+set_option maxRecDepth 20000 in
 set_option maxHeartbeats 0 in
-theorem xs_eq : xs = List.ofFn (fun i : Fin 7 => enc (fun p => p.testBit i) pts128) := by decide +kernel
+theorem xs_eq : xs = List.ofFn (fun i : Fin 7 => enc (fun p => p.testBit i) pts128) := by decide
 
 def mkR (z lsb L : ℕ) : (ℕ × ℕ) × ℕ := ((z, lsb), L)
 
+def R4 : List ((ℕ × ℕ) × ℕ) := []
+
 def R3 : List ((ℕ × ℕ) × ℕ) := []
 
-def R2 : List ((ℕ × ℕ) × ℕ) := [((ofL [76861433640456465, 76861433640456465, 17], 0), 7), ((ofL [153722867280912930, 153722867280912930, 34], 1), 7), ((ofL [307445734561825860, 307445734561825860, 68], 2), 7), ((ofL [614891469123651720, 614891469123651720, 136], 3), 5), ((ofL [361700864190383365, 22606304011898960, 5], 0), 5), ((ofL [723401728380766730, 45212608023797920, 10], 1), 6), ((ofL [22606304011898960, 361700864190383365, 80], 4), 5), ((ofL [45212608023797920, 723401728380766730, 160], 5), 6), ((ofL [217020518514230019, 13563782407139376, 3], 0), 5), ((ofL [868082074056920076, 54255129628557504, 12], 2), 6), ((ofL [13563782407139376, 217020518514230019, 48], 4), 5), ((ofL [54255129628557504, 868082074056920076, 192], 6), 6), ((ofL [23925738098196565, 382811809571145040], 0), 3), ((ofL [47851476196393130, 765623619142290080], 1), 4), ((ofL [360381430104085760, 1495358631137285, 85], 8), 4), ((ofL [720762860208171520, 2990717262274570, 170], 9), 7), ((ofL [14355442858917939, 229687085742687024], 0), 3), ((ofL [57421771435671756, 918748342970748096], 2), 4), ((ofL [216228858062451456, 897215178682371, 51], 8), 4), ((ofL [864915432249805824, 3588860714729484, 204], 10), 7), ((ofL [67555025218437360, 1080880403494997760], 4), 4), ((ofL [1080880403494997760, 263886817259520, 15], 8), 6), ((ofL [263886817259520, 4222189076152335, 240], 12), 6), ((ofL [93823560602965, 1501176969647440], 0), 3), ((ofL [187647121205930, 3002353939294880], 1), 4), ((ofL [384213344641679360, 382805991232634885, 85], 16), 4), ((ofL [768426689283358720, 765611982465269770, 170], 17), 5), ((ofL [56294136361779, 900706181788464], 0), 3), ((ofL [225176545447116, 3602824727153856], 2), 4), ((ofL [230528006785007616, 229683594739580931, 51], 16), 4), ((ofL [922112027140030464, 918734378958323724, 204], 18), 5), ((ofL [16557098929935, 264913582878960], 0), 4), ((ofL [264913582878960, 4238617326063360], 4), 3), ((ofL [67553998452817920, 1080863975245086735, 240], 20), 4), ((ofL [1095216660735, 17523466571760], 0), 4), ((ofL [280375465148160, 4486007442370560], 8), 3), ((ofL [71776119077928960, 1148417905246863360], 16), 3), ((ofL [1080863914847109120, 68451041295, 255], 24), 4), ((ofL [2863311530, 45812984480], 1), 6), ((ofL [384307166770626560, 384307145295790085, 85], 32), 3), ((ofL [768614333541253120, 768614290591580170, 170], 33), 3), ((ofL [3435973836, 54975581376], 2), 6), ((ofL [230584300062375936, 230584287177474051, 51], 32), 3), ((ofL [922337200249503744, 922337148709896204, 204], 34), 3), ((ofL [252645135, 4042322160], 0), 4), ((ofL [4042322160, 64677154560], 4), 6), ((ofL [16711935, 267390960], 0), 4), ((ofL [4278255360, 68452085760], 8), 6), ((ofL [65535, 1048560], 0), 4), ((ofL [4294901760, 68718428160], 16), 4), ((ofL [384307168202282325, 5], 0), 3), ((ofL [768614336404564650, 10], 1), 5), ((ofL [0, 384307168202282320, 85], 64), 4), ((ofL [0, 768614336404564640, 170], 65), 5), ((ofL [230584300921369395, 3], 0), 3), ((ofL [922337203685477580, 12], 2), 5), ((ofL [0, 230584300921369392, 51], 64), 4), ((ofL [0, 922337203685477568, 204], 66), 5), ((ofL [67818912035696880, 15], 4), 3), ((ofL [0, 67818912035696880, 15], 64), 4), ((ofL [0, 1085102592571150080, 240], 68), 4), ((71777214294589695, 0), 4), ((ofL [1081144290312257280, 15], 8), 4), ((ofL [0, 1148435428713435120], 64), 3), ((ofL [0, 4486075893411840, 255], 72), 3), ((ofL [1152640033925038080, 15], 16), 5), ((ofL [0, 4503530908942320], 64), 4), ((ofL [0, 1148417973697904640, 255], 80), 4), ((4294967295, 0), 3), ((ofL [0, 68719476720], 64), 5)]
+def R2 : List ((ℕ × ℕ) × ℕ) := [((ofL [2863311530, 45812984480], 1), 6)]
 
-def R1 : List ((ℕ × ℕ) × ℕ) := [((ofL [384307168202282325, 384307168202282325, 85], 0), 7), ((ofL [768614336404564650, 768614336404564650, 170], 1), 8), ((ofL [230584300921369395, 230584300921369395, 51], 0), 7), ((ofL [922337203685477580, 922337203685477580, 204], 2), 8), ((ofL [1085102592571150095, 67818912035696880, 15], 0), 7), ((ofL [67818912035696880, 1085102592571150095, 240], 4), 7), ((ofL [71777214294589695, 1148435428713435120], 0), 5), ((ofL [1081144290312257280, 4486075893411855, 255], 8), 8), ((ofL [281470681808895, 4503530908942320], 0), 5), ((ofL [1152640033925038080, 1148417973697904655, 255], 16), 6), ((ofL [4294967295, 68719476720], 0), 7), ((ofL [1152921500311879680, 1152921435887370255, 255], 32), 3), ((ofL [1152921504606846975, 15], 0), 6), ((ofL [0, 1152921504606846960, 255], 64), 6)]
+def R1 : List ((ℕ × ℕ) × ℕ) := [((ofL [768614336404564650, 768614336404564650, 170], 1), 8)]
 
 def Rf2 : List ((ℕ × ℕ) × ℕ) := R2.filter fun e => decide (3 ≤ e.2)
 
@@ -1898,7 +2232,9 @@ def subJ (Rp Rc : List ((ℕ × ℕ) × ℕ)) :
     let Rf := Rp.filter fun r => decide (r.1.1 &&& e.1.1 = r.1.1)
     (jobs0 Rf (bz e.1.1 e.1.2) e.2).map fun j => (e, Rf, j)
 
-def JR3 := subJ [] R3
+def JR4 := subJ [] R4
+
+def JR3 := subJ R4 R3
 
 def JR2 := subJ R3 R2
 
@@ -1920,19 +2256,19 @@ theorem xs_lt : ∀ x ∈ xs, x < 2 ^ 128 := by
   simpa [pts128] using this
 
 set_option maxHeartbeats 0 in
-theorem xs_nd : xs.Nodup := by decide +kernel
+theorem xs_nd : xs.Nodup := by decide
 
 set_option maxHeartbeats 0 in
-theorem xs_canon : ∀ x ∈ xs, canon mm128 0 x = x := by decide +kernel
+theorem xs_canon : ∀ x ∈ xs, canon mm128 0 x = x := by decide
 
 set_option maxHeartbeats 0 in
-theorem ti_ok : ∀ p : Fin 128, tableIndex (fun i : Fin 7 => (p : ℕ).testBit i) = p := by decide +kernel
+theorem ti_ok : ∀ p : Fin 128, tableIndex (fun i : Fin 7 => (p : ℕ).testBit i) = p := by decide
 
 set_option maxHeartbeats 0 in
-theorem tt_ne0 : TT ≠ 0 := by decide +kernel
+theorem tt_ne0 : TT ≠ 0 := by decide
 
 set_option maxHeartbeats 0 in
-theorem tt_nb : TT ∉ xs := by decide +kernel
+theorem tt_nb : TT ∉ xs := by decide
 
 theorem mm_lt : mm128 < 2 ^ 128 := by
   simp only [mm128]; exact Nat.sub_lt (Nat.two_pow_pos 128) Nat.one_pos
@@ -1963,216 +2299,55 @@ def rok (e : (ℕ × ℕ) × ℕ) : Bool :=
     decide (canon e.1.1 e.1.2 T1 ≠ 0)
 
 set_option maxHeartbeats 0 in
-theorem r3_ok : R3.all rok = true := by decide +kernel
+theorem r4_ok : R4.all rok = true := by decide
 
 set_option maxHeartbeats 0 in
-theorem r2_ok : R2.all rok = true := by decide +kernel
+theorem r3_ok : R3.all rok = true := by decide
 
 set_option maxHeartbeats 0 in
-theorem r1_ok : R1.all rok = true := by decide +kernel
+theorem r2_ok : R2.all rok = true := by decide
 
 set_option maxHeartbeats 0 in
-theorem chkR3 : JR3.all sSub = true := by decide +kernel
+theorem r1_ok : R1.all rok = true := by decide
+
+theorem chkR4 : JR4.all sSub = true := rfl
 
 
-def S0chkR2 : List ℕ := [223, 1, 223, 1, 223, 1, 300, 300, 300, 300, 300, 300, 300, 43, 1, 300, 275, 1, 300, 211, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 49]
-set_option maxHeartbeats 0 in
-theorem len0chkR2 : JR2.length ≤ S0chkR2.sum := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_0 : ((pcs S0chkR2 JR2).getD 0 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_1 : ((pcs S0chkR2 JR2).getD 1 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_2 : ((pcs S0chkR2 JR2).getD 2 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_3 : ((pcs S0chkR2 JR2).getD 3 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_4 : ((pcs S0chkR2 JR2).getD 4 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_5 : ((pcs S0chkR2 JR2).getD 5 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_6 : ((pcs S0chkR2 JR2).getD 6 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_7 : ((pcs S0chkR2 JR2).getD 7 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_8 : ((pcs S0chkR2 JR2).getD 8 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_9 : ((pcs S0chkR2 JR2).getD 9 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_10 : ((pcs S0chkR2 JR2).getD 10 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_11 : ((pcs S0chkR2 JR2).getD 11 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_12 : ((pcs S0chkR2 JR2).getD 12 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_13 : ((pcs S0chkR2 JR2).getD 13 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_14 : ((pcs S0chkR2 JR2).getD 14 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_15 : ((pcs S0chkR2 JR2).getD 15 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_16 : ((pcs S0chkR2 JR2).getD 16 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_17 : ((pcs S0chkR2 JR2).getD 17 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_18 : ((pcs S0chkR2 JR2).getD 18 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_19 : ((pcs S0chkR2 JR2).getD 19 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_20 : ((pcs S0chkR2 JR2).getD 20 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_21 : ((pcs S0chkR2 JR2).getD 21 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_22 : ((pcs S0chkR2 JR2).getD 22 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_23 : ((pcs S0chkR2 JR2).getD 23 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_24 : ((pcs S0chkR2 JR2).getD 24 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_25 : ((pcs S0chkR2 JR2).getD 25 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_26 : ((pcs S0chkR2 JR2).getD 26 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_27 : ((pcs S0chkR2 JR2).getD 27 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_28 : ((pcs S0chkR2 JR2).getD 28 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_29 : ((pcs S0chkR2 JR2).getD 29 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_30 : ((pcs S0chkR2 JR2).getD 30 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_31 : ((pcs S0chkR2 JR2).getD 31 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_32 : ((pcs S0chkR2 JR2).getD 32 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_33 : ((pcs S0chkR2 JR2).getD 33 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_34 : ((pcs S0chkR2 JR2).getD 34 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_35 : ((pcs S0chkR2 JR2).getD 35 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_36 : ((pcs S0chkR2 JR2).getD 36 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_37 : ((pcs S0chkR2 JR2).getD 37 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_38 : ((pcs S0chkR2 JR2).getD 38 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_39 : ((pcs S0chkR2 JR2).getD 39 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR2_40 : ((pcs S0chkR2 JR2).getD 40 []).all sSub = true := by decide +kernel
-theorem slokchkR2 : ∀ i < S0chkR2.length, ((pcs S0chkR2 JR2).getD i []).all sSub = true := fun i hi =>
-  match i, hi with
-  | 0, _ => slchkR2_0
-  | 1, _ => slchkR2_1
-  | 2, _ => slchkR2_2
-  | 3, _ => slchkR2_3
-  | 4, _ => slchkR2_4
-  | 5, _ => slchkR2_5
-  | 6, _ => slchkR2_6
-  | 7, _ => slchkR2_7
-  | 8, _ => slchkR2_8
-  | 9, _ => slchkR2_9
-  | 10, _ => slchkR2_10
-  | 11, _ => slchkR2_11
-  | 12, _ => slchkR2_12
-  | 13, _ => slchkR2_13
-  | 14, _ => slchkR2_14
-  | 15, _ => slchkR2_15
-  | 16, _ => slchkR2_16
-  | 17, _ => slchkR2_17
-  | 18, _ => slchkR2_18
-  | 19, _ => slchkR2_19
-  | 20, _ => slchkR2_20
-  | 21, _ => slchkR2_21
-  | 22, _ => slchkR2_22
-  | 23, _ => slchkR2_23
-  | 24, _ => slchkR2_24
-  | 25, _ => slchkR2_25
-  | 26, _ => slchkR2_26
-  | 27, _ => slchkR2_27
-  | 28, _ => slchkR2_28
-  | 29, _ => slchkR2_29
-  | 30, _ => slchkR2_30
-  | 31, _ => slchkR2_31
-  | 32, _ => slchkR2_32
-  | 33, _ => slchkR2_33
-  | 34, _ => slchkR2_34
-  | 35, _ => slchkR2_35
-  | 36, _ => slchkR2_36
-  | 37, _ => slchkR2_37
-  | 38, _ => slchkR2_38
-  | 39, _ => slchkR2_39
-  | 40, _ => slchkR2_40
-  | n + 41, h => absurd h (by simp only [S0chkR2, List.length_cons, List.length_nil]; omega)
-theorem chkR2 : JR2.all sSub = true := all_pcs _ S0chkR2 JR2 len0chkR2 slokchkR2
+theorem chkR3 : JR3.all sSub = true := rfl
 
 
-def S0chkR1 : List ℕ := [300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 60]
+set_option maxHeartbeats 0 in
+theorem chkR2 : JR2.all sSub = true := by decide +kernel
+
+
+def S0chkR1 : List ℕ := [300, 211, 1]
 set_option maxHeartbeats 0 in
 theorem len0chkR1 : JR1.length ≤ S0chkR1.sum := by decide +kernel
 set_option maxHeartbeats 0 in
 theorem slchkR1_0 : ((pcs S0chkR1 JR1).getD 0 []).all sSub = true := by decide +kernel
 set_option maxHeartbeats 0 in
 theorem slchkR1_1 : ((pcs S0chkR1 JR1).getD 1 []).all sSub = true := by decide +kernel
+def LchkR1_2 : List (((ℕ × ℕ) × ℕ) × List ((ℕ × ℕ) × ℕ) × (ℕ × List ℕ × (ℕ × ℕ × ℕ × ℕ) × List ℕ)) := exNSub T1 T0 1 ((pcs S0chkR1 JR1).getD 2 [])
+def ZchkR1_2 : List ℕ := [139, 101]
 set_option maxHeartbeats 0 in
-theorem slchkR1_2 : ((pcs S0chkR1 JR1).getD 2 []).all sSub = true := by decide +kernel
+theorem lenchkR1_2 : LchkR1_2.length ≤ ZchkR1_2.sum := by decide +kernel
 set_option maxHeartbeats 0 in
-theorem slchkR1_3 : ((pcs S0chkR1 JR1).getD 3 []).all sSub = true := by decide +kernel
+theorem pchkR1_2_0 : ((pcs ZchkR1_2 LchkR1_2).getD 0 []).all sSub = true := by decide +kernel
 set_option maxHeartbeats 0 in
-theorem slchkR1_4 : ((pcs S0chkR1 JR1).getD 4 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_5 : ((pcs S0chkR1 JR1).getD 5 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_6 : ((pcs S0chkR1 JR1).getD 6 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_7 : ((pcs S0chkR1 JR1).getD 7 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_8 : ((pcs S0chkR1 JR1).getD 8 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_9 : ((pcs S0chkR1 JR1).getD 9 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_10 : ((pcs S0chkR1 JR1).getD 10 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_11 : ((pcs S0chkR1 JR1).getD 11 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_12 : ((pcs S0chkR1 JR1).getD 12 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_13 : ((pcs S0chkR1 JR1).getD 13 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_14 : ((pcs S0chkR1 JR1).getD 14 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_15 : ((pcs S0chkR1 JR1).getD 15 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_16 : ((pcs S0chkR1 JR1).getD 16 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_17 : ((pcs S0chkR1 JR1).getD 17 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_18 : ((pcs S0chkR1 JR1).getD 18 []).all sSub = true := by decide +kernel
-set_option maxHeartbeats 0 in
-theorem slchkR1_19 : ((pcs S0chkR1 JR1).getD 19 []).all sSub = true := by decide +kernel
+theorem pchkR1_2_1 : ((pcs ZchkR1_2 LchkR1_2).getD 1 []).all sSub = true := by decide +kernel
+theorem okchkR1_2 : ∀ j < ZchkR1_2.length, ((pcs ZchkR1_2 LchkR1_2).getD j []).all sSub = true := fun i hi =>
+  match i, hi with
+  | 0, _ => pchkR1_2_0
+  | 1, _ => pchkR1_2_1
+  | n + 2, h => absurd h (by simp only [ZchkR1_2, List.length_cons, List.length_nil]; omega)
+theorem slchkR1_2 : ((pcs S0chkR1 JR1).getD 2 []).all sSub = true :=
+  exNSub_ok T1 T0 1 _ (all_pcs _ ZchkR1_2 LchkR1_2 lenchkR1_2 okchkR1_2)
 theorem slokchkR1 : ∀ i < S0chkR1.length, ((pcs S0chkR1 JR1).getD i []).all sSub = true := fun i hi =>
   match i, hi with
   | 0, _ => slchkR1_0
   | 1, _ => slchkR1_1
   | 2, _ => slchkR1_2
-  | 3, _ => slchkR1_3
-  | 4, _ => slchkR1_4
-  | 5, _ => slchkR1_5
-  | 6, _ => slchkR1_6
-  | 7, _ => slchkR1_7
-  | 8, _ => slchkR1_8
-  | 9, _ => slchkR1_9
-  | 10, _ => slchkR1_10
-  | 11, _ => slchkR1_11
-  | 12, _ => slchkR1_12
-  | 13, _ => slchkR1_13
-  | 14, _ => slchkR1_14
-  | 15, _ => slchkR1_15
-  | 16, _ => slchkR1_16
-  | 17, _ => slchkR1_17
-  | 18, _ => slchkR1_18
-  | 19, _ => slchkR1_19
-  | n + 20, h => absurd h (by simp only [S0chkR1, List.length_cons, List.length_nil]; omega)
+  | n + 3, h => absurd h (by simp only [S0chkR1, List.length_cons, List.length_nil]; omega)
 theorem chkR1 : JR1.all sSub = true := all_pcs _ S0chkR1 JR1 len0chkR1 slokchkR1
 
 
@@ -2251,8 +2426,12 @@ theorem rf_step (Rp Rc : List ((ℕ × ℕ) × ℕ))
   rw [hcl]
   exact hr
 
+theorem rf4 : RF mm128 TT R4 xs.toFinset := by
+  refine rf_step [] R4 (fun _ he => by simp at he) r4_ok ?_
+  simpa [JR4] using chkR4
+
 theorem rf3 : RF mm128 TT R3 xs.toFinset := by
-  refine rf_step [] R3 (fun _ he => by simp at he) r3_ok ?_
+  refine rf_step R4 R3 rf4 r3_ok ?_
   simpa [JR3] using chkR3
 
 theorem rf2 : RF mm128 TT R2 xs.toFinset := by
@@ -2284,7 +2463,7 @@ theorem rfAll : RF mm128 TT Rall xs.toFinset := by
 set_option maxHeartbeats 0 in
 theorem j1_eq : (J0.filter (fun j => !(skipJF T1 T0 Rall j)) == J1) = true := by decide +kernel
 
-theorem chk1 : J1.all (sJ mm128 0 TT T1 T0 Rall) = true := by decide +kernel
+theorem chk1 : J1.all (sJ mm128 0 TT T1 T0 Rall) = true := rfl
 
 
 theorem chk : J0.all (sJ mm128 0 TT T1 T0 Rall) = true :=
@@ -2336,7 +2515,7 @@ theorem binCnt_le_len : ∀ gs : List Gate, binCnt gs ≤ gs.length
   | g :: gs => by unfold binCnt; simp only [List.length_cons]; split_ifs <;> have := binCnt_le_len gs <;> omega
 
 def wit : Circuit :=
-  ⟨[⟨.and, [0, 1]⟩, ⟨.or, [7, 5]⟩, ⟨.and, [2, 8]⟩, ⟨.or, [5, 6]⟩, ⟨.and, [3, 10]⟩, ⟨.or, [9, 11]⟩, ⟨.and, [8, 6]⟩, ⟨.or, [4, 13]⟩, ⟨.and, [12, 14]⟩], 15⟩
+  ⟨[⟨.and, [0, 1]⟩, ⟨.or, [7, 5]⟩, ⟨.and, [2, 8]⟩, ⟨.and, [8, 6]⟩, ⟨.or, [4, 10]⟩, ⟨.or, [5, 6]⟩, ⟨.and, [3, 12]⟩, ⟨.or, [9, 13]⟩, ⟨.and, [14, 11]⟩], 15⟩
 
 set_option maxHeartbeats 0 in
 theorem wit_ok : ∀ x : Fin 7 → Bool, wit.eval (List.ofFn x) = fT x := by decide +kernel
