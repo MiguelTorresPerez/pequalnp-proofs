@@ -1,0 +1,600 @@
+upstream df4cb8ec94 L-meta-85175 (#86816); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 197 s
+valor-mesa hasta 08:51:21, paralelo 4
+05:56:23 nuevos 98770 97142 97121 
+05:56:28 nuevos  
+05:56:34 nuevos  
+05:56:41 nuevos  
+05:56:46 nuevos  
+05:56:52 nuevos  
+05:56:59 nuevos  
+05:57:07 nuevos  
+06:08:13 nuevos 97307 
+06:08:20 nuevos 96123 
+06:08:25 nuevos  
+06:08:31 nuevos  
+06:08:36 nuevos  
+06:08:43 nuevos  
+06:08:50 nuevos  
+06:08:55 nuevos  
+06:09:03 nuevos  
+06:09:08 nuevos  
+06:09:15 nuevos  
+06:09:21 nuevos  
+06:09:28 nuevos  
+06:09:34 nuevos  
+06:09:39 nuevos  
+06:09:45 nuevos  
+06:09:51 nuevos  
+06:09:56 nuevos  
+06:10:03 nuevos  
+06:10:08 nuevos  
+06:10:15 nuevos 97403 
+06:10:21 nuevos  
+06:10:27 nuevos  
+06:10:33 nuevos  
+06:10:39 nuevos  
+06:10:46 nuevos  
+06:10:51 nuevos  
+06:10:58 nuevos  
+06:11:06 nuevos 97494 
+06:11:11 nuevos  
+06:11:17 nuevos  
+06:11:22 nuevos  
+06:11:29 nuevos  
+06:11:36 nuevos  
+06:11:41 nuevos  
+06:11:48 nuevos  
+06:11:54 nuevos  
+06:12:01 nuevos  
+06:12:08 nuevos  
+06:12:14 nuevos  
+06:12:21 nuevos  
+06:12:27 nuevos  
+06:12:34 nuevos  
+06:12:40 nuevos  
+06:12:47 nuevos  
+06:12:52 nuevos  
+06:12:59 nuevos  
+06:13:06 nuevos  
+06:13:12 nuevos  
+06:13:19 nuevos  
+06:13:25 nuevos  
+06:13:32 nuevos  
+06:13:37 nuevos  
+06:13:43 nuevos  
+06:13:49 nuevos  
+06:13:55 nuevos  
+06:14:02 nuevos  
+06:14:07 nuevos  
+06:14:14 nuevos  
+06:14:21 nuevos  
+06:14:26 nuevos  
+06:14:33 nuevos  
+06:14:40 nuevos  
+06:14:45 nuevos  
+06:14:52 nuevos  
+06:14:59 nuevos  
+06:15:06 nuevos  
+06:15:12 nuevos  
+06:15:19 nuevos  
+06:15:24 nuevos  
+06:15:31 nuevos  
+06:15:37 nuevos  
+06:15:43 nuevos  
+06:15:50 nuevos  
+06:15:56 nuevos  
+06:16:04 nuevos  
+06:16:10 nuevos  
+06:16:15 nuevos  
+06:16:22 nuevos 96044 
+06:16:28 nuevos  
+06:16:33 nuevos  
+06:16:39 nuevos  
+06:16:44 nuevos  
+06:16:50 nuevos  
+06:16:56 nuevos  
+06:17:03 nuevos  
+06:17:08 nuevos  
+06:17:14 nuevos  
+06:17:19 nuevos  
+06:17:25 nuevos  
+06:17:31 nuevos  
+06:17:36 nuevos  
+06:17:42 nuevos  
+06:17:48 nuevos  
+06:17:53 nuevos  
+06:17:59 nuevos  
+06:18:06 nuevos  
+06:18:13 nuevos  
+06:18:18 nuevos  
+06:18:24 nuevos  
+06:18:30 nuevos  
+06:18:36 nuevos  
+06:18:42 nuevos  
+06:18:49 nuevos  
+06:18:54 nuevos  
+06:19:01 nuevos  
+06:19:06 nuevos  
+06:19:13 nuevos  
+06:19:19 nuevos  
+06:19:25 nuevos 97515 
+06:19:31 nuevos  
+06:19:36 nuevos  
+06:19:43 nuevos  
+06:19:48 nuevos  
+06:19:55 nuevos  
+06:20:03 nuevos  
+06:20:08 nuevos  
+06:20:14 nuevos  
+06:20:20 nuevos  
+06:20:25 nuevos  
+06:20:31 nuevos  
+06:20:36 nuevos  
+06:20:42 nuevos  
+06:20:48 nuevos  
+06:20:53 nuevos  
+06:20:59 nuevos  
+06:21:06 nuevos  
+06:21:12 nuevos  
+06:21:18 nuevos  
+06:21:24 nuevos  
+06:21:31 nuevos  
+06:21:36 nuevos  
+06:21:42 nuevos  
+06:21:48 nuevos  
+06:21:54 nuevos  
+06:22:01 nuevos  
+06:22:07 nuevos  
+06:22:13 nuevos  
+06:22:18 nuevos  
+06:22:24 nuevos  
+06:22:31 nuevos  
+06:22:36 nuevos  
+06:22:42 nuevos  
+06:22:47 nuevos  
+06:22:54 nuevos  
+06:23:01 nuevos  
+06:23:07 nuevos  
+06:23:14 nuevos  
+06:23:19 nuevos  
+06:23:25 nuevos  
+06:23:30 nuevos  
+06:23:36 nuevos  
+06:23:42 nuevos  
+06:23:47 nuevos  
+06:23:54 nuevos  
+06:24:02 nuevos  
+06:24:08 nuevos  
+06:24:13 nuevos  
+06:24:19 nuevos  
+06:24:25 nuevos  
+06:24:30 nuevos  
+06:24:37 nuevos  
+06:24:43 nuevos  
+06:24:48 nuevos  
+06:24:54 nuevos  
+06:24:59 nuevos  
+06:25:06 nuevos  
+06:25:12 nuevos  
+06:25:17 nuevos  
+06:25:23 nuevos  
+06:25:29 nuevos  
+06:25:34 nuevos  
+06:25:40 nuevos  
+06:25:47 nuevos  
+06:25:53 nuevos  
+06:25:59 nuevos  
+06:26:05 nuevos  
+06:26:11 nuevos  
+06:26:17 nuevos  
+06:26:23 nuevos  
+06:26:30 nuevos  
+06:26:37 nuevos  
+06:26:43 nuevos  
+06:26:50 nuevos  
+06:26:55 nuevos  
+06:27:02 nuevos  
+06:27:08 nuevos  
+06:27:14 nuevos  
+06:27:19 nuevos  
+06:27:25 nuevos  
+06:27:31 nuevos 99459 
+06:27:38 nuevos 99445 
+06:27:44 nuevos  
+06:27:49 nuevos  
+06:27:57 nuevos 99455 
+06:28:04 nuevos  
+06:28:09 nuevos  
+06:28:15 nuevos  
+06:28:20 nuevos  
+06:28:26 nuevos  
+06:28:32 nuevos  
+06:28:37 nuevos  
+06:28:43 nuevos  
+06:28:49 nuevos  
+06:28:54 nuevos  
+06:29:01 nuevos  
+06:29:07 nuevos  
+06:29:13 nuevos  
+06:29:19 nuevos  
+06:29:26 nuevos  
+06:29:34 nuevos  
+06:29:40 nuevos  
+06:29:47 nuevos  
+06:29:59 nuevos  
+06:30:14 nuevos  
+06:30:21 nuevos  
+06:30:28 nuevos  
+06:30:38 nuevos  
+06:30:44 nuevos  
+06:30:50 nuevos  
+06:30:56 nuevos  
+06:31:06 nuevos  
+06:31:16 nuevos  
+06:31:26 nuevos  
+06:31:37 nuevos  
+06:31:42 nuevos  
+06:31:54 nuevos  
+06:31:59 nuevos  
+06:32:11 nuevos  
+06:32:17 nuevos  
+06:32:22 nuevos  
+06:32:32 nuevos  
+06:32:37 nuevos  
+06:32:43 nuevos  
+06:32:49 nuevos  
+06:32:55 nuevos  
+06:33:07 nuevos  
+06:33:13 nuevos  
+06:33:19 nuevos  
+06:33:24 nuevos  
+06:33:30 nuevos  
+06:33:40 nuevos  
+06:33:46 nuevos  
+06:33:52 nuevos  
+06:33:58 nuevos  
+06:34:08 nuevos 99760 
+06:34:14 nuevos  
+06:34:26 nuevos 99761 
+06:34:32 nuevos  
+06:34:38 nuevos  
+06:34:47 nuevos 99728 
+06:34:53 nuevos  
+06:34:59 nuevos  
+06:35:14 nuevos  
+06:35:20 nuevos  
+06:35:26 nuevos  
+06:35:32 nuevos  
+06:35:37 nuevos  
+06:35:43 nuevos  
+06:35:54 nuevos  
+06:36:05 nuevos  
+06:36:15 nuevos  
+06:36:20 nuevos  
+06:36:33 nuevos 99915 
+06:36:39 nuevos  
+06:36:48 nuevos  
+06:36:54 nuevos  
+06:37:00 nuevos  
+06:37:06 nuevos  
+06:37:12 nuevos  
+06:37:19 nuevos  
+06:37:25 nuevos  
+06:37:30 nuevos  
+06:37:36 nuevos  
+06:37:42 nuevos  
+06:37:48 nuevos  
+06:37:54 nuevos  
+06:38:07 nuevos  
+06:38:22 nuevos  
+06:38:36 nuevos  
+06:54:53 nuevos  
+06:55:10 nuevos 99809 
+06:55:16 nuevos  
+06:55:21 nuevos  
+06:55:27 nuevos  
+06:55:33 nuevos  
+06:55:39 nuevos  
+06:55:45 nuevos  
+06:55:51 nuevos  
+06:56:10 nuevos  
+06:56:26 nuevos  
+06:56:39 nuevos  
+06:56:49 nuevos  
+06:57:11 nuevos 100810 100856 
+06:57:25 nuevos 100934 100935 
+07:00:21 nuevos 100903 
+07:00:28 nuevos 100907 
+07:02:15 nuevos 101224 101227 
+07:02:22 nuevos 100921 100930 
+07:02:29 nuevos 100548 
+07:02:46 nuevos 101218 
+07:03:07 nuevos 100931 
+07:03:13 nuevos 100932 
+07:03:29 nuevos 101208 
+07:04:09 nuevos 101199 
+07:04:52 nuevos 101195 
+07:05:19 nuevos  
+07:05:25 nuevos  
+07:05:31 nuevos  
+07:05:39 nuevos  
+07:05:45 nuevos  
+07:05:51 nuevos  
+07:05:57 nuevos  
+07:06:08 nuevos  
+07:06:14 nuevos  
+07:06:20 nuevos  
+07:06:26 nuevos  
+07:06:32 nuevos  
+07:06:38 nuevos  
+07:06:44 nuevos  
+07:06:50 nuevos  
+07:07:14 nuevos 101868 
+07:07:22 nuevos  
+07:07:35 nuevos  
+07:07:45 nuevos  
+07:07:54 nuevos  
+07:23:43 nuevos  
+07:23:55 nuevos 103014 102256 101841 
+07:24:08 nuevos 101842 
+07:24:23 nuevos 101843 
+07:24:29 nuevos 101844 
+07:24:45 nuevos 101709 
+07:25:18 nuevos 101848 
+07:27:11 nuevos 101849 101850 
+07:27:26 nuevos 101866 
+07:27:40 nuevos  
+07:27:46 nuevos  
+07:27:52 nuevos  
+07:27:58 nuevos  
+07:28:13 nuevos  
+07:28:19 nuevos  
+07:28:31 nuevos  
+07:28:46 nuevos  
+07:29:12 nuevos  
+07:29:28 nuevos  
+07:30:09 nuevos  
+07:30:23 nuevos  
+07:30:30 nuevos  
+07:30:36 nuevos  
+07:30:42 nuevos  
+07:30:55 nuevos  
+07:31:13 nuevos  
+07:31:20 nuevos  
+07:31:25 nuevos  
+07:31:31 nuevos  
+07:31:42 nuevos  
+07:31:48 nuevos  
+07:31:54 nuevos  
+07:32:08 nuevos  
+07:32:14 nuevos  
+07:32:27 nuevos  
+07:32:33 nuevos  
+07:32:39 nuevos  
+07:32:55 nuevos  
+07:33:12 nuevos  
+07:33:18 nuevos  
+07:33:24 nuevos  
+07:33:31 nuevos  
+07:33:37 nuevos  
+07:33:42 nuevos  
+07:33:48 nuevos  
+07:33:54 nuevos  
+07:34:07 nuevos  
+07:34:13 nuevos  
+07:34:29 nuevos  
+07:34:42 nuevos  
+07:34:49 nuevos  
+07:34:55 nuevos  
+07:35:06 nuevos 104045 
+07:35:21 nuevos  
+07:35:37 nuevos  
+07:35:43 nuevos  
+07:35:49 nuevos  
+07:35:55 nuevos  
+07:36:14 nuevos  
+07:36:22 nuevos  
+07:36:28 nuevos  
+07:36:34 nuevos  
+07:36:40 nuevos  
+07:36:46 nuevos  
+07:36:58 nuevos  
+07:37:14 nuevos  
+07:37:31 nuevos 102176 
+07:37:42 nuevos  
+07:37:56 nuevos  
+07:38:08 nuevos  
+07:38:13 nuevos  
+07:38:19 nuevos  
+07:38:31 nuevos  
+07:38:44 nuevos  
+07:38:49 nuevos  
+07:38:55 nuevos  
+07:39:08 nuevos  
+07:39:23 nuevos  
+07:39:38 nuevos  
+07:39:51 nuevos  
+07:39:57 nuevos  
+07:40:15 nuevos  
+07:40:27 nuevos  
+07:40:33 nuevos  
+07:40:39 nuevos  
+07:40:45 nuevos  
+07:40:51 nuevos  
+07:40:57 nuevos  
+07:41:10 nuevos  
+07:41:16 nuevos  
+07:41:22 nuevos  
+07:41:28 nuevos  
+07:41:48 nuevos  
+07:42:09 nuevos  
+07:42:21 nuevos  
+07:42:41 nuevos  
+07:42:47 nuevos  
+07:42:53 nuevos  
+07:42:59 nuevos  
+07:58:09 nuevos  
+07:58:18 nuevos 103104 
+07:58:24 nuevos  
+07:58:30 nuevos  
+07:58:36 nuevos  
+07:58:42 nuevos  
+07:58:48 nuevos  
+07:58:54 nuevos  
+07:59:06 nuevos  
+07:59:16 nuevos  
+07:59:26 nuevos  
+07:59:36 nuevos  
+07:59:48 nuevos 102012 
+08:00:07 nuevos  
+08:00:18 nuevos  
+08:00:24 nuevos  
+08:00:31 nuevos  
+08:00:37 nuevos  
+08:00:51 nuevos  
+08:00:57 nuevos  
+08:01:12 nuevos  
+08:01:18 nuevos  
+08:01:23 nuevos  
+08:01:29 nuevos  
+08:01:44 nuevos  
+08:01:50 nuevos  
+08:01:56 nuevos  
+08:02:01 nuevos  
+08:02:15 nuevos  
+08:02:21 nuevos  
+08:02:27 nuevos  
+08:02:33 nuevos  
+08:02:39 nuevos  
+08:02:45 nuevos  
+08:02:51 nuevos  
+08:02:57 nuevos  
+08:03:09 nuevos  
+08:03:21 nuevos  
+08:03:33 nuevos 102043 
+08:03:44 nuevos 104318 
+08:04:07 nuevos  
+08:04:19 nuevos  
+08:04:32 nuevos  
+08:18:55 nuevos  
+08:19:06 nuevos  
+08:19:13 nuevos  
+08:19:25 nuevos  
+08:19:31 nuevos  
+08:19:37 nuevos  
+08:19:44 nuevos  
+08:19:50 nuevos  
+08:19:56 nuevos  
+08:20:11 nuevos  
+08:20:17 nuevos  
+08:20:23 nuevos  
+08:20:35 nuevos  
+08:20:43 nuevos  
+08:20:50 nuevos  
+08:20:57 nuevos  
+08:21:05 nuevos  
+08:21:12 nuevos  
+08:21:21 nuevos  
+08:21:28 nuevos  
+08:22:03 nuevos  
+08:22:14 nuevos  
+08:22:20 nuevos  
+08:22:26 nuevos  
+08:22:32 nuevos  
+08:22:38 nuevos  
+08:22:44 nuevos  
+08:22:51 nuevos  
+08:22:57 nuevos  
+08:23:06 nuevos  
+08:23:13 nuevos  
+08:23:20 nuevos  
+08:23:25 nuevos  
+08:23:31 nuevos  
+08:23:37 nuevos  
+08:23:43 nuevos  
+08:23:50 nuevos  
+08:23:56 nuevos  
+08:24:04 nuevos  
+08:24:10 nuevos  
+08:24:25 nuevos  
+08:24:35 nuevos  
+08:24:45 nuevos  
+08:24:50 nuevos  
+08:24:56 nuevos  
+08:25:05 nuevos  
+08:25:11 nuevos  
+08:25:17 nuevos  
+08:25:29 nuevos 104927 
+08:25:42 nuevos 104854 
+08:25:54 nuevos 106006 
+08:26:02 nuevos  
+08:26:16 nuevos  
+08:26:21 nuevos  
+08:26:27 nuevos  
+08:26:33 nuevos  
+08:26:40 nuevos  
+08:26:46 nuevos  
+08:26:52 nuevos  
+08:26:58 nuevos  
+08:27:07 nuevos  
+08:27:13 nuevos  
+08:27:19 nuevos  
+08:27:25 nuevos  
+08:27:31 nuevos  
+08:27:37 nuevos  
+08:27:43 nuevos  
+08:27:55 nuevos  
+08:28:04 nuevos  
+08:28:16 nuevos 106157 
+
+== 08:33:52 RES
+      6 NO_PASA_COMPROBACIONES
+      5 NO_VIVO_O_PR_EN_GAPS
+     12 PR_AJENO_ANTES_1
+      4 PR_AJENO_TRAS_COMPILAR_1
+      1 PR_AJENO_TRAS_COMPILAR_2
+      3 PUSH_FALLO
+     11 SUBIDO
+L-meta-101844	NO_VIVO_O_PR_EN_GAPS	1
+L-meta-101195	NO_PASA_COMPROBACIONES	1201
+L-meta-103014	SUBIDO 07:27:04	188
+L-meta-101709	SUBIDO 07:27:10	145
+L-meta-101850	NO_VIVO_O_PR_EN_GAPS	1
+L-meta-101849	NO_VIVO_O_PR_EN_GAPS	0
+L-meta-101866	NO_VIVO_O_PR_EN_GAPS	0
+L-meta-101843	PR_AJENO_TRAS_COMPILAR_1	189
+L-meta-101848	SUBIDO 07:30:58	336
+L-meta-104045	SUBIDO 07:36:36	90
+L-meta-102176	NO_PASA_COMPROBACIONES	1204
+L-meta-102012	PUSH_FALLO	175
+L-meta-104318	PR_AJENO_ANTES_1	1
+L-meta-103104	NO_PASA_COMPROBACIONES	1203
+L-meta-102043	SUBIDO 08:21:39	1084
+== PUSH_ERR
+08:02:14 L-meta-102012 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       23c71c03afe9fb8d6472255ceae8c563d99fc6df -> L-meta-102012 (refusing to allow a Personal Access Token to create or update workflow `.github/workflows/land-by-push.yml` without `workflow` scope)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+08:02:25 L-meta-102012 intento 3:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       23c71c03afe9fb8d6472255ceae8c563d99fc6df -> L-meta-102012 (refusing to allow a Personal Access Token to create or update workflow `.github/workflows/land-by-push.yml` without `workflow` scope)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+08:02:36 L-meta-102012 intento 4:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       23c71c03afe9fb8d6472255ceae8c563d99fc6df -> L-meta-102012 (refusing to allow a Personal Access Token to create or update workflow `.github/workflows/land-by-push.yml` without `workflow` scope)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      6   raise Runt
+      2  RuntimeErro
+      2 OPUS 
+     54 OPUS STATUS 
+     48 n_v7.py", li
+08:26:06	104927	OPUS STATUS OK V=11	37
+08:26:20	104854	OPUS STATUS OK V=11	38
+08:26:27	106006	OPUS STATUS OK V=11	33
+08:28:16	106157	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+08:29:08	106157	OPUS STATUS OK V=11	52
