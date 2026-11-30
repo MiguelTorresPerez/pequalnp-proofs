@@ -1,0 +1,25 @@
+upstream b8bfc0ac6e L-meta-77912 (#79347); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 275 s
+valor-mesa hasta 14:54:04, paralelo 3
+11:59:06 nuevos 109452 109789 109686 
+12:00:45 nuevos 109373 
+12:00:58 nuevos  
+12:01:06 parada por control
+fin 12:01:08;       1 PR_AJENO_ANTES_1 
+
+== 12:01:08 RES
+      1 PR_AJENO_ANTES_1
+L-meta-109373	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+== GEN
+      1 OPUS 
+      3 OPUS STATUS 
+      4 n_v7.py", li
+11:59:22	109452	OPUS STATUS OK V=11	16
+11:59:39	109789	OPUS STATUS OK V=11	33
+12:00:36	109686	OPUS 	90
+12:00:45	109373	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+12:00:50	109373	OPUS STATUS OK V=11	5
