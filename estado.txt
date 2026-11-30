@@ -1,0 +1,160 @@
+upstream 799003f535 L-meta-81629 (#82399); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 150 s
+vigia hasta 03:38:57
+00:48:59 nuevos 93563 93562 93561 93560 93559 93558 
+00:49:04 nuevos 93557 93556 93555 93554 93553 
+00:49:10 nuevos 93552 93551 93550 93549 93548 93547 
+00:49:16 nuevos 93546 93545 93544 
+00:49:22 nuevos 93543 93542 93541 93540 93539 93538 
+00:49:27 nuevos 93537 93536 93535 
+00:49:54 nuevos 93699 
+00:50:17 nuevos 93698 
+00:50:24 nuevos 93697 93696 
+00:50:41 nuevos 93695 93694 
+00:51:26 nuevos 93693 
+00:51:33 nuevos 93692 93691 
+00:51:40 nuevos 93690 93689 
+00:51:47 nuevos 93688 93687 93686 
+00:51:59 nuevos 93685 
+00:52:05 nuevos 93684 
+00:52:11 nuevos 93683 93682 
+00:52:17 nuevos 93681 
+00:52:23 nuevos 93680 93679 93678 
+00:52:34 nuevos 93677 93676 
+00:52:41 nuevos 93675 
+00:52:54 nuevos 93674 
+00:53:49 nuevos 93673 
+00:54:02 nuevos 93672 93671 93670 
+00:54:16 nuevos 93669 
+00:54:22 nuevos 93668 
+00:54:58 nuevos 93667 93666 
+00:55:06 nuevos 93665 93664 93663 
+00:55:13 nuevos 93662 93661 
+00:55:20 nuevos 93660 93659 
+00:55:27 nuevos 93658 
+00:55:34 nuevos 93657 93656 93655 93654 
+00:55:41 nuevos 93653 
+00:55:54 nuevos 93652 93651 93650 93649 
+00:56:20 nuevos 93648 93647 
+00:56:45 nuevos 93646 93645 93644 93643 93642 
+00:57:00 nuevos 93641 93640 93639 
+00:57:08 nuevos 93638 93637 93636 
+00:57:38 nuevos 93635 93634 93633 93631 
+00:57:50 nuevos 93630 93629 93628 
+00:57:56 nuevos 93627 93626 
+00:58:03 nuevos 93625 
+00:58:11 nuevos 93623 
+00:58:18 nuevos 93622 93621 
+00:58:32 nuevos 93619 
+00:58:44 nuevos 93618 93617 93616 
+00:59:05 nuevos 93615 93613 
+00:59:11 nuevos 93612 93611 
+00:59:31 nuevos 93610 93609 
+00:59:37 nuevos 93608 93607 93606 93605 
+00:59:43 nuevos 93604 93603 
+00:59:49 nuevos 93602 93601 93600 93598 
+00:59:55 nuevos 93596 93594 93593 93592 93591 
+01:00:01 nuevos 93590 93588 93586 93584 
+01:00:43 nuevos 93583 93582 93580 93579 
+01:00:49 nuevos 93578 93577 93575 93573 93572 93571 
+01:00:56 nuevos 93570 93569 93568 93567 
+01:01:02 nuevos 93565 93564 93532 93530 93529 93528 
+01:01:09 nuevos 93527 93526 93525 
+01:01:15 nuevos 93524 
+01:01:31 nuevos 93518 93517 93516 93515 
+01:01:37 nuevos 93514 93513 
+01:01:43 nuevos 93512 93511 93510 
+01:01:49 nuevos 93509 
+01:01:55 nuevos 93506 93505 
+01:02:02 nuevos 93504 93503 93501 
+01:02:08 nuevos 93500 93499 93498 
+01:02:14 nuevos 93497 
+01:02:43 nuevos 93496 93495 
+01:02:50 nuevos 93491 93490 93489 
+01:02:56 nuevos 93487 
+01:03:13 nuevos 93486 
+01:03:19 nuevos 93485 
+01:03:48 nuevos 93484 93483 93482 
+01:03:54 nuevos 93481 
+01:04:00 nuevos 93479 93475 
+01:04:23 nuevos 93474 
+01:04:35 nuevos 93472 
+01:04:43 nuevos 93471 93469 
+01:04:49 nuevos 93468 93467 93466 
+01:04:56 nuevos 93464 
+01:05:05 nuevos 93463 93461 93460 
+01:05:20 nuevos 93459 93457 93456 
+01:05:44 nuevos 93455 93453 
+01:05:50 nuevos 93452 93451 93448 
+01:05:56 nuevos 93447 
+01:06:02 nuevos 93446 
+01:06:18 nuevos 93444 93443 93442 93439 
+01:06:27 nuevos 93437 
+01:06:33 nuevos 93435 
+01:06:39 nuevos 93430 93429 93427 
+01:06:49 nuevos 93426 93425 93422 
+01:06:55 nuevos 93421 93417 
+01:07:01 nuevos 93414 93412 
+01:07:07 nuevos 93410 
+01:07:14 nuevos 93407 93405 93404 
+01:07:24 nuevos 93402 93401 93399 
+01:07:52 nuevos 93398 93395 93394 
+01:08:02 nuevos 93390 93389 93388 93387 
+01:08:08 nuevos 93386 93385 93384 
+01:08:20 nuevos 93383 
+01:08:26 nuevos 93382 93381 93379 93375 
+01:08:32 nuevos 93370 93367 93365 93364 
+01:08:47 nuevos 93363 93362 93361 
+01:08:53 nuevos 93360 93359 
+01:09:03 nuevos 93358 
+
+== 01:09:05 RES
+      1 DIFF_RARO
+      2 NO_VIVO_O_PR_EN_GAPS
+    145 PR_AJENO_ANTES_1
+     28 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_3
+     17 PR_AJENO_TRAS_COMPILAR_1
+      2 PUSH_FALLO
+     19 SUBIDO
+L-meta-93407	PR_AJENO_ANTES_1	26
+L-meta-93395	PR_AJENO_ANTES_1	1
+L-meta-93394	PR_AJENO_ANTES_1	0
+L-meta-93389	PR_AJENO_ANTES_1	1
+L-meta-93388	PR_AJENO_ANTES_1	1
+L-meta-93435	PUSH_FALLO	92
+L-meta-93385	PR_AJENO_ANTES_2	1
+L-meta-93386	PR_AJENO_ANTES_1	1
+L-meta-93383	PR_AJENO_ANTES_1	0
+L-meta-93381	PR_AJENO_ANTES_1	1
+L-meta-93375	PR_AJENO_ANTES_1	1
+L-meta-93382	PR_AJENO_ANTES_1	1
+L-meta-93370	PR_AJENO_ANTES_1	1
+L-meta-93367	PR_AJENO_ANTES_1	5
+L-meta-93363	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+01:07:48 L-meta-93435 intento 2:
+hint: counterpart. Check out this branch and integrate the remote changes
+hint: (e.g. 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+01:07:53 L-meta-93435 intento 3:
+hint: counterpart. Check out this branch and integrate the remote changes
+hint: (e.g. 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+01:07:59 L-meta-93435 intento 4:
+hint: counterpart. Check out this branch and integrate the remote changes
+hint: (e.g. 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+== GEN
+     34 STATUS NO m>
+      2 STATUS NO ru
+      4 STATUS NO to
+    216 STATUS OK m=
+01:08:45	93370	STATUS OK m=11 nodes=742 bytes=122321	13
+01:08:46	93379	STATUS NO m>12 (or witness search timeout)	20
+01:08:52	93364	STATUS NO m>12 (or witness search timeout)	20
+01:08:52	93365	STATUS NO m>12 (or witness search timeout)	20
+01:08:57	93363	STATUS OK m=11 nodes=869 bytes=126415	10
