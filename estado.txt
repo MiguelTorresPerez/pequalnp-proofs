@@ -1,0 +1,67 @@
+upstream 88a1837855 L-meta-89574 (#88233); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 204 s
+valor-mesa hasta 08:06:40, paralelo 4
+05:11:42 nuevos 97227 97404 97224 97478 
+05:12:26 nuevos  
+05:12:32 nuevos  
+05:12:39 nuevos  
+05:12:44 nuevos  
+05:12:51 nuevos  
+05:12:57 nuevos  
+05:13:03 nuevos  
+05:13:08 nuevos  
+05:13:14 nuevos  
+05:13:21 nuevos  
+05:13:27 nuevos  
+05:13:32 nuevos  
+05:13:38 nuevos  
+05:13:45 nuevos  
+05:13:50 nuevos  
+05:13:56 nuevos  
+05:14:02 nuevos  
+05:14:08 nuevos  
+05:14:14 nuevos  
+05:14:19 nuevos  
+05:14:25 nuevos  
+05:14:31 nuevos  
+05:14:36 nuevos  
+05:14:43 nuevos  
+05:14:49 nuevos  
+05:14:54 nuevos  
+05:15:01 nuevos  
+05:15:06 nuevos  
+05:15:13 nuevos  
+05:15:20 nuevos  
+05:15:26 nuevos  
+05:15:31 nuevos  
+05:15:37 nuevos  
+05:15:43 nuevos  
+05:15:49 nuevos  
+05:15:54 nuevos  
+05:16:01 nuevos  
+05:16:06 nuevos  
+05:16:12 nuevos  
+05:16:18 nuevos  
+05:16:24 nuevos  
+05:16:29 nuevos  
+05:16:36 nuevos  
+05:16:42 nuevos  
+05:16:48 nuevos  
+05:16:53 nuevos  
+05:17:00 parada por control
+fin 05:32:30;       1 NO_PASA_COMPROBACIONES 
+
+== 05:32:30 RES
+      1 NO_PASA_COMPROBACIONES
+L-meta-97404	NO_PASA_COMPROBACIONES	1203
+== PUSH_ERR
+== GEN
+      3  RuntimeErro
+      1 1=242569 s2=
+05:12:18	97227	 RuntimeError(f'fnot128 rc={res.returncode}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 	36
+05:12:20	97404	1=242569 s2=45467 s3=10848) decides=667 bytes=235313 37.58s file /pq/trabajo/gen/V_meta_97404__k13.lean STATUS OK V=13 	38
+05:12:25	97478	 RuntimeError(f'fnot128 rc={res.returncode}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 	43
+05:12:26	97224	 RuntimeError(f'fnot128 rc={res.returncode}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 	44
