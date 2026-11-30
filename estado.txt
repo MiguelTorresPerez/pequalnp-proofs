@@ -1,0 +1,25 @@
+upstream 2c2b45aefa Prove L-meta-75423 (k=9) (#77815); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 134 s
+vigia hasta 02:53:51
+00:13:51 nuevos 48
+00:17:04 nuevos 2
+00:21:56 nuevos 1
+
+== 00:23:53 RES
+      3 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_2
+L-meta-84241	PR_AJENO_ANTES_1	1
+L-meta-84085	PR_AJENO_ANTES_1	1
+L-meta-85453	PR_AJENO_ANTES_2	1
+L-meta-84645	PR_AJENO_ANTES_1	1
+== GEN
+     47 STATUS NO m>
+      4 STATUS OK m=
+00:16:34	84705	STATUS NO m>12 (or witness search timeout)	21
+00:16:34	84687	STATUS NO m>12 (or witness search timeout)	20
+00:17:06	85453	STATUS OK m=11 nodes=4591 bytes=154300	2
+00:17:25	89159	STATUS NO m>12 (or witness search timeout)	21
+00:22:03	84645	STATUS OK m=11 nodes=661 bytes=152204	7
