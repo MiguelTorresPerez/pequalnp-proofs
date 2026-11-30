@@ -1,0 +1,9 @@
+upstream 0adf845e02 L-meta-81577 (#82474); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 139 s
+total 139 s; 
+
+== 00:09:29 RES
+== GEN
