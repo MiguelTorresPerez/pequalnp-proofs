@@ -1,0 +1,12 @@
+upstream a4314a5f42 L-meta-91836 (#88822); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 266 s
+valor-mesa hasta 15:43:46, paralelo 3
+12:44:01 parada por control
+fin 12:44:03; 
+
+== 12:44:03 RES
+== PUSH_ERR
+== GEN
