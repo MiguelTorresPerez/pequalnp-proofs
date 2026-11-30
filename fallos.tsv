@@ -1,0 +1,4 @@
+L-meta-97227	05:12:18	GEN de}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 
+L-meta-97478	05:12:25	GEN de}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 
+L-meta-97224	05:12:26	GEN de}: {res.stderr.strip()}') RuntimeError: fnot128 rc=3: FAIL_CAP V=14 K_ref=13 
+L-meta-97404	05:32:23	RES NO_PASA_COMPROBACIONES
