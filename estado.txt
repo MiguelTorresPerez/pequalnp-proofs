@@ -1,0 +1,130 @@
+upstream 8f12e5b96a L-meta-75403 (#76923); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 128 s
+vigia hasta 12:01:32
+00:54:54 nuevos 93698 93696 93694 93692 93690 93688 
+00:55:02 nuevos 93686 93684 93682 93680 93678 93676 
+00:55:07 nuevos 93674 93672 93670 93668 93666 93664 
+00:55:13 nuevos 93662 93660 
+00:55:30 nuevos 93658 93656 93654 
+00:55:36 nuevos 93652 
+00:55:42 nuevos 93650 
+00:55:49 nuevos 93648 
+00:56:00 nuevos 93646 
+00:56:30 nuevos 93644 93642 93640 
+00:56:36 nuevos 93638 93636 93634 
+00:56:43 nuevos 93632 93630 
+00:56:50 nuevos 93628 
+00:57:14 nuevos 93626 
+00:57:33 nuevos 93622 93618 
+00:57:40 nuevos 93616 
+00:57:58 nuevos 93612 93610 93608 
+00:58:11 nuevos 93606 93604 93602 
+00:58:22 nuevos 93600 
+00:58:34 nuevos 93598 93596 93594 
+00:58:41 nuevos 93592 93590 93588 93586 
+00:58:48 nuevos 93584 93582 93580 93578 
+00:58:55 nuevos 93572 93570 93568 93564 93542 
+00:59:06 nuevos 93532 93530 93528 93526 93524 
+00:59:12 nuevos 93522 
+00:59:24 nuevos 93520 
+00:59:30 nuevos 93518 93516 93514 
+00:59:36 nuevos 93512 93510 93508 
+00:59:42 nuevos 93506 93504 
+00:59:54 nuevos 93502 93500 93498 
+01:00:00 nuevos 93496 
+01:00:40 nuevos 93494 93492 
+01:00:46 nuevos 93490 93488 
+01:00:52 nuevos 93486 93484 
+01:00:58 nuevos 93482 
+01:01:11 nuevos 93478 93476 
+01:01:22 nuevos 93474 
+01:01:39 nuevos 93472 93468 
+01:01:45 nuevos 93466 93464 93460 
+01:01:51 nuevos 93456 
+01:02:09 nuevos 93452 
+01:02:15 nuevos 93448 
+01:02:41 nuevos 93446 
+01:02:47 nuevos 93444 
+01:02:53 nuevos 93442 
+01:03:05 nuevos 93430 
+01:03:11 nuevos 93426 93422 
+01:03:17 nuevos 93414 93412 
+01:03:46 nuevos 93410 93404 93402 93398 
+01:03:52 nuevos 93394 93392 
+01:03:58 nuevos 93390 
+01:04:04 nuevos 93388 
+01:04:10 nuevos 93386 
+01:04:22 nuevos 93384 
+01:04:52 nuevos 93382 93380 93370 
+01:04:59 nuevos 93368 93364 
+01:05:14 nuevos 93362 
+01:05:21 nuevos 93360 93358 
+01:05:36 nuevos 93356 93354 
+01:05:42 nuevos 93352 93350 
+01:06:00 nuevos 93348 93346 93344 
+01:06:15 nuevos 93340 
+01:06:24 nuevos 93338 93336 
+01:06:30 nuevos 93334 
+01:06:36 nuevos 93332 
+01:06:46 nuevos 93326 
+01:06:58 nuevos 93324 
+01:07:10 nuevos 93320 93318 
+01:07:33 nuevos 93316 
+01:08:00 nuevos 93314 
+01:08:10 nuevos 93312 
+01:08:22 nuevos 93310 
+01:08:28 nuevos 93308 
+01:08:52 nuevos 93306 93304 93302 
+01:09:05 nuevos 93300 93298 93296 
+01:09:17 nuevos 93294 
+01:09:33 nuevos 93292 93290 
+01:09:39 nuevos 93288 93286 
+01:09:49 nuevos 93284 93280 
+
+== 01:09:57 RES
+     83 PR_AJENO_ANTES_1
+      7 PR_AJENO_ANTES_2
+      8 PR_AJENO_TRAS_COMPILAR_1
+      1 PUSH_FALLO
+     17 SUBIDO
+L-meta-93448	SUBIDO 01:05:35	195
+L-meta-93368	PR_AJENO_ANTES_1	41
+L-meta-93336	PR_AJENO_ANTES_1	1
+L-meta-93334	PR_AJENO_ANTES_1	1
+L-meta-93324	PR_AJENO_ANTES_1	1
+L-meta-93348	SUBIDO 01:07:58	100
+L-meta-93338	SUBIDO 01:08:02	84
+L-meta-93320	SUBIDO 01:08:26	74
+L-meta-93350	SUBIDO 01:08:49	174
+L-meta-93304	PR_AJENO_ANTES_1	0
+L-meta-93384	SUBIDO 01:08:59	258
+L-meta-93306	PR_AJENO_ANTES_2	1
+L-meta-93312	SUBIDO 01:09:37	70
+L-meta-93316	SUBIDO 01:09:39	107
+L-meta-93300	PR_AJENO_TRAS_COMPILAR_1	18
+== PUSH_ERR
+01:09:18 L-meta-93316 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+01:09:21 L-meta-93316 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+01:09:26 L-meta-93316 intento 3:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+     37 STATUS NO m>
+      1 STATUS NO ru
+      2 STATUS NO to
+    116 STATUS OK m=
+01:09:25	93296	STATUS NO m>12 (or witness search timeout)	20
+01:09:25	93298	STATUS NO m>12 (or witness search timeout)	20
+01:09:37	93294	STATUS NO m>12 (or witness search timeout)	20
+01:09:53	93290	STATUS NO m>12 (or witness search timeout)	20
+01:09:53	93292	STATUS NO m>12 (or witness search timeout)	20
