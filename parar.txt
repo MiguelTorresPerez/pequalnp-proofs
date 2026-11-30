@@ -3,3 +3,7 @@ pq-valor-mesa-2-1130-050730
 pq-valor-n7-1130-032512
 pq-vigia-9-1130-011420
 pq-valor-lista-1-1130-071203
+pq-valor-mesa-5-1130-104557
+pq-valor-lista-3-1130-101831
+pq-valor-cola3-2-1130-115344
+pq-valor-cola3-1-1130-095729
