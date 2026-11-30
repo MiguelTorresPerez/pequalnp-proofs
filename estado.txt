@@ -1,0 +1,12 @@
+upstream ab7ed35a4e L-meta-78011 (#79643); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 243 s
+valor-mesa hasta 15:44:07, paralelo 3
+12:45:04 parada por control
+fin 12:45:06; 
+
+== 12:45:06 RES
+== PUSH_ERR
+== GEN
