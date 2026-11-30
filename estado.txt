@@ -1,0 +1,300 @@
+upstream 370fa036ea L-meta-75520 (#77333); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 240 s
+valor-mesa hasta 11:21:18, paralelo 3
+08:26:20 nuevos 106327 106334 103447 
+08:26:26 nuevos 103470 103548 
+08:26:37 nuevos 103579 
+08:26:43 nuevos 103597 
+08:26:49 nuevos 103612 103693 103734 
+08:26:54 nuevos 102433 
+08:27:02 nuevos 102667 103897 
+08:27:08 nuevos 104173 
+08:27:25 nuevos 103219 
+08:27:31 nuevos 102894 103603 
+08:27:50 nuevos 102395 
+08:28:16 nuevos 103093 
+08:28:21 nuevos 104413 
+08:28:27 nuevos 103885 
+08:28:40 nuevos 104444 
+08:29:06 nuevos 104092 
+08:29:12 nuevos 104464 
+08:29:17 nuevos 101880 
+08:29:24 nuevos 104486 
+08:29:31 nuevos  
+08:29:37 nuevos  
+08:29:44 nuevos  
+08:29:51 nuevos  
+08:29:56 nuevos  
+08:30:03 nuevos  
+08:30:09 nuevos  
+08:30:16 nuevos  
+08:30:22 nuevos  
+08:30:29 nuevos  
+08:30:35 nuevos  
+08:30:42 nuevos  
+08:30:48 nuevos  
+08:30:53 nuevos  
+08:30:59 nuevos  
+08:31:07 nuevos  
+08:31:14 nuevos  
+08:31:20 nuevos  
+08:31:27 nuevos  
+08:31:33 nuevos  
+08:31:38 nuevos  
+08:31:44 nuevos  
+08:31:50 nuevos  
+08:31:56 nuevos  
+08:32:02 nuevos  
+08:32:08 nuevos  
+08:32:14 nuevos  
+08:32:20 nuevos  
+08:32:25 nuevos  
+08:32:32 nuevos  
+08:32:43 nuevos 106047 
+08:32:48 nuevos  
+08:32:54 nuevos  
+08:33:06 nuevos  
+08:33:17 nuevos 105687 
+08:33:40 nuevos  
+08:33:46 nuevos  
+08:33:58 nuevos  
+08:34:09 nuevos  
+08:34:15 nuevos  
+08:34:21 nuevos  
+08:34:27 nuevos  
+08:34:33 nuevos  
+08:34:39 nuevos  
+08:34:45 nuevos  
+08:34:51 nuevos  
+08:35:09 nuevos  
+08:35:16 nuevos  
+08:35:22 nuevos  
+08:35:29 nuevos  
+08:35:37 nuevos  
+08:35:44 nuevos  
+08:35:57 nuevos 105987 105694 
+08:36:24 nuevos 104773 
+08:36:38 nuevos  
+08:36:44 nuevos  
+08:36:50 nuevos  
+08:36:56 nuevos  
+08:37:11 nuevos  
+08:37:17 nuevos  
+08:37:24 nuevos  
+08:37:37 nuevos  
+08:37:52 nuevos  
+08:38:15 nuevos  
+08:38:21 nuevos  
+08:38:27 nuevos  
+08:38:33 nuevos  
+08:38:39 nuevos  
+08:38:45 nuevos  
+08:38:51 nuevos  
+08:38:57 nuevos  
+08:39:12 nuevos  
+08:39:19 nuevos  
+08:39:27 nuevos  
+08:39:34 nuevos  
+08:39:42 nuevos  
+08:39:56 nuevos  
+08:40:02 nuevos  
+08:40:08 nuevos  
+08:40:15 nuevos  
+08:40:20 nuevos  
+08:40:26 nuevos  
+08:40:32 nuevos  
+08:40:44 nuevos  
+08:40:57 nuevos  
+08:41:14 nuevos  
+08:41:20 nuevos  
+08:41:26 nuevos  
+08:41:32 nuevos  
+08:41:37 nuevos  
+08:41:43 nuevos  
+08:41:50 nuevos  
+08:41:56 nuevos  
+08:42:08 nuevos  
+08:42:15 nuevos  
+08:42:21 nuevos  
+08:42:27 nuevos  
+08:42:33 nuevos  
+08:42:42 nuevos  
+08:42:56 nuevos  
+08:43:06 nuevos 106077 105592 
+08:43:20 nuevos 106042 
+08:44:50 nuevos 106034 
+08:46:23 nuevos 105956 
+08:47:23 nuevos 105772 
+08:48:11 nuevos 104887 
+08:49:38 nuevos 105923 
+08:50:11 nuevos 105802 105015 
+08:51:26 nuevos  
+08:51:32 nuevos  
+08:51:38 nuevos  
+08:51:44 nuevos  
+08:51:54 nuevos  
+08:52:12 nuevos  
+08:52:17 nuevos  
+08:52:23 nuevos  
+08:52:29 nuevos  
+08:52:38 nuevos  
+08:52:44 nuevos  
+08:52:50 nuevos  
+08:52:59 nuevos  
+08:53:12 nuevos  
+08:53:21 nuevos  
+08:53:36 nuevos 105402 
+08:54:15 nuevos 105012 
+09:13:53 nuevos 107293 
+09:15:56 nuevos 107286 
+09:17:42 nuevos 107258 
+09:20:16 nuevos 107254 
+09:20:58 nuevos 107236 
+09:22:13 nuevos 107226 
+09:23:35 nuevos 107227 
+09:24:58 nuevos 107204 
+09:27:25 nuevos 107170 
+09:27:31 nuevos 107235 107250 
+09:28:54 nuevos 107267 
+09:30:33 nuevos 107269 
+09:31:24 nuevos 97227 
+09:31:59 nuevos 107276 
+09:32:10 nuevos 107281 
+09:32:23 nuevos 107282 
+09:32:35 nuevos 107283 
+09:32:41 nuevos 107284 
+09:32:47 nuevos 107285 
+09:32:53 nuevos 107287 
+09:33:07 nuevos 107288 
+09:33:13 nuevos 107289 
+09:33:30 nuevos 106629 
+09:33:42 nuevos 107151 107295 
+09:33:54 nuevos 107296 107297 
+09:34:11 nuevos 107298 107299 107300 
+09:34:25 nuevos 107301 107302 107303 
+09:34:31 nuevos 107304 
+09:34:37 nuevos 107305 
+09:34:43 nuevos 107307 107308 
+09:34:50 nuevos 107309 
+09:34:56 nuevos 107311 107312 107313 
+09:35:12 nuevos 107314 107315 107316 
+09:35:23 nuevos 107318 107319 
+09:35:29 nuevos 107320 
+09:35:36 nuevos 107329 107330 
+09:35:41 nuevos 107332 
+09:35:48 nuevos 107333 
+09:35:55 nuevos 107334 
+09:36:12 nuevos 107335 107336 
+09:36:18 nuevos 107337 
+09:36:24 nuevos 107338 107339 
+09:36:37 nuevos 107341 107344 
+09:36:43 nuevos 107345 
+09:36:50 nuevos 107346 107347 
+09:36:59 nuevos 107348 
+09:37:17 nuevos 107349 107350 
+09:37:31 nuevos 107351 107356 
+09:37:49 nuevos 107357 
+09:37:55 nuevos 107359 107360 
+09:38:12 nuevos 107370 
+09:38:18 nuevos  
+09:38:24 nuevos  
+09:38:30 nuevos  
+09:38:36 nuevos  
+09:38:45 nuevos  
+09:38:51 nuevos  
+09:38:57 nuevos  
+09:39:06 nuevos  
+09:39:12 nuevos  
+09:39:19 nuevos  
+09:39:25 nuevos  
+09:39:31 nuevos  
+09:39:38 nuevos  
+09:40:12 nuevos  
+09:40:28 nuevos  
+09:40:34 nuevos  
+09:40:40 nuevos  
+09:40:46 nuevos  
+09:40:52 nuevos  
+09:40:58 nuevos  
+09:41:11 nuevos  
+09:41:17 nuevos  
+09:41:23 nuevos  
+09:41:29 nuevos  
+09:41:35 nuevos  
+09:41:41 nuevos  
+09:41:47 nuevos  
+09:41:53 nuevos  
+09:41:59 nuevos  
+09:42:10 nuevos  
+09:42:22 nuevos  
+09:42:28 nuevos  
+09:42:34 nuevos  
+09:42:40 nuevos  
+09:42:46 nuevos  
+09:43:13 nuevos 108371 
+09:43:26 nuevos 108369 108370 
+09:43:36 nuevos  
+09:43:50 nuevos 108359 
+09:44:11 nuevos 108097 108356 107834 
+09:44:24 nuevos 108351 
+09:44:39 nuevos 108347 
+09:45:07 nuevos 108345 
+09:45:17 nuevos 108339 
+09:46:21 nuevos 108335 
+09:46:35 nuevos 108334 
+09:46:55 nuevos 108346 
+09:47:07 nuevos 107596 
+09:49:22 nuevos 107816 
+09:50:14 nuevos 107575 
+09:52:36 nuevos 108274 
+09:53:46 nuevos 108272 
+
+== 10:17:30 RES
+      4 NO_PASA_COMPROBACIONES
+     14 NO_VIVO_O_PR_EN_GAPS
+     64 PR_AJENO_ANTES_1
+     21 PR_AJENO_ANTES_2
+      2 PR_AJENO_TRAS_COMPILAR_1
+      1 PR_AJENO_TRAS_COMPILAR_2
+     21 SUBIDO
+L-meta-108369	PR_AJENO_ANTES_2	1
+L-meta-108359	PR_AJENO_ANTES_2	1
+L-meta-108356	PR_AJENO_ANTES_1	1
+L-meta-108351	PR_AJENO_ANTES_2	1
+L-meta-108347	PR_AJENO_ANTES_2	5
+L-meta-108345	PR_AJENO_ANTES_1	1
+L-meta-108339	PR_AJENO_ANTES_1	1
+L-meta-108335	PR_AJENO_ANTES_2	1
+L-meta-108334	PR_AJENO_ANTES_2	1
+L-meta-108346	PR_AJENO_ANTES_1	1
+L-meta-108097	SUBIDO 09:49:14	302
+L-meta-107596	SUBIDO 09:50:10	179
+L-meta-107816	SUBIDO 09:52:30	187
+L-meta-107575	SUBIDO 09:53:33	194
+L-meta-107834	NO_PASA_COMPROBACIONES	1527
+== PUSH_ERR
+09:52:22 L-meta-107816 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+09:53:17 L-meta-107575 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       36b33d5deefede44e1d1c55166cead15757ca66c -> L-meta-107575 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+09:53:20 L-meta-107575 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+      1  RuntimeErro
+      4 OPUS 
+    130 OPUS STATUS 
+    133 n_v7.py", li
+09:50:19	107575	OPUS STATUS OK V=10	5
+09:52:36	108274	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+09:52:37	108274	OPUS STATUS OK V=10	1
+09:53:46	108272	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+09:53:47	108272	OPUS STATUS OK V=10	1
