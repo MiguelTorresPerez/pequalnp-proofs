@@ -1,0 +1,21 @@
+upstream 1c689ee3de L-meta-79186 (#82159); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 363 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+vigia hasta 07:02:19
+19:22:21 nuevos 990004 990001 
+19:38:00 parada por control
+fin 19:38:02; 
+
+== 19:38:02 RES
+== PUSH_ERR
+== GEN
+      1 STATUS OK V=
+      1 STATUS OK n=
+19:22:21	990001	STATUS OK V=7 mono8	0
+19:22:21	990004	STATUS OK n=8 N=16 sideneg	0
