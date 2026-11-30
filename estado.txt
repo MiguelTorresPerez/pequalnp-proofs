@@ -1,0 +1,134 @@
+upstream 1fc4a8e45e Prove L-meta-93011 (#89626); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 220 s
+valor-mesa hasta 10:11:24, paralelo 6
+07:16:26 nuevos 103990 103999 104001 104005 104007 104009 
+07:16:32 nuevos 104011 104013 
+07:16:38 nuevos 104014 104015 104016 
+07:16:44 nuevos 103985 104017 104018 
+07:16:50 nuevos 104019 104020 
+07:16:56 nuevos 104021 104022 104023 
+07:17:03 nuevos 100930 100931 
+07:17:15 nuevos 100932 
+07:17:20 nuevos  
+07:17:27 nuevos  
+07:17:33 nuevos  
+07:17:39 nuevos  
+07:17:46 nuevos  
+07:17:51 nuevos  
+07:17:57 nuevos  
+07:18:04 nuevos  
+07:18:09 nuevos  
+07:18:15 nuevos  
+07:18:20 nuevos  
+07:18:26 nuevos  
+07:18:32 nuevos  
+07:18:37 nuevos  
+07:18:43 nuevos  
+07:18:48 nuevos  
+07:18:55 nuevos  
+07:19:02 nuevos  
+07:19:09 nuevos  
+07:19:14 nuevos  
+07:19:21 nuevos  
+07:19:27 nuevos  
+07:19:33 nuevos 104218 
+07:19:39 nuevos  
+07:19:45 nuevos  
+07:19:50 nuevos  
+07:19:57 nuevos  
+07:20:04 nuevos  
+07:20:10 nuevos 104213 
+07:20:16 nuevos  
+07:20:23 nuevos  
+07:20:31 nuevos  
+07:20:36 nuevos  
+07:20:43 nuevos 104209 
+07:20:49 nuevos  
+07:20:54 nuevos  
+07:21:01 nuevos  
+07:21:07 nuevos  
+07:21:12 nuevos  
+07:21:18 nuevos  
+07:21:24 nuevos  
+07:21:29 nuevos  
+07:21:35 nuevos  
+07:21:41 nuevos  
+07:21:46 nuevos  
+07:21:52 nuevos  
+07:21:58 nuevos  
+07:22:06 nuevos 104203 
+07:22:12 nuevos  
+07:22:19 nuevos  
+07:22:26 nuevos  
+07:22:32 nuevos  
+07:31:59 nuevos 104560 102709 
+07:32:06 nuevos 103422 
+07:32:24 nuevos 103524 
+07:35:30 nuevos 104648 
+07:35:35 nuevos 104649 
+07:35:52 nuevos 104650 
+07:35:58 nuevos 104654 103746 
+07:36:20 nuevos 104646 
+07:36:50 nuevos 104180 104184 
+07:37:25 nuevos 104637 
+07:47:42 nuevos 104639 
+07:47:53 nuevos 104539 104543 
+07:48:29 nuevos 104527 
+07:51:18 nuevos 104464 101880 
+07:52:11 nuevos 104092 
+07:52:34 nuevos 104486 
+07:52:43 nuevos 104517 
+07:53:07 nuevos 104585 
+08:03:08 nuevos 104413 
+08:03:19 nuevos 103885 104444 
+08:04:11 nuevos 104627 
+08:04:43 nuevos 102894 
+08:05:27 nuevos 103219 
+08:06:29 nuevos 104173 
+08:06:35 nuevos 103603 
+08:08:09 nuevos 103897 
+08:08:20 nuevos 102395 
+08:19:05 nuevos 103447 
+08:19:32 nuevos 103470 
+08:19:37 nuevos 103548 
+08:19:44 nuevos 103579 
+08:19:50 nuevos 103597 
+08:19:56 nuevos 103612 
+08:20:08 parada por control
+fin 08:20:10;      15 NO_PASA_COMPROBACIONES       4 NO_VIVO_O_PR_EN_GAPS      31 PR_AJENO_ANTES_1       4 PR_AJENO_ANTES_2       5 PR_AJENO_TRAS_COMPILAR_1       1 SUBIDO 
+
+== 08:20:10 RES
+     15 NO_PASA_COMPROBACIONES
+      4 NO_VIVO_O_PR_EN_GAPS
+     31 PR_AJENO_ANTES_1
+      4 PR_AJENO_ANTES_2
+      5 PR_AJENO_TRAS_COMPILAR_1
+      1 SUBIDO
+L-meta-104627	NO_VIVO_O_PR_EN_GAPS	0
+L-meta-104585	PR_AJENO_TRAS_COMPILAR_1	733
+L-meta-104464	NO_PASA_COMPROBACIONES	903
+L-meta-101880	NO_PASA_COMPROBACIONES	902
+L-meta-103603	PR_AJENO_ANTES_1	2
+L-meta-104517	NO_PASA_COMPROBACIONES	904
+L-meta-104444	NO_PASA_COMPROBACIONES	905
+L-meta-103447	PR_AJENO_ANTES_1	1
+L-meta-103219	PR_AJENO_TRAS_COMPILAR_1	843
+L-meta-103470	PR_AJENO_ANTES_1	1
+L-meta-103579	PR_AJENO_ANTES_1	1
+L-meta-103597	PR_AJENO_ANTES_1	1
+L-meta-102894	NO_PASA_COMPROBACIONES	901
+L-meta-103548	PR_AJENO_ANTES_1	1
+L-meta-103612	PR_AJENO_ANTES_2	0
+== PUSH_ERR
+== GEN
+      2 OPUS 
+     63 OPUS STATUS 
+     65 n_v7.py", li
+08:19:50	103597	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+08:19:52	103597	OPUS STATUS OK V=10	2
+08:19:56	103612	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+08:19:57	103548	OPUS STATUS OK V=11	20
+08:20:04	103612	OPUS STATUS OK V=11	8
