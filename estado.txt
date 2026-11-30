@@ -1,0 +1,670 @@
+upstream 5b24ff5366 Land L-meta-70188 (#73070) by danlehmann; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 230 s
+valor-mesa hasta 11:49:07, paralelo 3
+08:54:09 nuevos 105539 105139 105782 
+08:54:16 nuevos 106157 
+08:54:27 nuevos 106006 
+08:54:50 nuevos 104854 
+08:55:03 nuevos 104927 
+08:55:14 nuevos  
+08:55:20 nuevos  
+08:55:25 nuevos  
+08:55:31 nuevos  
+08:55:37 nuevos  
+08:55:43 nuevos  
+08:55:48 nuevos  
+08:55:55 nuevos  
+08:56:03 nuevos  
+08:56:09 nuevos  
+08:56:14 nuevos  
+08:56:20 nuevos  
+08:56:26 nuevos  
+08:56:32 nuevos  
+08:56:38 nuevos  
+08:56:44 nuevos  
+08:56:49 nuevos  
+08:56:55 nuevos  
+08:57:02 nuevos  
+08:57:07 nuevos  
+08:57:13 nuevos  
+08:57:19 nuevos  
+08:57:24 nuevos  
+08:57:30 nuevos  
+08:57:36 nuevos  
+08:57:42 nuevos  
+08:57:47 nuevos  
+08:57:53 nuevos  
+08:57:59 nuevos  
+08:58:05 nuevos  
+08:58:11 nuevos  
+08:58:17 nuevos  
+08:58:22 nuevos  
+08:58:28 nuevos  
+08:58:34 nuevos  
+08:58:39 nuevos  
+08:58:45 nuevos  
+08:58:50 nuevos  
+08:58:56 nuevos  
+08:59:03 nuevos  
+08:59:08 nuevos  
+08:59:14 nuevos  
+08:59:19 nuevos  
+08:59:25 nuevos  
+08:59:31 nuevos  
+08:59:36 nuevos  
+08:59:42 nuevos  
+08:59:47 nuevos  
+08:59:53 nuevos  
+08:59:59 nuevos  
+09:00:06 nuevos  
+09:00:13 nuevos 105793 
+09:00:19 nuevos  
+09:00:24 nuevos  
+09:00:30 nuevos  
+09:00:36 nuevos  
+09:00:42 nuevos  
+09:00:48 nuevos  
+09:00:53 nuevos  
+09:00:59 nuevos  
+09:01:06 nuevos  
+09:01:13 nuevos  
+09:01:18 nuevos  
+09:01:25 nuevos  
+09:01:30 nuevos  
+09:01:36 nuevos  
+09:01:41 nuevos  
+09:01:47 nuevos  
+09:01:54 nuevos  
+09:02:01 nuevos  
+09:02:06 nuevos  
+09:02:12 nuevos  
+09:02:19 nuevos  
+09:02:24 nuevos  
+09:02:30 nuevos  
+09:02:36 nuevos  
+09:02:41 nuevos  
+09:02:47 nuevos  
+09:02:53 nuevos  
+09:02:58 nuevos  
+09:03:06 nuevos  
+09:03:11 nuevos  
+09:03:17 nuevos  
+09:03:23 nuevos  
+09:03:28 nuevos  
+09:03:34 nuevos  
+09:03:40 nuevos  
+09:03:45 nuevos  
+09:03:51 nuevos  
+09:03:57 nuevos  
+09:04:04 nuevos  
+09:04:10 nuevos  
+09:04:16 nuevos  
+09:04:21 nuevos  
+09:04:27 nuevos  
+09:04:33 nuevos  
+09:04:40 nuevos  
+09:04:46 nuevos  
+09:04:52 nuevos  
+09:04:58 nuevos  
+09:05:05 nuevos  
+09:05:11 nuevos  
+09:05:17 nuevos  
+09:05:23 nuevos  
+09:05:30 nuevos  
+09:05:37 nuevos  
+09:05:43 nuevos  
+09:05:49 nuevos 107117 
+09:05:57 nuevos 106600 
+09:06:04 nuevos  
+09:06:11 nuevos 106722 
+09:10:20 nuevos 106606 
+09:11:20 nuevos  
+09:11:35 nuevos  
+09:11:48 nuevos  
+09:12:09 nuevos  
+09:12:21 nuevos  
+09:12:34 nuevos 106738 
+09:13:40 nuevos 106684 
+09:16:44 nuevos 107087 
+09:17:01 nuevos  
+09:17:15 nuevos  
+09:17:32 nuevos  
+09:17:49 nuevos  
+09:18:09 nuevos  
+09:18:15 nuevos  
+09:18:35 nuevos  
+09:18:52 nuevos  
+09:19:17 nuevos 106736 
+09:19:35 nuevos  
+09:19:40 nuevos  
+09:19:47 nuevos  
+09:19:53 nuevos  
+09:20:07 nuevos  
+09:20:23 nuevos  
+09:20:28 nuevos  
+09:20:34 nuevos  
+09:20:41 nuevos  
+09:20:55 nuevos  
+09:21:03 nuevos  
+09:21:08 nuevos  
+09:21:15 nuevos  
+09:21:23 nuevos  
+09:21:37 nuevos  
+09:21:43 nuevos  
+09:21:49 nuevos  
+09:21:55 nuevos  
+09:22:11 nuevos  
+09:22:17 nuevos  
+09:22:23 nuevos  
+09:22:33 nuevos  
+09:22:42 nuevos  
+09:22:55 nuevos  
+09:23:12 nuevos  
+09:23:25 nuevos  
+09:23:31 nuevos  
+09:23:36 nuevos  
+09:23:49 nuevos  
+09:24:09 nuevos  
+09:24:25 nuevos  
+09:24:41 nuevos  
+09:24:47 nuevos  
+09:24:53 nuevos  
+09:24:59 nuevos  
+09:25:14 nuevos  
+09:25:21 nuevos  
+09:25:27 nuevos  
+09:25:33 nuevos  
+09:25:42 nuevos  
+09:25:48 nuevos  
+09:26:14 nuevos  
+09:26:30 nuevos  
+09:26:36 nuevos  
+09:26:42 nuevos  
+09:26:48 nuevos  
+09:26:54 nuevos  
+09:27:10 nuevos  
+09:27:16 nuevos  
+09:27:22 nuevos  
+09:27:28 nuevos  
+09:27:34 nuevos  
+09:27:40 nuevos  
+09:27:46 nuevos  
+09:27:52 nuevos  
+09:27:57 nuevos  
+09:28:12 nuevos  
+09:28:18 nuevos  
+09:28:31 nuevos  
+09:28:37 nuevos  
+09:28:43 nuevos  
+09:28:49 nuevos  
+09:28:55 nuevos  
+09:29:09 nuevos  
+09:29:22 nuevos  
+09:29:28 nuevos  
+09:29:34 nuevos  
+09:29:40 nuevos  
+09:29:46 nuevos  
+09:29:52 nuevos  
+09:29:58 nuevos  
+09:30:10 nuevos  
+09:30:16 nuevos  
+09:30:22 nuevos  
+09:30:28 nuevos  
+09:30:34 nuevos  
+09:30:40 nuevos  
+09:30:46 nuevos  
+09:30:51 nuevos  
+09:30:58 nuevos  
+09:31:12 nuevos  
+09:31:18 nuevos  
+09:31:24 nuevos  
+09:31:30 nuevos  
+09:31:37 nuevos  
+09:31:43 nuevos  
+09:31:49 nuevos  
+09:31:55 nuevos  
+09:32:14 nuevos  
+09:32:20 nuevos  
+09:32:26 nuevos  
+09:32:32 nuevos  
+09:32:38 nuevos  
+09:32:44 nuevos  
+09:32:50 nuevos  
+09:32:56 nuevos  
+09:33:08 nuevos  
+09:33:14 nuevos  
+09:33:29 nuevos  
+09:33:35 nuevos  
+09:33:41 nuevos  
+09:33:46 nuevos  
+09:33:52 nuevos  
+09:33:58 nuevos  
+09:34:13 nuevos  
+09:34:27 nuevos  
+09:34:33 nuevos  
+09:34:39 nuevos  
+09:34:45 nuevos  
+09:34:51 nuevos  
+09:34:56 nuevos  
+09:35:10 nuevos  
+09:35:23 nuevos  
+09:35:29 nuevos  
+09:35:35 nuevos  
+09:35:41 nuevos  
+09:35:47 nuevos  
+09:35:53 nuevos  
+09:35:59 nuevos  
+09:36:12 nuevos  
+09:36:17 nuevos  
+09:36:23 nuevos  
+09:36:29 nuevos  
+09:36:35 nuevos  
+09:36:41 nuevos  
+09:36:47 nuevos  
+09:36:53 nuevos  
+09:37:07 nuevos  
+09:37:12 nuevos  
+09:37:18 nuevos  
+09:37:30 nuevos 96348 
+09:37:42 nuevos 97494 
+09:37:48 nuevos  
+09:37:54 nuevos  
+09:38:09 nuevos  
+09:38:16 nuevos  
+09:38:22 nuevos  
+09:38:27 nuevos  
+09:38:33 nuevos  
+09:38:42 nuevos  
+09:38:48 nuevos  
+09:38:54 nuevos  
+09:39:07 nuevos  
+09:39:12 nuevos  
+09:39:18 nuevos  
+09:39:24 nuevos  
+09:39:31 nuevos  
+09:39:38 nuevos  
+09:39:44 nuevos  
+09:39:50 nuevos  
+09:39:56 nuevos  
+09:40:08 nuevos  
+09:40:24 nuevos  
+09:40:30 nuevos  
+09:40:36 nuevos  
+09:40:42 nuevos  
+09:40:48 nuevos  
+09:40:54 nuevos  
+09:41:08 nuevos  
+09:41:14 nuevos  
+09:41:20 nuevos  
+09:41:25 nuevos  
+09:41:31 nuevos  
+09:41:37 nuevos  
+09:41:43 nuevos  
+09:41:49 nuevos  
+09:41:55 nuevos  
+09:42:09 nuevos  
+09:42:20 nuevos  
+09:42:26 nuevos  
+09:42:32 nuevos  
+09:42:37 nuevos  
+09:42:43 nuevos  
+09:42:49 nuevos  
+09:43:06 nuevos  
+09:43:18 nuevos 108165 
+09:43:24 nuevos  
+09:43:35 nuevos 108339 
+09:43:45 nuevos 107577 
+09:47:06 nuevos  
+09:47:13 nuevos  
+09:47:20 nuevos  
+09:47:27 nuevos  
+09:47:34 nuevos  
+09:47:41 nuevos  
+09:47:48 nuevos  
+09:47:55 nuevos  
+09:48:03 nuevos  
+09:48:10 nuevos  
+09:48:16 nuevos  
+09:48:22 nuevos  
+09:48:29 nuevos  
+09:48:40 nuevos 108199 
+09:48:46 nuevos  
+09:48:52 nuevos  
+09:48:57 nuevos  
+09:49:10 nuevos  
+09:49:20 nuevos  
+09:49:32 nuevos 107488 
+09:49:47 nuevos  
+09:50:08 nuevos 107570 
+09:50:18 nuevos  
+09:50:27 nuevos  
+09:50:38 nuevos  
+09:50:54 nuevos  
+09:51:09 nuevos  
+09:51:23 nuevos  
+09:51:35 nuevos  
+09:51:48 nuevos  
+09:52:05 nuevos  
+09:52:18 nuevos  
+09:52:29 nuevos  
+09:52:36 nuevos  
+09:52:44 nuevos  
+09:52:51 nuevos  
+09:52:58 nuevos  
+09:53:11 nuevos  
+09:53:23 nuevos  
+09:53:29 nuevos  
+09:53:42 nuevos 107993 
+09:53:55 nuevos 107943 
+09:54:12 nuevos  
+09:54:25 nuevos 107719 
+09:57:18 nuevos  
+09:57:27 nuevos  
+09:57:37 nuevos  
+09:57:44 nuevos  
+09:57:54 nuevos  
+09:58:24 nuevos  
+09:58:30 nuevos  
+09:58:36 nuevos  
+09:58:42 nuevos  
+09:58:48 nuevos  
+09:58:55 nuevos  
+09:59:06 nuevos  
+09:59:13 nuevos  
+09:59:21 nuevos  
+09:59:34 nuevos  
+09:59:48 nuevos  
+10:00:09 nuevos  
+10:00:28 nuevos  
+10:00:40 nuevos  
+10:00:53 nuevos 100867 
+10:01:11 nuevos  
+10:01:24 nuevos  
+10:01:38 nuevos  
+10:01:44 nuevos  
+10:01:50 nuevos  
+10:01:56 nuevos  
+10:02:10 nuevos  
+10:02:21 nuevos  
+10:02:27 nuevos  
+10:02:33 nuevos  
+10:02:39 nuevos  
+10:02:45 nuevos  
+10:02:51 nuevos  
+10:02:57 nuevos  
+10:03:13 nuevos  
+10:03:19 nuevos  
+10:03:25 nuevos  
+10:03:31 nuevos  
+10:03:37 nuevos  
+10:03:43 nuevos  
+10:03:49 nuevos  
+10:03:55 nuevos  
+10:04:08 nuevos  
+10:04:14 nuevos  
+10:04:20 nuevos  
+10:04:35 nuevos  
+10:04:41 nuevos  
+10:04:47 nuevos  
+10:04:53 nuevos  
+10:04:59 nuevos  
+10:05:17 nuevos  
+10:05:23 nuevos  
+10:05:29 nuevos  
+10:05:36 nuevos  
+10:05:53 nuevos  
+10:06:07 nuevos  
+10:06:13 nuevos  
+10:06:19 nuevos  
+10:06:25 nuevos  
+10:06:31 nuevos  
+10:06:37 nuevos  
+10:06:43 nuevos  
+10:06:49 nuevos  
+10:06:55 nuevos  
+10:07:07 nuevos  
+10:07:13 nuevos  
+10:07:19 nuevos  
+10:07:25 nuevos  
+10:07:31 nuevos  
+10:07:37 nuevos  
+10:07:43 nuevos  
+10:07:49 nuevos  
+10:07:55 nuevos  
+10:08:07 nuevos  
+10:08:19 nuevos  
+10:08:25 nuevos  
+10:08:31 nuevos  
+10:08:37 nuevos  
+10:08:43 nuevos  
+10:08:49 nuevos  
+10:08:55 nuevos  
+10:09:06 nuevos  
+10:09:12 nuevos  
+10:09:18 nuevos  
+10:09:24 nuevos  
+10:09:30 nuevos  
+10:09:35 nuevos  
+10:09:41 nuevos  
+10:09:47 nuevos  
+10:09:53 nuevos  
+10:09:59 nuevos  
+10:10:13 nuevos  
+10:10:19 nuevos  
+10:10:26 nuevos  
+10:10:40 nuevos  
+10:10:46 nuevos  
+10:11:25 nuevos  
+10:11:39 nuevos  
+10:11:51 nuevos  
+10:11:57 nuevos  
+10:12:14 nuevos  
+10:12:31 nuevos 108650 
+10:12:41 nuevos 108476 109045 
+10:16:57 nuevos  
+10:17:03 nuevos  
+10:17:09 nuevos  
+10:17:18 nuevos  
+10:17:26 nuevos  
+10:17:34 nuevos  
+10:17:47 nuevos 108443 
+10:17:53 nuevos  
+10:17:59 nuevos  
+10:18:05 nuevos  
+10:18:12 nuevos  
+10:18:18 nuevos  
+10:18:24 nuevos  
+10:18:30 nuevos  
+10:18:36 nuevos  
+10:18:42 nuevos  
+10:18:48 nuevos  
+10:18:54 nuevos  
+10:19:07 nuevos  
+10:19:13 nuevos  
+10:19:19 nuevos  
+10:19:34 nuevos  
+10:19:50 nuevos  
+10:20:11 nuevos  
+10:20:25 nuevos 108544 108921 
+10:22:06 nuevos  
+10:22:14 nuevos  
+10:22:24 nuevos  
+10:22:37 nuevos 108721 
+10:24:08 nuevos  
+10:24:21 nuevos  
+10:24:32 nuevos  
+10:24:43 nuevos  
+10:24:55 nuevos 108628 
+10:25:07 nuevos  
+10:25:18 nuevos  
+10:25:31 nuevos  
+10:25:44 nuevos  
+10:25:50 nuevos  
+10:25:56 nuevos  
+10:26:08 nuevos  
+10:26:19 nuevos  
+10:26:29 nuevos  
+10:26:35 nuevos  
+10:26:52 nuevos  
+10:27:07 nuevos  
+10:27:18 nuevos 107415 
+10:27:24 nuevos  
+10:27:34 nuevos  
+10:27:40 nuevos  
+10:27:46 nuevos  
+10:27:57 nuevos  
+10:28:07 nuevos  
+10:28:18 nuevos 107537 
+10:28:30 nuevos 108266 
+10:28:43 nuevos  
+10:28:55 nuevos  
+10:29:09 nuevos  
+10:29:25 nuevos  
+10:29:38 nuevos 108179 
+10:29:49 nuevos  
+10:30:06 nuevos  
+10:30:19 nuevos  
+10:30:30 nuevos 107421 
+10:30:36 nuevos  
+10:30:42 nuevos  
+10:30:48 nuevos  
+10:30:54 nuevos  
+10:31:12 nuevos  
+10:31:22 nuevos 108059 
+10:31:36 nuevos  
+10:31:50 nuevos 107826 107391 
+10:32:19 nuevos  
+10:32:31 nuevos  
+10:32:47 nuevos  
+10:33:09 nuevos  
+10:33:22 nuevos  
+10:33:29 nuevos  
+10:33:35 nuevos  
+10:33:47 nuevos  
+10:34:11 nuevos  
+10:34:29 nuevos  
+10:34:40 nuevos  
+10:34:46 nuevos  
+10:34:52 nuevos  
+10:34:58 nuevos  
+10:35:12 nuevos  
+10:35:18 nuevos  
+10:35:24 nuevos  
+10:35:30 nuevos  
+10:35:36 nuevos  
+10:35:42 nuevos  
+10:35:47 nuevos  
+10:35:53 nuevos  
+10:35:59 nuevos  
+10:36:13 nuevos  
+10:36:19 nuevos  
+10:36:25 nuevos  
+10:36:31 nuevos  
+10:36:38 nuevos  
+10:36:44 nuevos  
+10:36:49 nuevos  
+10:36:55 nuevos  
+10:37:08 nuevos  
+10:37:14 nuevos  
+10:37:25 nuevos 107501 
+10:37:36 nuevos 108174 
+10:37:52 nuevos  
+10:38:09 nuevos  
+10:38:22 nuevos  
+10:38:33 nuevos  
+10:38:44 nuevos  
+10:38:54 nuevos 107736 
+10:39:04 nuevos  
+10:39:16 nuevos  
+10:39:28 nuevos  
+10:39:33 nuevos  
+10:39:48 nuevos  
+10:39:54 nuevos  
+10:40:06 nuevos  
+10:40:16 nuevos  
+10:40:29 nuevos  
+10:40:42 nuevos  
+10:40:51 nuevos  
+10:40:57 nuevos  
+10:41:07 nuevos  
+10:41:13 nuevos  
+10:41:19 nuevos  
+10:41:25 nuevos  
+10:41:31 nuevos  
+10:41:37 nuevos  
+10:41:43 nuevos  
+10:41:49 nuevos  
+10:41:55 nuevos  
+10:42:07 nuevos  
+10:42:13 nuevos  
+10:42:19 nuevos  
+10:42:25 nuevos  
+10:42:37 nuevos  
+10:42:51 nuevos  
+10:43:10 nuevos  
+10:43:16 nuevos  
+10:43:22 nuevos  
+10:43:28 nuevos  
+10:43:34 nuevos  
+10:43:40 nuevos  
+10:43:46 nuevos  
+10:43:52 nuevos  
+10:43:58 nuevos  
+10:44:10 nuevos  
+10:44:16 nuevos  
+10:44:22 nuevos  
+10:44:27 nuevos  
+10:44:33 nuevos  
+10:44:39 nuevos  
+10:44:45 nuevos  
+10:44:51 nuevos  
+10:44:57 nuevos  
+
+== 10:45:07 RES
+      1 NO_VIVO_O_PR_EN_GAPS
+     17 PR_AJENO_ANTES_1
+      2 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_3
+      6 PR_AJENO_TRAS_COMPILAR_1
+     16 SUBIDO
+L-meta-108443	SUBIDO 10:22:06	257
+L-meta-108544	SUBIDO 10:24:00	208
+L-meta-108921	PR_AJENO_TRAS_COMPILAR_1	216
+L-meta-108628	PR_AJENO_ANTES_1	1
+L-meta-108721	PR_AJENO_TRAS_COMPILAR_1	147
+L-meta-107415	PR_AJENO_ANTES_1	1
+L-meta-107537	PR_AJENO_ANTES_1	1
+L-meta-108266	PR_AJENO_ANTES_1	41
+L-meta-108179	PR_AJENO_ANTES_1	1
+L-meta-107421	PR_AJENO_ANTES_1	1
+L-meta-108059	PR_AJENO_ANTES_1	1
+L-meta-107391	PR_AJENO_ANTES_1	1
+L-meta-107826	PR_AJENO_ANTES_1	0
+L-meta-107501	PR_AJENO_ANTES_1	1
+L-meta-107736	PR_AJENO_ANTES_1	0
+== PUSH_ERR
+09:53:01 L-meta-107570 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+10:16:42 L-meta-108476 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+10:23:46 L-meta-108544 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       a2cbb877a56f95e6f26e0c3600ab80574b53397e -> L-meta-108544 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      2   raise Runt
+      1 OPUS 
+     46 OPUS STATUS 
+     45 n_v7.py", li
+10:37:26	107501	OPUS STATUS OK V=10	1
+10:37:36	108174	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+10:38:02	108174	OPUS STATUS NO search too big (more than the node limit)	26
+10:38:54	107736	n_v7.py", line 191, in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	0
+10:38:55	107736	OPUS STATUS OK V=10	1
