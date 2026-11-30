@@ -1,0 +1,19 @@
+upstream 3f1c5a00c2 L-meta-114371 (#122054); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 264 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+vigia hasta 06:15:20
+18:35:22 nuevos 25014 25467 
+18:53:05 parada por control
+fin 18:53:07; 
+
+== 18:53:07 RES
+== PUSH_ERR
+== GEN
+      2 STATUS NO no
+18:35:57	25014	STATUS NO not_found_35.0s lado7	35
+18:35:57	25467	STATUS NO not_found_35.0s lado7	35
