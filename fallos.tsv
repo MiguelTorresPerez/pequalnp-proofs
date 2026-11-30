@@ -1,0 +1,71 @@
+L-meta-112210	13:39:36	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-111989	13:39:55	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112100	13:40:42	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112079	13:40:54	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112422	13:43:23	RES NO_PASA_COMPROBACIONES
+L-meta-113030	13:44:21	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113255	13:45:03	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112205	13:46:35	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112812	13:49:27	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-113065	13:50:10	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113056	13:50:18	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113307	13:52:20	RES PR_AJENO_ANTES_1
+L-meta-112584	13:52:45	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112664	13:52:54	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-113198	13:55:25	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113928	13:59:02	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112829	13:59:15	RES DEMASIADO_LENTO_O_MEMORIA TIEMPO_LEAN909sMEM_PICO6174MBRSS_TOTAL8712MB
+L-meta-113470	13:59:16	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-114205	14:05:47	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-114178	14:06:19	RES DEMASIADO_LENTO_O_MEMORIA TIEMPO_LEAN538sMEM_PICO5288MBRSS_TOTAL7827MB
+L-meta-113790	14:08:07	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112769	14:08:41	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113278	14:09:57	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112659	14:10:09	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113994	14:12:22	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113650	14:12:42	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112850	14:14:17	RES NO_PASA_COMPROBACIONES
+L-meta-114338	14:14:25	RES NO_PASA_COMPROBACIONES
+L-meta-113820	14:14:57	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113859	14:17:34	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-113762	14:17:50	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113710	14:18:10	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113677	14:19:08	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-111978	14:20:51	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-114116	14:21:03	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113761	14:23:06	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113570	14:23:06	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113543	14:24:41	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113545	14:24:41	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-111948	14:25:58	RES PR_AJENO_ANTES_1
+L-meta-112071	14:26:05	RES PR_AJENO_ANTES_1
+L-meta-114320	14:27:00	RES DEMASIADO_LENTO_O_MEMORIA TIEMPO_LEAN725sMEM_PICO6331MBRSS_TOTAL8870MB
+L-meta-112796	14:27:34	RES PR_AJENO_ANTES_1
+L-meta-111922	14:28:18	RES PR_AJENO_ANTES_1
+L-meta-112290	14:28:35	RES PR_AJENO_ANTES_2
+L-meta-112021	14:29:34	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112179	14:30:35	RES PR_AJENO_ANTES_1
+L-meta-113812	14:31:10	RES PR_AJENO_ANTES_1
+L-meta-112305	14:31:52	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112508	14:34:36	RES PR_AJENO_ANTES_1
+L-meta-112254	14:36:38	RES PR_AJENO_ANTES_1
+L-meta-112194	14:37:13	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-112316	14:38:23	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112783	14:39:05	RES NO_PASA_COMPROBACIONES
+L-meta-113001	14:39:43	GEN  not anti-monotone  | OPUS: STATUS NO search too big (more than the node limit)
+L-meta-112225	14:41:04	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112463	14:41:45	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-111863	14:46:47	RES PR_AJENO_ANTES_1
+L-meta-111890	14:47:32	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112661	14:47:59	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112651	14:48:12	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112961	14:49:15	RES PR_AJENO_ANTES_1
+L-meta-113002	14:49:56	RES PR_AJENO_ANTES_1
+L-meta-112583	14:51:12	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112953	14:51:19	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112209	14:53:48	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113157	14:53:55	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-114198	14:56:52	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-112842	14:57:01	RES PR_AJENO_ANTES_1
+L-meta-112841	14:58:03	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
+L-meta-113300	14:58:03	GEN ('table is not anti-monotone') ValueError: table is not anti-monotone  | OPUS: 
