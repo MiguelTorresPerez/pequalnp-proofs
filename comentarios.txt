@@ -46,30 +46,6 @@ Checked on the base repository at commit `34bc01e2c3`.
 Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46192619994
 
 This is an automatic message. A new commit on this pull request is checked again.
-=== #89188 pequalnp-intake[bot] NONE 2026-11-30T01:03:24Z
-Checked on the base repository at commit `5d43078434`.
-
-**FAULT (the run stopped before the checker started; the failed step above says where. This says nothing about the proof.)**
-
-Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46332200266
-
-This is an automatic message. A new commit on this pull request is checked again.
-=== #89188 pequalnp-intake[bot] NONE 2026-11-30T08:12:06Z
-Checked on the base repository at commit `11904ce7ba`.
-
-**ACCEPTED (checker exit 0)**
-
-Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46335215941
-
-This is an automatic message. A new commit on this pull request is checked again.
-=== #89188 pequalnp-intake[bot] NONE 2026-11-30T11:01:49Z
-Checked on the base repository at commit `e3a6969400`.
-
-**FAULT (checker exit 3)**
-
-Run: https://github.com/open-goat/pequalnp-proofs/actions/runs/46404325742
-
-This is an automatic message. A new commit on this pull request is checked again.
 === #89585 pequalnp-intake[bot] NONE 2026-11-30T01:03:29Z
 Checked on the base repository at commit `63b47626b0`.
 
