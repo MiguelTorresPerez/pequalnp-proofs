@@ -1,0 +1,38 @@
+upstream a8095424b9 L-meta-95078 (#93099); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 299 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+vigia hasta 10:38:24
+22:58:26 nuevos 25014 25467 
+23:01:45 nuevos 990159 990156 990153 990150 990147 990144 
+23:03:01 parada por control
+fin 23:03:03;       6 SIMULACRO_OK 
+
+== 23:03:03 RES
+      6 SIMULACRO_OK
+L-meta-990144	SIMULACRO_OK	31
+L-meta-990147	SIMULACRO_OK	37
+L-meta-990153	SIMULACRO_OK	45
+L-meta-990159	SIMULACRO_OK	48
+L-meta-990156	SIMULACRO_OK	49
+L-meta-990150	SIMULACRO_OK	55
+== PUSH_ERR
+== GEN
+      2 STATUS NO no
+      1 STATUS OK 20
+      2 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+23:01:45	990153	STATUS OK V=7 mono8	0
+23:01:45	990159	STATUS OK V=7 valor8	0
+23:01:45	990156	STATUS OK n=8 N=16 sideneg	0
+23:01:45	990150	STATUS OK neg L_meta_990150 mode=nonmono_fnot nodes=8 bytes=219594 t=0.08s -> /pq/trabajo/gen/L_meta_990150.lean lit3	0
+23:01:47	990144	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.93s dos_salidas	2
