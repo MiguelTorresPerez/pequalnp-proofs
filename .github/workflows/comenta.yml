@@ -1,0 +1,22 @@
+name: comenta
+on:
+  push:
+    branches: ['comenta']
+permissions:
+  contents: write
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comenta en un PR propio de upstream
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+        run: |
+          N=$(head -1 pr.txt | tr -cd 0-9)
+          a=$(gh api repos/open-goat/pequalnp-proofs/pulls/$N --jq '.user.login')
+          if [ "$a" = "MiguelTorresPerez" ]; then gh api repos/open-goat/pequalnp-proofs/issues/$N/comments -F body=@cuerpo.md --jq '.html_url' > resultado.txt 2>&1 || echo ERROR > resultado.txt
+          else echo "NO_TOCADO autor $a" > resultado.txt; fi
+          cat resultado.txt
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add resultado.txt; git commit -q -m "resultado" && git push -q origin HEAD:comenta || true
