@@ -1,0 +1,121 @@
+upstream aa5086d12f L-meta-83229 (#84160); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 174 s
+vigia hasta 12:08:41
+01:02:03 nuevos 93675 93671 93661 93657 93655 93653 
+01:02:09 nuevos 93651 93649 93643 93641 93635 
+01:02:14 nuevos 93633 
+01:02:43 nuevos 93627 93623 
+01:02:49 nuevos 93621 
+01:02:55 nuevos 93615 93609 93605 93593 93591 
+01:03:01 nuevos 93577 93571 93569 93565 93525 
+01:03:07 nuevos 93517 93515 93513 93511 
+01:03:13 nuevos 93509 93505 93503 
+01:03:18 nuevos 93501 
+01:03:25 nuevos 93499 
+01:03:43 nuevos 93497 93495 93491 
+01:03:49 nuevos 93489 93487 93485 
+01:03:54 nuevos 93483 
+01:04:01 nuevos 93481 93479 
+01:04:12 nuevos 93475 
+01:04:34 nuevos 93471 
+01:04:46 nuevos 93469 93467 
+01:04:52 nuevos 93463 
+01:04:59 nuevos 93461 
+01:05:06 nuevos 93459 93457 
+01:05:13 nuevos 93455 
+01:05:27 nuevos 93453 
+01:05:34 nuevos 93451 
+01:05:48 nuevos 93447 93443 
+01:06:00 nuevos 93439 
+01:06:09 nuevos 93437 
+01:06:15 nuevos 93435 93429 
+01:06:24 nuevos 93427 
+01:06:29 nuevos 93425 
+01:06:35 nuevos 93421 93417 
+01:06:46 nuevos 93407 93405 
+01:06:52 nuevos 93401 93399 
+01:06:58 nuevos 93395 
+01:07:04 nuevos 93393 93389 
+01:07:10 nuevos 93387 93385 93383 
+01:07:19 nuevos 93381 93379 93375 93373 
+01:07:25 nuevos 93371 
+01:07:34 nuevos 93369 93367 93365 
+01:07:40 nuevos 93363 93361 
+01:07:49 nuevos 93359 93353 
+01:07:57 nuevos 93351 
+01:08:04 nuevos 93349 
+01:08:10 nuevos 93345 93343 93341 
+01:08:22 nuevos 93339 93337 
+01:08:34 nuevos 93333 93331 93327 
+01:08:43 nuevos 93325 93323 93321 93319 93317 
+01:08:54 nuevos 93315 
+01:09:06 nuevos 93313 93311 93309 93307 93305 
+01:09:17 nuevos 93303 
+01:09:33 nuevos 93301 93299 93297 93295 93293 
+01:09:39 nuevos 93291 
+01:09:50 nuevos 93287 
+01:09:59 nuevos 93283 93279 93277 93275 
+01:10:11 nuevos 93269 
+01:10:18 nuevos 93267 
+01:10:25 nuevos 93265 93263 93261 
+01:10:35 nuevos 93257 93255 
+01:10:41 nuevos 93253 93251 
+01:10:47 nuevos 93249 93245 
+01:10:59 nuevos 93241 93237 
+01:11:11 nuevos 93235 93225 93219 93205 
+01:11:20 nuevos 93201 93199 
+01:11:32 nuevos 93195 93187 93185 93183 
+01:11:42 nuevos 93181 93179 
+01:11:57 nuevos 93177 93175 93171 93169 
+01:12:09 parada por control
+fin 01:12:17;      55 PR_AJENO_ANTES_1      13 PR_AJENO_ANTES_2       3 PR_AJENO_TRAS_COMPILAR_1       2 PR_AJENO_TRAS_COMPILAR_2       1 PR_AJENO_TRAS_COMPILAR_3       1 PUSH_FALLO       3 SUBIDO 
+
+== 01:12:17 RES
+     55 PR_AJENO_ANTES_1
+     13 PR_AJENO_ANTES_2
+      3 PR_AJENO_TRAS_COMPILAR_1
+      2 PR_AJENO_TRAS_COMPILAR_2
+      1 PR_AJENO_TRAS_COMPILAR_3
+      1 PUSH_FALLO
+      3 SUBIDO
+L-meta-93367	PR_AJENO_ANTES_1	1
+L-meta-93369	PR_AJENO_ANTES_1	5
+L-meta-93349	PR_AJENO_ANTES_1	0
+L-meta-93359	PR_AJENO_ANTES_2	1
+L-meta-93345	PR_AJENO_ANTES_1	0
+L-meta-93463	PR_AJENO_TRAS_COMPILAR_2	204
+L-meta-93337	PR_AJENO_ANTES_1	1
+L-meta-93331	PR_AJENO_ANTES_1	1
+L-meta-93333	PR_AJENO_ANTES_1	1
+L-meta-93363	SUBIDO 01:08:41	53
+L-meta-93301	PR_AJENO_ANTES_1	1
+L-meta-93279	PR_AJENO_ANTES_1	0
+L-meta-93269	PR_AJENO_ANTES_1	1
+L-meta-93291	SUBIDO 01:10:32	47
+L-meta-93263	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+01:06:05 L-meta-93491 intento 2:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+01:06:09 L-meta-93491 intento 3:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+01:06:16 L-meta-93491 intento 4:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+== GEN
+     67 STATUS NO m>
+      1 STATUS NO ru
+      2 STATUS NO to
+     78 STATUS OK m=
+01:12:02	93181	STATUS NO m>12 (or witness search timeout)	20
+01:12:17	93169	STATUS NO m>12 (or witness search timeout)	20
+01:12:17	93175	STATUS NO m>12 (or witness search timeout)	20
+01:12:17	93171	STATUS NO m>12 (or witness search timeout)	20
+01:12:17	93177	STATUS NO m>12 (or witness search timeout)	20
