@@ -1,0 +1,481 @@
+upstream eec3f00e11 L-meta-93268 (#90941); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 216 s
+valor-mesa hasta 18:01:52, paralelo 4
+15:01:55 nuevos 114226 113706 113300 112841 
+15:02:03 nuevos 112842 
+15:02:09 nuevos 114198 113157 
+15:02:15 nuevos 112209 
+15:02:21 nuevos 112953 
+15:02:27 nuevos 112583 
+15:02:38 nuevos 113002 
+15:02:49 nuevos 112961 
+15:03:03 nuevos 112651 111863 
+15:03:09 nuevos 112661 111890 
+15:03:15 nuevos 112463 112225 113001 
+15:03:27 nuevos 112316 
+15:03:38 nuevos 112254 
+15:03:44 nuevos 112194 
+15:03:49 nuevos 112783 112508 
+15:03:55 nuevos 112305 112179 
+15:04:01 nuevos 113812 
+15:04:07 nuevos 111922 112290 
+15:04:13 nuevos 112021 
+15:04:18 nuevos 112796 
+15:04:24 nuevos 111948 112071 
+15:04:31 nuevos  
+15:04:37 nuevos  
+15:04:43 nuevos  
+15:04:49 nuevos  
+15:04:56 nuevos  
+15:05:03 nuevos  
+15:05:10 nuevos  
+15:05:15 nuevos  
+15:05:22 nuevos  
+15:05:29 nuevos  
+15:06:11 nuevos  
+15:06:17 nuevos  
+15:06:22 nuevos  
+15:06:28 nuevos  
+15:06:34 nuevos  
+15:06:40 nuevos  
+15:06:45 nuevos  
+15:06:51 nuevos  
+15:06:58 nuevos  
+15:07:04 nuevos  
+15:07:11 nuevos  
+15:07:17 nuevos  
+15:07:23 nuevos  
+15:07:29 nuevos  
+15:07:37 nuevos  
+15:07:44 nuevos  
+15:07:49 nuevos  
+15:07:56 nuevos  
+15:08:02 nuevos  
+15:08:08 nuevos  
+15:08:14 nuevos  
+15:08:21 nuevos 113054 
+15:08:27 nuevos  
+15:08:33 nuevos  
+15:08:39 nuevos 114050 112728 112835 
+15:08:45 nuevos  
+15:08:51 nuevos  
+15:08:57 nuevos  
+15:09:05 nuevos  
+15:09:12 nuevos  
+15:09:17 nuevos  
+15:09:23 nuevos  
+15:09:30 nuevos  
+15:09:35 nuevos  
+15:09:41 nuevos  
+15:09:47 nuevos  
+15:09:53 nuevos  
+15:09:58 nuevos  
+15:10:05 nuevos  
+15:10:13 nuevos  
+15:10:48 nuevos  
+15:10:54 nuevos  
+15:10:59 nuevos  
+15:11:05 nuevos  
+15:11:11 nuevos  
+15:11:18 nuevos  
+15:11:24 nuevos  
+15:11:31 nuevos  
+15:11:36 nuevos  
+15:11:44 nuevos 113876 
+15:11:49 nuevos  
+15:11:56 nuevos  
+15:12:02 nuevos  
+15:12:09 nuevos  
+15:12:15 nuevos  
+15:12:23 nuevos  
+15:12:30 nuevos 113722 113422 
+15:12:36 nuevos  
+15:12:43 nuevos 112591 
+15:12:49 nuevos  
+15:12:54 nuevos  
+15:13:01 nuevos  
+15:13:06 nuevos  
+15:13:12 nuevos  
+15:13:18 nuevos  
+15:13:24 nuevos  
+15:13:30 nuevos  
+15:13:38 nuevos  
+15:13:47 nuevos  
+15:14:22 nuevos  
+15:14:29 nuevos 112087 
+15:14:35 nuevos  
+15:14:43 nuevos  
+15:14:50 nuevos 113458 
+15:14:56 nuevos  
+15:15:04 nuevos 113181 
+15:15:12 nuevos  
+15:15:17 nuevos  
+15:15:24 nuevos  
+15:15:30 nuevos  
+15:15:38 nuevos  
+15:15:43 nuevos  
+15:15:50 nuevos  
+15:15:56 nuevos  
+15:16:05 nuevos  
+15:16:13 nuevos  
+15:16:20 nuevos  
+15:16:26 nuevos  
+15:16:33 nuevos  
+15:16:39 nuevos  
+15:16:46 nuevos  
+15:16:53 nuevos  
+15:16:59 nuevos  
+15:17:05 nuevos  
+15:17:10 nuevos  
+15:17:17 nuevos  
+15:17:23 nuevos  
+15:17:29 nuevos  
+15:17:36 nuevos  
+15:17:42 nuevos  
+15:17:49 nuevos  
+15:17:55 nuevos  
+15:18:04 nuevos  
+15:18:10 nuevos  
+15:18:17 nuevos  
+15:18:24 nuevos  
+15:18:30 nuevos  
+15:18:37 nuevos  
+15:18:43 nuevos  
+15:18:50 nuevos  
+15:18:57 nuevos  
+15:19:04 nuevos  
+15:19:11 nuevos  
+15:19:17 nuevos  
+15:19:22 nuevos  
+15:19:29 nuevos  
+15:19:35 nuevos  
+15:19:42 nuevos  
+15:20:23 nuevos  
+15:20:31 nuevos  
+15:20:36 nuevos  
+15:20:43 nuevos  
+15:20:49 nuevos  
+15:20:56 nuevos  
+15:21:53 nuevos  
+15:21:59 nuevos  
+15:22:06 nuevos  
+15:22:12 nuevos  
+15:22:19 nuevos  
+15:22:26 nuevos  
+15:22:31 nuevos  
+15:22:38 nuevos  
+15:22:45 nuevos  
+15:22:50 nuevos  
+15:23:10 nuevos  
+15:23:17 nuevos  
+15:23:23 nuevos  
+15:23:28 nuevos  
+15:23:34 nuevos  
+15:23:40 nuevos  
+15:24:15 nuevos  
+15:24:22 nuevos  
+15:24:37 nuevos  
+15:24:44 nuevos  
+15:24:49 nuevos  
+15:24:57 nuevos  
+15:25:04 nuevos  
+15:25:10 nuevos  
+15:25:17 nuevos  
+15:25:23 nuevos  
+15:26:12 nuevos  
+15:26:18 nuevos  
+15:26:24 nuevos  
+15:26:31 nuevos  
+15:26:37 nuevos  
+15:26:44 nuevos  
+15:26:49 nuevos  
+15:26:56 nuevos  
+15:27:03 nuevos  
+15:27:09 nuevos  
+15:27:15 nuevos  
+15:27:21 nuevos  
+15:27:27 nuevos  
+15:27:33 nuevos  
+15:27:39 nuevos  
+15:27:44 nuevos  
+15:27:51 nuevos  
+15:27:57 nuevos  
+15:28:04 nuevos  
+15:28:10 nuevos  
+15:28:16 nuevos  
+15:28:23 nuevos  
+15:28:29 nuevos  
+15:28:35 nuevos  
+15:28:41 nuevos  
+15:28:47 nuevos  
+15:28:53 nuevos  
+15:28:59 nuevos  
+15:29:06 nuevos  
+15:29:12 nuevos  
+15:29:19 nuevos  
+15:29:39 nuevos  
+15:29:47 nuevos  
+15:29:54 nuevos  
+15:30:02 nuevos  
+15:30:08 nuevos  
+15:30:14 nuevos  
+15:30:20 nuevos  
+15:30:26 nuevos  
+15:30:32 nuevos  
+15:30:38 nuevos  
+15:32:02 nuevos  
+15:32:10 nuevos  
+15:32:16 nuevos  
+15:32:22 nuevos  
+15:32:29 nuevos  
+15:32:35 nuevos  
+15:32:42 nuevos  
+15:32:48 nuevos  
+15:32:55 nuevos  
+15:33:01 nuevos  
+15:33:08 nuevos  
+15:33:14 nuevos  
+15:33:20 nuevos  
+15:33:27 nuevos  
+15:33:33 nuevos  
+15:33:40 nuevos  
+15:33:46 nuevos  
+15:33:53 nuevos  
+15:33:59 nuevos  
+15:35:03 nuevos  
+15:35:09 nuevos  
+15:35:15 nuevos  
+15:35:57 nuevos  
+15:36:04 nuevos  
+15:36:10 nuevos  
+15:36:31 nuevos  
+15:36:38 nuevos  
+15:36:43 nuevos  
+15:36:50 nuevos  
+15:36:56 nuevos  
+15:37:03 nuevos  
+15:37:09 nuevos  
+15:37:15 nuevos  
+15:37:21 nuevos  
+15:37:28 nuevos  
+15:37:33 nuevos  
+15:37:39 nuevos  
+15:37:45 nuevos  
+15:37:52 nuevos  
+15:37:59 nuevos  
+15:38:08 nuevos  
+15:38:50 nuevos  
+15:38:57 nuevos  
+15:39:11 nuevos  
+15:39:17 nuevos  
+15:39:24 nuevos  
+15:39:30 nuevos  
+15:39:36 nuevos  
+15:40:25 nuevos  
+15:41:07 nuevos  
+15:41:14 nuevos  
+15:41:22 nuevos  
+15:41:27 nuevos  
+15:41:35 nuevos  
+15:41:41 nuevos  
+15:41:47 nuevos  
+15:41:55 nuevos  
+15:42:13 nuevos  
+15:43:10 nuevos  
+15:43:16 nuevos  
+15:43:23 nuevos  
+15:43:31 nuevos  
+15:43:37 nuevos  
+15:43:44 nuevos  
+15:43:50 nuevos  
+15:43:56 nuevos  
+15:44:04 nuevos  
+15:44:12 nuevos  
+15:44:17 nuevos  
+15:44:25 nuevos  
+15:44:32 nuevos  
+15:44:38 nuevos  
+15:44:44 nuevos  
+15:44:51 nuevos  
+15:44:58 nuevos  
+15:45:04 nuevos  
+15:45:12 nuevos  
+15:45:17 nuevos  
+15:45:23 nuevos  
+15:45:31 nuevos  
+15:45:38 nuevos  
+15:45:44 nuevos  
+15:45:51 nuevos  
+15:45:57 nuevos  
+15:46:05 nuevos  
+15:46:11 nuevos  
+15:46:18 nuevos  
+15:46:24 nuevos  
+15:46:34 nuevos  
+15:46:39 nuevos  
+15:46:45 nuevos  
+15:47:06 nuevos  
+15:47:12 nuevos  
+15:47:19 nuevos  
+15:47:26 nuevos  
+15:47:32 nuevos  
+15:47:37 nuevos  
+15:48:41 nuevos  
+15:48:49 nuevos  
+15:48:56 nuevos  
+15:49:04 nuevos  
+15:49:10 nuevos  
+15:49:18 nuevos  
+15:49:23 nuevos  
+15:49:31 nuevos  
+15:49:36 nuevos  
+15:49:43 nuevos  
+15:49:50 nuevos  
+15:50:12 nuevos  
+15:50:18 nuevos  
+15:50:24 nuevos  
+15:50:32 nuevos  
+15:50:53 nuevos  
+15:50:59 nuevos  
+15:51:06 nuevos  
+15:51:13 nuevos  
+15:51:19 nuevos  
+15:51:26 nuevos  
+15:51:33 nuevos  
+15:51:39 nuevos  
+15:52:08 nuevos  
+15:52:16 nuevos  
+15:52:23 nuevos  
+15:52:29 nuevos  
+15:52:36 nuevos  
+15:52:43 nuevos  
+15:52:49 nuevos  
+15:52:57 nuevos  
+15:53:04 nuevos  
+15:53:09 nuevos  
+15:53:15 nuevos  
+15:53:22 nuevos  
+15:53:29 nuevos  
+15:53:35 nuevos  
+15:53:42 nuevos 112936 114185 
+15:53:49 nuevos 113004 
+15:54:10 nuevos 113309 
+15:54:18 nuevos  
+15:54:25 nuevos  
+15:54:31 nuevos  
+15:54:39 nuevos  
+15:54:45 nuevos  
+15:54:52 nuevos  
+15:54:58 nuevos  
+15:55:04 nuevos  
+15:55:12 nuevos  
+15:55:18 nuevos  
+15:55:25 nuevos  
+15:55:33 nuevos  
+15:55:39 nuevos  
+15:55:44 nuevos  
+15:55:50 nuevos  
+15:55:57 nuevos 113270 
+15:56:03 nuevos  
+15:56:09 nuevos  
+15:56:16 nuevos 114227 112323 
+15:56:22 nuevos  
+15:56:29 nuevos  
+15:56:37 nuevos  
+15:56:42 nuevos  
+15:57:03 nuevos  
+15:57:12 nuevos  
+15:57:18 nuevos  
+15:57:25 nuevos  
+15:57:31 nuevos  
+15:57:38 nuevos  
+15:57:46 nuevos  
+15:57:52 nuevos  
+15:57:59 nuevos 113273 114330 
+15:58:06 nuevos  
+15:58:15 nuevos 112083 
+15:58:21 nuevos  
+15:58:28 nuevos  
+15:58:34 nuevos  
+15:58:41 nuevos  
+15:58:47 nuevos  
+15:58:54 nuevos  
+15:59:01 nuevos  
+15:59:07 nuevos  
+15:59:14 nuevos  
+15:59:21 nuevos 113484 
+15:59:27 nuevos  
+15:59:35 nuevos 114359 
+15:59:42 nuevos  
+15:59:47 nuevos  
+15:59:54 nuevos  
+16:00:01 nuevos  
+16:00:09 nuevos  
+16:00:17 nuevos  
+16:00:24 nuevos  
+16:00:31 nuevos  
+16:00:38 nuevos  
+16:00:44 nuevos  
+16:00:50 nuevos  
+16:00:56 nuevos  
+16:01:04 nuevos  
+16:01:10 nuevos  
+16:01:17 nuevos  
+16:01:24 nuevos  
+16:01:30 nuevos  
+16:01:36 nuevos  
+16:01:42 nuevos  
+16:01:48 nuevos  
+16:01:55 nuevos  
+16:02:03 nuevos  
+16:02:08 nuevos  
+16:02:15 nuevos  
+16:02:21 nuevos  
+16:02:26 nuevos  
+16:02:34 nuevos  
+16:02:41 nuevos  
+16:02:46 nuevos  
+16:02:53 nuevos  
+16:02:59 nuevos  
+16:03:06 nuevos  
+16:03:12 nuevos  
+16:03:19 nuevos  
+16:03:26 nuevos  
+16:03:32 nuevos  
+16:03:39 nuevos  
+16:03:45 nuevos  
+16:03:52 nuevos  
+16:03:59 nuevos  
+16:04:06 parada por control
+fin 16:04:08;      40 PR_AJENO_ANTES_1       5 PR_AJENO_ANTES_2 
+
+== 16:04:08 RES
+     40 PR_AJENO_ANTES_1
+      5 PR_AJENO_ANTES_2
+L-meta-113876	PR_AJENO_ANTES_1	13
+L-meta-113722	PR_AJENO_ANTES_1	0
+L-meta-112591	PR_AJENO_ANTES_1	1
+L-meta-113422	PR_AJENO_ANTES_1	26
+L-meta-112087	PR_AJENO_ANTES_2	0
+L-meta-113458	PR_AJENO_ANTES_1	1
+L-meta-113181	PR_AJENO_ANTES_1	1
+L-meta-113004	PR_AJENO_ANTES_1	1
+L-meta-112936	PR_AJENO_ANTES_1	1
+L-meta-113309	PR_AJENO_ANTES_1	0
+L-meta-113270	PR_AJENO_ANTES_1	1
+L-meta-114227	PR_AJENO_ANTES_1	1
+L-meta-112323	PR_AJENO_ANTES_1	0
+L-meta-113273	PR_AJENO_ANTES_1	5
+L-meta-113484	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+== GEN
+     56 GEN8R STATUS
+     11 V7 in build 
+15:58:18	112083	V7 in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	3
+15:58:24	113273	GEN8R STATUS OK V=12	25
+15:59:24	113484	GEN8R STATUS OK V=12	3
+15:59:38	114359	GEN8R STATUS NO search too big (more than the node limit)	3
+15:59:38	114359	V7 in build     raise ValueError('table is not anti-monotone') ValueError: table is not anti-monotone 	3
