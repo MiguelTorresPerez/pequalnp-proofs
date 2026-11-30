@@ -1,0 +1,25 @@
+upstream 3eb33e4ff6 L-meta-71397 (#76118); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 148 s
+vigia hasta 02:54:39
+00:14:40 nuevos 44
+00:17:34 nuevos 2
+00:21:56 nuevos 1
+
+== 00:24:41 RES
+      3 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_2
+L-meta-84241	PR_AJENO_ANTES_1	0
+L-meta-84085	PR_AJENO_ANTES_1	1
+L-meta-85453	PR_AJENO_ANTES_2	1
+L-meta-84645	PR_AJENO_ANTES_1	0
+== GEN
+     43 STATUS NO m>
+      4 STATUS OK m=
+00:17:02	89383	STATUS NO m>12 (or witness search timeout)	20
+00:17:04	89387	STATUS NO m>12 (or witness search timeout)	20
+00:17:36	85453	STATUS OK m=11 nodes=4591 bytes=154300	2
+00:17:55	89159	STATUS NO m>12 (or witness search timeout)	21
+00:22:04	84645	STATUS OK m=11 nodes=661 bytes=152204	8
