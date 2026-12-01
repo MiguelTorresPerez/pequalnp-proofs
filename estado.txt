@@ -1,0 +1,26 @@
+upstream 7aafd9a971 Land 291 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 332 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7v2 /tmp/fnot128_plan
+bin mono7v2 /tmp/dag6_plan
+vigia hasta 13:00:29
+01:25:10 nuevos 25157 
+01:39:01 parada por control
+fin 01:39:03; 
+
+== 01:39:03 RES
+== PUSH_ERR
+== GEN
+      1 FileNotFound
+01:25:10	25157	FileNotFoundError: [Errno 2] No such file or directory: '/pq/trabajo/motores/lit3/lit3_pos.cpp' lit3	0
