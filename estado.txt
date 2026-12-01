@@ -1,0 +1,563 @@
+upstream 4a7151bfe5 L-meta-116875 (#125371); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 450 s
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 0
+vigia hasta 06:37:43
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+18:57:49 caliente: paquete b91241df9641 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+18:57:50 nuevos 124579 124439 124339 124511 124587 124523 
+18:57:56 nuevos 124475 
+18:58:04 nuevos 124499 124443 
+18:58:47 nuevos 124419 124575 124535 124583 124479 124559 
+18:59:52 nuevos 124395 124415 124463 124367 124423 124539 
+19:00:04 nuevos 124507 124343 124563 
+19:00:11 nuevos 124555 
+19:00:19 nuevos 124375 124435 124491 
+19:00:25 nuevos 124547 124595 124591 
+19:00:31 nuevos 124567 124403 
+19:02:11 nuevos 124379 124383 124359 124471 124399 124483 
+19:02:38 nuevos 124427 124571 124495 124407 124371 124543 
+19:02:44 nuevos 124487 
+19:03:05 nuevos 124347 124515 124431 124551 124447 124527 
+19:03:13 nuevos 124467 124451 124459 
+19:03:19 nuevos 124355 124351 
+19:03:24 nuevos 124363 124411 124391 
+19:03:30 nuevos 124531 
+19:03:38 nuevos 124387 124519 124503 
+19:03:44 nuevos 124455 124239 
+19:03:50 nuevos 124099 124127 124135 124251 124203 
+19:03:56 nuevos 124327 124119 124207 
+19:04:02 nuevos 124211 124139 124111 
+19:04:08 nuevos 124215 
+19:04:17 nuevos 124195 124267 124199 124319 124279 
+19:04:29 nuevos 124159 
+19:04:35 nuevos 124307 124219 
+19:04:42 nuevos 124247 124179 124183 124291 
+19:04:54 nuevos 124163 124331 124131 124227 
+19:05:03 nuevos 124167 124275 124147 124255 
+19:05:08 nuevos 124095 124303 
+19:05:14 nuevos 124243 
+19:05:23 nuevos 124107 124103 
+19:05:56 nuevos 124311 124143 124123 124187 124259 124315 
+19:06:04 nuevos 124231 
+19:06:09 nuevos 124191 124263 124295 
+19:06:15 nuevos 124287 124115 124223 124323 124271 
+19:06:23 nuevos 124171 124283 124299 
+19:06:29 nuevos 124335 124151 
+19:06:35 nuevos 124235 124155 
+19:06:41 nuevos 124175 124091 
+19:06:47 nuevos 124087 
+19:07:01 nuevos 123895 123659 123791 124083 123903 
+19:07:07 nuevos 123979 123951 123675 123679 123795 123927 
+19:07:13 nuevos 123991 123759 124047 124007 123771 124003 
+19:07:20 nuevos 123919 123687 124063 123615 123751 123915 
+19:07:26 caliente: reparto 0/4
+19:07:27 nuevos 124584 124460 124524 
+19:07:33 nuevos 124536 
+19:07:39 nuevos 124484 124392 124528 
+19:07:45 nuevos 124440 124588 124396 
+19:07:51 nuevos 124520 124572 
+19:07:57 nuevos 124368 124384 124432 
+19:08:04 nuevos 124412 
+19:08:10 nuevos 124472 124556 
+19:08:17 nuevos 124388 124544 
+19:08:23 nuevos 124516 124548 
+19:08:32 nuevos 124504 124492 124352 
+19:08:38 nuevos 124400 124360 
+19:08:44 nuevos 124500 124428 
+19:08:50 nuevos 124416 
+19:08:56 nuevos 124580 124568 124356 
+19:09:04 nuevos 124592 124476 
+19:09:10 nuevos 124564 124456 
+19:09:16 nuevos 124340 124496 
+19:09:22 nuevos 124596 124436 124408 124420 
+19:09:28 nuevos 124512 
+19:09:36 nuevos 124468 
+19:09:42 nuevos 124452 124532 
+19:09:48 nuevos 124376 124372 
+19:09:54 nuevos 124576 
+19:10:01 nuevos 124380 124552 124444 
+19:10:07 nuevos 124464 124560 124364 
+19:10:13 nuevos 124488 124480 124404 
+19:10:22 nuevos 124344 124508 
+19:10:27 nuevos 124448 
+19:10:33 nuevos 124424 124540 124348 124124 124172 
+19:10:41 nuevos 124224 124116 124236 
+19:10:47 nuevos 124292 
+19:10:53 nuevos 124156 124336 124232 124312 
+19:10:59 nuevos 124216 
+19:11:07 nuevos 124276 124228 124128 124200 124120 
+19:11:19 nuevos 124184 124328 124296 124168 
+19:11:25 nuevos 124088 124108 124176 
+19:11:31 nuevos 124272 124136 124304 
+19:12:09 nuevos 124148 124188 124132 124264 124256 
+19:12:15 nuevos 124280 
+19:12:22 nuevos 124164 124092 
+19:12:28 nuevos 124260 124320 124300 
+19:12:34 nuevos 124324 124252 124244 
+19:12:40 nuevos 124316 
+19:12:46 nuevos 124096 124100 
+19:12:52 nuevos 124248 124144 124152 124284 
+19:12:58 nuevos 124332 124180 124104 124140 124288 
+19:13:05 nuevos 124240 
+19:13:13 nuevos 124212 124192 124112 124160 
+19:13:19 nuevos 124208 124196 
+19:13:25 nuevos 124220 124204 124268 
+19:13:31 nuevos 124308 123668 
+19:13:38 nuevos 123740 123696 124072 
+19:13:44 nuevos 123948 123944 123648 
+19:13:50 nuevos 123596 124052 123836 123792 123620 
+19:13:56 nuevos 124020 123876 124036 124056 124048 123996 
+19:14:04 nuevos 123776 124028 123588 123796 123928 123856 
+19:14:11 nuevos 124084 123652 123936 123852 
+19:14:18 nuevos 124012 123828 123692 123940 123884 
+19:14:24 nuevos 123892 123840 123612 123576 124064 
+19:14:30 nuevos 123896 123904 123952 
+19:14:37 nuevos 124060 123832 
+19:14:43 nuevos 123960 123656 124024 123780 123732 
+19:14:50 nuevos 123720 124004 123644 123932 123632 
+19:14:55 nuevos 123920 123768 124032 123984 
+19:15:02 nuevos 123988 123924 123820 123748 
+19:15:08 nuevos 123848 124068 123600 123592 123888 
+19:15:15 nuevos 123704 123804 123724 
+19:15:22 nuevos 124076 123956 123672 123712 123992 
+19:15:29 nuevos 123864 123880 123816 123764 123616 
+19:15:35 nuevos 123908 123684 123628 
+19:15:42 nuevos 123900 123744 123624 123660 123640 
+19:15:48 nuevos 123716 123752 123976 123708 124016 
+19:15:54 nuevos 123604 124000 123784 123788 124008 
+19:16:00 nuevos 123912 123812 124080 123680 
+19:16:06 nuevos 123728 123736 123700 
+19:16:12 nuevos 123760 123844 124044 
+19:16:18 nuevos 123964 123756 123824 
+19:16:26 nuevos 123860 123872 123800 123636 123772 
+19:16:32 nuevos 123868 123980 123584 123676 
+19:17:06 nuevos 123968 123972 124040 123580 123688 123608 
+19:23:48 nuevos 123108 
+19:25:48 caliente: reparto 1/4
+19:25:49 nuevos 25157 124533 124565 124425 124501 124497 
+19:25:54 nuevos 124385 124441 
+19:26:01 nuevos 124405 
+19:26:09 nuevos 124377 124485 
+19:26:15 nuevos 124549 124401 124469 
+19:26:21 nuevos 124365 124453 
+19:26:27 nuevos 124529 124537 
+19:26:34 nuevos 124493 124413 124437 124381 
+19:26:40 nuevos 124341 
+19:26:46 nuevos 124421 
+19:26:54 nuevos 124361 124461 124505 
+19:27:01 nuevos 124349 
+19:27:08 nuevos 124457 124393 124337 124397 
+19:27:14 nuevos 124597 124573 124449 
+19:27:21 nuevos 124569 124593 124433 
+19:27:27 nuevos 124521 124553 124577 
+19:27:33 nuevos 124481 124389 
+19:27:39 nuevos 124477 
+19:27:45 nuevos 124445 
+19:27:51 nuevos 124509 124473 
+19:27:58 nuevos 124581 124557 124357 124589 
+19:28:05 nuevos 124585 
+19:28:11 nuevos 124561 
+19:28:17 nuevos 124353 
+19:28:22 nuevos 124373 124525 124345 124369 
+19:28:28 nuevos 124513 124489 
+19:28:35 nuevos 124409 124517 
+19:28:40 nuevos 124465 124125 124149 
+19:28:46 nuevos 124169 
+19:28:52 nuevos 124201 
+19:29:00 nuevos 124225 124273 124293 
+19:29:08 nuevos 124261 124329 
+19:29:14 nuevos 124305 
+19:29:20 nuevos 124097 124265 124165 
+19:29:27 nuevos 124321 124233 124253 
+19:29:32 nuevos 124229 124121 
+19:29:44 nuevos 124093 124117 
+19:29:50 nuevos 124297 124317 
+19:29:56 nuevos 124269 124101 124301 
+19:30:04 nuevos 124309 124237 124153 124109 124193 
+19:30:12 nuevos 124157 124221 
+19:30:18 nuevos 124257 124245 
+19:30:24 nuevos 124285 124217 124277 
+19:30:51 nuevos 124177 124281 124213 124205 124113 124137 
+19:30:57 nuevos 124089 
+19:31:06 nuevos 124209 124289 124249 
+19:31:12 nuevos 124333 124325 
+19:31:18 nuevos 124241 124197 
+19:31:24 nuevos 124145 124129 
+19:31:30 nuevos 124141 124313 
+19:31:41 nuevos 124189 124133 124173 124105 
+19:31:47 nuevos 124185 124181 
+19:31:53 nuevos 123609 123769 
+19:31:59 nuevos 123857 123589 123845 123825 
+19:32:07 nuevos 123945 123949 123997 123973 123641 
+19:32:13 nuevos 123733 123621 123753 123933 
+19:32:19 nuevos 123613 124021 123605 123897 124017 
+19:32:25 nuevos 124033 123781 124053 123905 
+19:32:31 nuevos 124009 123737 123937 
+19:32:36 nuevos 123693 123893 
+19:32:42 nuevos 123917 123977 123625 
+19:32:48 nuevos 123745 123689 
+19:32:54 nuevos 123705 123929 
+19:33:01 nuevos 123817 124069 
+19:33:09 nuevos 124085 123593 123877 
+19:33:15 nuevos 124029 
+19:33:20 nuevos 124001 124049 
+19:33:27 nuevos 124037 123645 123821 
+19:33:33 nuevos 123717 123577 
+19:33:39 nuevos 123785 123861 124073 
+19:33:45 nuevos 124061 124005 123673 
+19:33:51 nuevos 123833 123925 123993 
+19:33:57 nuevos 123761 123957 123797 123941 123669 
+19:34:15 nuevos 123869 123749 123849 123969 123681 
+19:34:21 nuevos 123701 123657 123881 123765 123813 
+19:34:27 nuevos 124057 123901 124041 123961 
+19:34:33 nuevos 123721 123965 124025 123685 
+19:34:40 nuevos 123805 123889 123913 123989 123801 
+19:34:46 nuevos 123837 123637 123653 123985 
+19:34:53 nuevos 123873 124077 123865 124081 123829 
+19:35:02 nuevos 123909 
+19:44:40 caliente: reparto 2/4
+19:44:41 nuevos 124514 124390 124582 124418 124574 124438 
+19:44:48 nuevos 124422 124510 
+19:44:54 nuevos 124402 124362 124458 
+19:45:02 nuevos 124506 124542 124374 
+19:45:22 nuevos 124398 124590 124470 124482 124366 124562 
+19:45:29 nuevos 124342 124370 124534 
+19:45:35 nuevos 124358 
+19:45:43 nuevos 124498 
+19:45:50 nuevos 124526 124378 124426 124594 
+19:45:56 nuevos 124570 124474 124350 
+19:46:03 nuevos 124382 124502 124530 
+19:46:10 nuevos 124478 124434 124466 
+19:46:32 nuevos 124486 124494 124538 124442 124454 
+19:46:39 nuevos 124566 
+19:46:48 nuevos 124346 124546 124522 
+19:46:54 nuevos 124446 124394 124338 
+19:47:02 nuevos 124490 124462 124554 124406 124578 124586 
+19:47:08 nuevos 124414 124518 
+19:47:26 nuevos 4514 124450 124558 
+19:47:32 nuevos 124550 124430 
+19:47:38 nuevos 124354 124154 124266 
+19:47:47 nuevos 124114 124246 124206 124282 
+19:47:53 nuevos 124302 124178 124106 
+19:48:02 nuevos 124138 124202 
+19:48:08 nuevos 124306 124110 
+19:48:14 nuevos 124090 124126 124094 
+19:48:21 nuevos 124286 124142 124134 
+19:48:27 nuevos 124150 124334 
+19:48:33 nuevos 124218 124198 124166 124238 124298 124322 
+19:48:39 nuevos 124162 124250 
+19:49:08 nuevos 124262 124174 124222 124130 124254 124146 
+19:49:28 nuevos 124158 124118 124294 124102 124258 124230 
+19:49:34 nuevos 124270 
+19:49:40 nuevos 124318 
+19:49:48 nuevos 124190 124226 124194 124214 124242 
+19:49:55 nuevos 124326 124314 
+19:50:02 nuevos 124330 124278 124310 124170 
+19:50:14 nuevos 124274 124234 124122 124182 
+19:50:20 nuevos 124098 25014 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+19:56:25 caliente: paquete e07c74086403 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+19:56:25 nuevos 124618 124614 124622 124610 124606 124602 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:01:46 caliente: paquete c9a5ceac0098 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:03:47 caliente: reparto 3/4
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta un-not-2005 ['valor_activa'] pasos devueltos: 7
+20:03:50 caliente: paquete 195fd0d8a72e valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:03:50 nuevos 124615 124619 124607 124611 124623 124603 
+20:03:56 nuevos 124599 25467 
+20:08:09 nuevos 990919 990915 990911 990907 990903 990899 
+20:08:36 nuevos 990895 
+20:08:49 nuevos 990891 990887 990883 
+20:08:56 nuevos 990879 
+20:09:03 nuevos 990875 
+20:09:14 nuevos 990871 
+20:09:20 nuevos 990867 990863 990859 
+20:09:33 nuevos 990855 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 509
+20:18:10 caliente: paquete 4c36dcbc1484 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:18:10 nuevos 990919 124607 124603 124619 124623 124611 
+20:18:16 nuevos 124615 124599 124467 124479 124351 
+20:18:23 nuevos 124355 124515 
+20:18:35 nuevos 124423 124543 124379 
+20:18:48 nuevos 124535 
+20:18:55 nuevos 124547 124407 
+20:19:13 nuevos 124427 124491 
+20:19:19 nuevos 124447 
+20:19:32 nuevos 124487 
+20:19:39 nuevos 124495 124499 
+20:19:53 nuevos 124471 124383 124527 124363 124347 
+20:20:08 nuevos 124431 124391 
+20:20:17 nuevos 124519 
+20:20:29 nuevos 124523 
+20:20:36 nuevos 124359 124411 
+20:20:42 nuevos 124415 
+20:20:48 nuevos 124339 124539 
+20:21:01 nuevos 124419 
+20:21:07 nuevos 124483 124511 
+20:21:30 nuevos 124587 124531 
+20:21:36 nuevos 124555 
+20:21:42 nuevos 124503 
+20:21:49 nuevos 124507 124559 124583 
+20:22:10 nuevos 124591 
+20:22:18 nuevos 124595 124567 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:26:42 caliente: paquete 712983dd1d99 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:26:42 nuevos 990927 990923 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:54:02 caliente: paquete b75d1bcf9531 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:54:02 nuevos 990931 
+21:00:13 nuevos 124655 124671 124647 124667 124639 124627 
+21:00:19 nuevos 124675 124659 124651 
+21:00:28 nuevos 124631 124643 124635 124663 
+21:07:13 nuevos 124687 124683 124679 
+21:09:56 nuevos 124847 124771 124775 124815 124783 124871 
+21:10:17 nuevos 124739 124855 124723 124695 124863 124751 
+21:10:35 nuevos 124779 124823 124827 124735 124755 124727 
+21:10:52 nuevos 124743 124835 124711 124719 124807 124811 
+21:11:24 nuevos 124859 124839 124731 124763 124803 124851 
+21:11:43 nuevos 124767 124715 124747 124759 124691 124875 
+21:12:08 nuevos 124843 124791 124831 124707 124867 124795 
+21:12:14 nuevos 124787 124799 124703 124699 124819 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+21:21:24 caliente: paquete 8bdda8c7655c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+21:26:14 parada por control
+fin 21:26:16;      19 PR_AJENO_ANTES_1      35 PR_AJENO_ANTES_2      16 PR_AJENO_ANTES_3       2 PR_AJENO_ANTES_4       2 PR_AJENO_TRAS_COMPILAR_1       1 PR_AJENO_TRAS_COMPILAR_3       1 PR_AJENO_TRAS_COMPILAR_4      21 SIMULACRO_OK       1 SUBIDO 
+
+== 21:26:16 RES
+     19 PR_AJENO_ANTES_1
+     35 PR_AJENO_ANTES_2
+     16 PR_AJENO_ANTES_3
+      2 PR_AJENO_ANTES_4
+      2 PR_AJENO_TRAS_COMPILAR_1
+      1 PR_AJENO_TRAS_COMPILAR_3
+      1 PR_AJENO_TRAS_COMPILAR_4
+     21 SIMULACRO_OK
+      1 SUBIDO
+L-meta-990879	SIMULACRO_OK	41
+L-meta-990867	SIMULACRO_OK	122
+L-meta-990859	SIMULACRO_OK	125
+L-meta-990863	SIMULACRO_OK	136
+L-meta-990855	SIMULACRO_OK	153
+L-meta-124355	PR_AJENO_ANTES_1	0
+L-meta-990919	SIMULACRO_OK	22
+L-meta-124503	PR_AJENO_ANTES_1	0
+L-meta-124411	PR_AJENO_TRAS_COMPILAR_3	110
+L-meta-990923	SIMULACRO_OK	18
+L-meta-990927	SIMULACRO_OK	27
+L-meta-990931	SIMULACRO_OK	19
+L-meta-124659	PR_AJENO_TRAS_COMPILAR_1	213
+L-meta-124627	PR_AJENO_TRAS_COMPILAR_1	219
+L-meta-124635	SUBIDO 21:04:14	226
+== PUSH_ERR
+21:03:38 L-meta-124635 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       803d4f37fa566cabd4a8db4be788d6decf87b4f2 -> L-meta-124635 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+21:03:45 L-meta-124635 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+      6 STATUS NO CA
+      4 STATUS NO SA
+    775 STATUS NO U=
+      2 STATUS NO no
+     13 STATUS NO si
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK M=
+     82 STATUS OK V=
+      2 STATUS OK b=
+      2 STATUS OK m=
+      5 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+21:12:20	124703	STATUS NO U=17: cota inferior 16 fuera de alcance (max 10) valor_activa	6
+21:12:20	124699	STATUS NO U=15: cota inferior 14 fuera de alcance (max 10) valor_activa	6
+21:12:20	124819	STATUS NO U=20: cota inferior 19 fuera de alcance (max 10) valor_activa	6
+21:12:20	124787	STATUS NO U=18: cota inferior 17 fuera de alcance (max 10) valor_activa	6
+21:12:20	124799	STATUS NO U=14: cota inferior 13 fuera de alcance (max 10) valor_activa	6
