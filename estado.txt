@@ -1,0 +1,45 @@
+upstream 956c3f4f07 L-meta-96655 (#94878); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 308 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7v2 /tmp/fnot128_plan
+bin mono7v2 /tmp/dag6_plan
+vigia hasta 12:48:32
+01:08:34 nuevos 990191 990188 990185 990182 990179 990176 
+01:09:35 nuevos 990173 990170 990167 990164 
+01:15:01 parada por control
+fin 01:15:03;       9 SIMULACRO_OK 
+
+== 01:15:03 RES
+      9 SIMULACRO_OK
+L-meta-990182	SIMULACRO_OK	54
+L-meta-990191	SIMULACRO_OK	57
+L-meta-990188	SIMULACRO_OK	59
+L-meta-990185	SIMULACRO_OK	60
+L-meta-990176	SIMULACRO_OK	64
+L-meta-990173	SIMULACRO_OK	5
+L-meta-990170	SIMULACRO_OK	5
+L-meta-990167	SIMULACRO_OK	6
+L-meta-990164	SIMULACRO_OK	13
+== PUSH_ERR
+== GEN
+      2 STATUS OK 19
+      5 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+01:08:39	990179	STATUS OK V=11 mono7v2	5
+01:09:35	990170	STATUS OK 19 puertas 0.00 s lado9	0
+01:09:35	990173	STATUS OK 19 puertas 0.00 s lado9	0
+01:09:35	990164	STATUS OK V=7 antimono8	0
+01:09:37	990167	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.94s dos_salidas	2
