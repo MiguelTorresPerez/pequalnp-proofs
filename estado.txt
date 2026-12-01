@@ -1,0 +1,52 @@
+upstream d27ed94dee L-meta-98273 (#96798); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 287 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor6g /root/v6g_bin/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 14:36:12
+02:56:14 nuevos 990320 990317 990314 990311 990308 990305 
+02:57:16 nuevos 990302 990299 
+02:57:21 nuevos 990296 990293 990290 
+03:11:22 nuevos 25157 
+04:23:00 parada por control
+fin 04:23:02;       1 PR_AJENO_ANTES_1      11 SIMULACRO_OK 
+
+== 04:23:02 RES
+      1 PR_AJENO_ANTES_1
+     11 SIMULACRO_OK
+L-meta-990308	SIMULACRO_OK	57
+L-meta-990320	SIMULACRO_OK	60
+L-meta-990314	SIMULACRO_OK	62
+L-meta-990311	SIMULACRO_OK	63
+L-meta-990299	SIMULACRO_OK	5
+L-meta-990296	SIMULACRO_OK	5
+L-meta-990293	SIMULACRO_OK	7
+L-meta-990317	SIMULACRO_OK	77
+L-meta-990290	SIMULACRO_OK	14
+L-meta-990302	SIMULACRO_OK	23
+L-meta-990305	SIMULACRO_OK	85
+L-meta-25157	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+== GEN
+      2 STATUS OK 19
+      6 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+02:57:16	990302	STATUS OK neg L_meta_990302 mode=nonmono_fnot nodes=8 bytes=219594 t=0.09s -> /pq/trabajo/gen/L_meta_990302.lean lit3	0
+02:57:22	990290	STATUS OK V=7 antimono8	1
+02:57:22	990296	STATUS OK 19 puertas 0.03 s lado9	1
+02:57:24	990293	STATUS OK size=14 G=14 K=6 bytes=16172 t=1.97s dos_salidas	3
+03:11:22	25157	STATUS OK pos L_meta_25157 size=10/10 t=0.01s -> /pq/trabajo/gen/L_meta_25157.lean lit3	0
