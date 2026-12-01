@@ -1,0 +1,121 @@
+upstream ab1c96ad50 Prove L-meta-881 (#130430); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 401 s
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 02:26:06
+14:46:09 nuevos 990558 990555 990552 990549 990546 990543 
+14:47:14 nuevos 25014 25467 116451 117591 
+14:47:20 nuevos 117651 117813 
+14:47:26 nuevos 117825 
+14:47:32 nuevos 118029 118113 
+14:47:40 nuevos 118119 118299 118533 
+14:47:47 nuevos 118623 118749 
+14:47:52 nuevos 119019 119430 
+14:48:25 nuevos 119526 119544 
+14:48:31 nuevos 119856 119946 119949 
+14:48:38 nuevos 119967 119973 119979 119991 
+14:48:44 nuevos 119997 120000 120003 120006 120009 
+14:48:50 nuevos 120015 120021 120027 120033 
+14:48:57 nuevos 120039 120045 120057 120069 
+14:49:06 nuevos 120075 120081 120084 120087 
+14:49:14 nuevos 120090 120093 120099 120105 
+14:49:21 nuevos 120111 120114 120117 120123 
+14:49:26 nuevos 120129 120135 120141 
+14:49:32 nuevos 120147 120156 120159 
+14:49:38 nuevos 120162 
+14:49:44 nuevos 120165 120168 
+14:49:52 nuevos 120174 120177 
+14:49:58 nuevos 120183 120186 
+14:50:06 nuevos 120189 
+14:50:12 nuevos 120195 120201 
+14:50:19 nuevos 120204 120213 120231 
+14:50:25 nuevos 120414 120492 120510 
+14:50:31 nuevos 120528 120546 
+14:50:39 nuevos 120588 120606 120702 120750 120870 
+14:50:46 nuevos 120888 120972 
+14:50:54 nuevos 121080 121092 121140 121338 
+14:51:08 nuevos 121572 121596 121764 121926 
+14:51:13 nuevos 121932 
+14:51:21 nuevos 121938 121998 122106 122154 
+14:51:26 nuevos 122214 
+14:51:32 nuevos 122232 122268 
+14:51:40 nuevos 120108 120225 120240 
+14:51:46 nuevos 120300 120402 120486 120624 120738 
+14:51:53 nuevos 120936 120978 121044 121056 121200 
+14:51:59 nuevos 121236 121242 121272 121608 
+14:52:08 nuevos 121896 121908 122304 122352 
+14:52:14 nuevos 122424 122586 
+14:52:21 nuevos 122646 122808 122940 122946 
+14:56:54 nuevos 990597 990594 990591 990588 990585 990582 
+14:57:29 nuevos 990579 
+14:57:36 nuevos 990576 990573 990570 
+14:57:42 nuevos 990567 
+14:57:48 nuevos 990564 
+14:58:31 nuevos 990561 
+15:08:08 nuevos 17166 19029 25008 25011 25029 119919 
+15:08:14 nuevos 119937 119940 119943 
+15:08:20 nuevos 123024 123027 
+15:08:43 nuevos 123363 123366 
+15:16:04 parada por control
+fin 15:16:06;      36 PR_AJENO_ANTES_1      18 PR_AJENO_ANTES_2       1 PR_AJENO_ANTES_3       1 PR_AJENO_ANTES_4      19 SIMULACRO_OK 
+
+== 15:16:06 RES
+     36 PR_AJENO_ANTES_1
+     18 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+     19 SIMULACRO_OK
+L-meta-990582	SIMULACRO_OK	37
+L-meta-990591	SIMULACRO_OK	38
+L-meta-990594	SIMULACRO_OK	45
+L-meta-990570	SIMULACRO_OK	7
+L-meta-990579	SIMULACRO_OK	20
+L-meta-990567	SIMULACRO_OK	6
+L-meta-990585	SIMULACRO_OK	36
+L-meta-990564	SIMULACRO_OK	5
+L-meta-990573	SIMULACRO_OK	25
+L-meta-990576	SIMULACRO_OK	37
+L-meta-990561	SIMULACRO_OK	10
+L-meta-119943	PR_AJENO_ANTES_1	41
+L-meta-123363	PR_AJENO_ANTES_1	14
+L-meta-123024	PR_AJENO_ANTES_1	42
+L-meta-123027	PR_AJENO_ANTES_1	42
+== PUSH_ERR
+== GEN
+      6 STATUS NO CA
+      2 STATUS NO L_
+     33 STATUS NO SA
+      3 STATUS NO fo
+     15 STATUS NO no
+      8 STATUS NO on
+     13 STATUS NO st
+      1 STATUS NO ti
+      1 STATUS OK 11
+      2 STATUS OK 19
+      2 STATUS OK 8 
+     51 STATUS OK M=
+      9 STATUS OK V=
+      5 STATUS OK n=
+      4 STATUS OK ne
+      1 STATUS OK si
+15:08:43	25011	STATUS NO not_found_35.0s lado9	35
+15:08:43	25008	STATUS NO not_found_35.0s lado9	35
+15:08:43	123363	STATUS OK 8 puertas 0.05 s lado9	0
+15:08:44	123366	STATUS NO SAT root_lb=7 sub_nd=10978 top_nd=240 sideneg2	1
+15:11:48	119919	STATUS NO timeout sideneg2	220
