@@ -1,0 +1,54 @@
+upstream 534ef36227 L-meta-115868 (#126358); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 303 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 01:18:06
+13:38:08 nuevos 116008 119944 119950 119962 119980 119986 
+13:38:15 nuevos 120010 
+13:38:48 nuevos 120016 120028 120052 120106 120148 
+13:38:56 nuevos 120160 120172 120178 120184 
+13:39:04 nuevos 120190 
+13:39:12 nuevos 120196 
+13:39:18 nuevos 120214 
+13:39:27 nuevos 120226 120232 
+13:53:06 parada por control
+fin 13:53:08;       5 PR_AJENO_ANTES_1       3 PR_AJENO_ANTES_2 
+
+== 13:53:08 RES
+      5 PR_AJENO_ANTES_1
+      3 PR_AJENO_ANTES_2
+L-meta-116008	PR_AJENO_ANTES_2	1
+L-meta-120106	PR_AJENO_ANTES_2	1
+L-meta-120148	PR_AJENO_ANTES_1	1
+L-meta-120028	PR_AJENO_ANTES_1	1
+L-meta-120160	PR_AJENO_ANTES_1	1
+L-meta-120190	PR_AJENO_ANTES_1	1
+L-meta-120196	PR_AJENO_ANTES_2	1
+L-meta-120232	PR_AJENO_ANTES_1	0
+== PUSH_ERR
+== GEN
+     13 STATUS NO no
+      3 STATUS OK 10
+      1 STATUS OK 11
+      1 STATUS OK 12
+      1 STATUS OK 5 
+      1 STATUS OK 8 
+      1 STATUS OK 9 
+13:39:31	120178	STATUS NO not_found_35.0s lado9	35
+13:39:31	120184	STATUS NO not_found_35.0s lado9	35
+13:39:31	120172	STATUS NO not_found_35.0s lado9	35
+13:39:53	120214	STATUS NO not_found_35.0s lado9	35
+13:40:03	120226	STATUS NO not_found_35.0s lado9	36
