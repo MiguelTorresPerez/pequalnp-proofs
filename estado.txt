@@ -1,0 +1,41 @@
+upstream b4dbdda9ce L-meta-94839 (#93135); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 263 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+vigia hasta 10:51:19
+23:11:21 nuevos 990161 990158 990155 990152 990149 990146 
+23:11:50 nuevos 990143 
+23:23:44 nuevos 25157 
+00:54:00 parada por control
+fin 00:54:02;       7 SIMULACRO_OK 
+
+== 00:54:02 RES
+      7 SIMULACRO_OK
+L-meta-990146	SIMULACRO_OK	25
+L-meta-990149	SIMULACRO_OK	31
+L-meta-990155	SIMULACRO_OK	42
+L-meta-990161	SIMULACRO_OK	45
+L-meta-990158	SIMULACRO_OK	46
+L-meta-990143	SIMULACRO_OK	17
+L-meta-990152	SIMULACRO_OK	51
+== PUSH_ERR
+== GEN
+      1 FileNotFound
+      1 STATUS OK 20
+      3 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+23:11:21	990158	STATUS OK n=8 N=16 sideneg	0
+23:11:21	990152	STATUS OK neg L_meta_990152 mode=nonmono_fnot nodes=8 bytes=219594 t=0.09s -> /pq/trabajo/gen/L_meta_990152.lean lit3	0
+23:11:23	990146	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.92s dos_salidas	2
+23:11:52	990143	STATUS OK V=7 antimono8	1
+23:23:44	25157	FileNotFoundError: [Errno 2] No such file or directory: '/pq/trabajo/motores/lit3/lit3_pos.cpp' lit3	0
