@@ -1,0 +1,157 @@
+upstream 8baf2cb38d Land 134 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 346 s
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 01:37:56
+13:58:06 nuevos 25014 25467 116451 116667 116697 116727 
+13:58:12 nuevos 116949 117039 
+13:58:18 nuevos 117087 
+13:58:31 nuevos 117105 117165 117171 117231 
+13:58:38 nuevos 117249 117273 117453 117519 
+13:58:44 nuevos 117567 117591 117651 117657 117813 
+13:58:51 nuevos 117825 117885 117891 117915 118017 
+13:58:57 nuevos 118029 118071 
+13:59:06 nuevos 118113 118119 118143 
+13:59:33 nuevos 118299 118317 
+13:59:38 nuevos 118461 118521 
+13:59:45 nuevos 118527 118533 118539 118575 118623 118647 
+13:59:52 nuevos 118671 118677 118689 118725 118749 
+13:59:58 nuevos 118839 118881 118887 118929 
+14:00:05 nuevos 118935 118971 118977 119019 119031 
+14:00:12 nuevos 119037 119181 119199 119229 
+14:00:26 nuevos 119355 
+14:00:33 nuevos 119424 119430 119436 
+14:00:39 nuevos 119466 119472 
+14:00:48 nuevos 119526 119544 119634 119856 
+14:00:55 nuevos 119946 120000 120006 
+14:01:02 nuevos 120042 120054 
+14:01:33 nuevos 120084 120090 120108 
+14:01:41 nuevos 120114 120156 
+14:02:08 nuevos 120162 
+14:02:18 nuevos 120168 120174 120186 120204 120222 
+14:02:28 nuevos 120234 
+14:02:34 nuevos 120240 
+14:02:45 nuevos 120246 120264 
+14:02:54 nuevos 120300 120312 120324 120336 120402 120414 
+14:03:06 nuevos 120420 120438 120444 120456 120486 
+14:03:16 nuevos 120492 120498 120510 120522 120528 
+14:03:23 nuevos 120540 
+14:03:51 nuevos 120546 120576 120588 120606 120624 
+14:04:03 nuevos 120630 120666 120702 120708 120714 120738 
+14:04:36 nuevos 120750 
+14:04:48 nuevos 120756 
+14:05:05 nuevos 120786 120792 120816 120834 120846 120858 
+14:05:18 nuevos 120870 120876 120888 120918 120936 120966 
+14:05:31 nuevos 120972 120978 120984 121008 121038 
+14:05:41 nuevos 121044 121056 121080 121092 
+14:05:47 nuevos 121128 121140 
+14:05:57 nuevos 121176 121200 121212 121236 121242 
+14:06:07 nuevos 121266 121272 121278 121290 121296 121326 
+14:07:04 nuevos 121338 121344 121380 121428 121446 
+14:07:16 nuevos 121464 121476 121488 121494 121506 
+14:07:25 nuevos 121512 121518 121566 121572 121596 121608 
+14:07:34 nuevos 121614 121620 121632 121644 
+14:07:44 nuevos 121650 121656 
+14:07:54 nuevos 121668 121680 
+14:08:06 nuevos 121692 121704 121716 
+14:08:18 nuevos 121764 
+14:08:44 nuevos 121806 
+14:08:51 nuevos 121818 
+14:08:58 nuevos 121842 121848 121854 121860 121896 
+14:09:08 nuevos 121908 121926 121932 121938 121944 
+14:09:14 nuevos 121968 
+14:09:27 nuevos 121992 
+14:09:41 nuevos 121998 
+14:09:53 nuevos 122058 122064 122106 
+14:10:06 nuevos 122142 122148 
+14:10:26 nuevos 122154 122160 122190 
+14:10:36 nuevos 122214 122232 
+14:11:18 nuevos 122238 122244 122262 
+14:11:31 nuevos 122268 122286 122304 
+14:11:44 nuevos 122316 122340 122352 122358 122394 
+14:11:58 nuevos 122406 122424 122430 122466 
+14:12:10 nuevos 122484 122508 122544 
+14:12:24 nuevos 122574 122586 122622 122634 
+14:12:37 nuevos 122646 122652 
+14:12:50 nuevos 122742 122808 122820 122940 
+14:14:14 nuevos 122946 122958 122994 
+14:22:55 nuevos 990519 990516 990513 990510 990507 990504 
+14:23:24 nuevos 990501 
+14:23:36 nuevos 990498 990495 990492 
+14:23:47 nuevos 990489 990486 122346 
+14:31:49 nuevos 990558 990555 990549 990546 990543 990540 
+14:32:47 nuevos 990537 990534 990531 990528 990525 990522 
+14:38:06 parada por control
+fin 14:38:08;       1 NO_PASA_COMPROBACIONES     120 PR_AJENO_ANTES_1      36 PR_AJENO_ANTES_2       5 PR_AJENO_ANTES_3       2 PR_AJENO_ANTES_4       1 PR_AJENO_TRAS_COMPILAR_1      24 SIMULACRO_OK       9 SUBIDO 
+
+== 14:38:08 RES
+      1 NO_PASA_COMPROBACIONES
+    120 PR_AJENO_ANTES_1
+     36 PR_AJENO_ANTES_2
+      5 PR_AJENO_ANTES_3
+      2 PR_AJENO_ANTES_4
+      1 PR_AJENO_TRAS_COMPILAR_1
+     24 SIMULACRO_OK
+      9 SUBIDO
+L-meta-990486	SIMULACRO_OK	13
+L-meta-990498	SIMULACRO_OK	23
+L-meta-990501	SIMULACRO_OK	42
+L-meta-990540	SIMULACRO_OK	26
+L-meta-990558	SIMULACRO_OK	29
+L-meta-990549	SIMULACRO_OK	33
+L-meta-990543	SIMULACRO_OK	34
+L-meta-990555	SIMULACRO_OK	39
+L-meta-990546	SIMULACRO_OK	28
+L-meta-990531	SIMULACRO_OK	6
+L-meta-990528	SIMULACRO_OK	7
+L-meta-990525	SIMULACRO_OK	8
+L-meta-990522	SIMULACRO_OK	16
+L-meta-990534	SIMULACRO_OK	23
+L-meta-990537	SIMULACRO_OK	38
+== PUSH_ERR
+14:11:25 L-meta-121968 intento 2:
+ ! [remote rejected]       8f01d3ffc620413ad1b13b58742decd774e9ba02 -> L-meta-121968 (fatal error in commit_refs_rules
+)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+14:14:17 L-meta-122394 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       70bb79432b3a85f834c73d6bfa5c0a34ec4220ea -> L-meta-122394 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+14:14:34 L-meta-122544 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       06cc042d9752b1c50493dc2e52f3f7cbeaeaa1aa -> L-meta-122544 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+     14 STATUS NO no
+     18 STATUS NO on
+     33 STATUS NO st
+      1 STATUS OK 10
+      1 STATUS OK 11
+      4 STATUS OK 19
+      2 STATUS OK 8 
+      1 STATUS OK 9 
+    171 STATUS OK M=
+     12 STATUS OK V=
+      2 STATUS OK n=
+      2 STATUS OK ne
+      2 STATUS OK si
+14:32:47	990528	STATUS OK 19 puertas 0.00 s lado9	0
+14:32:47	990522	STATUS OK V=7 antimono8	0
+14:32:48	990534	STATUS OK neg L_meta_990534 mode=nonmono_fnot nodes=8 bytes=219594 t=0.10s -> /pq/trabajo/gen/L_meta_990534.lean lit3	1
+14:32:49	990525	STATUS OK size=14 G=14 K=6 bytes=16172 t=1.92s dos_salidas	2
+14:32:56	990537	STATUS OK V=11 mono7nn	9
