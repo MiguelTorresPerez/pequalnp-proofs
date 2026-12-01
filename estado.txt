@@ -1,0 +1,164 @@
+upstream 3562bc06b3 land-by-push: a failed 50-entry read is read again in halves (JOB-HEADS); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 359 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 21:59:54
+10:19:57 nuevos 25014 25467 
+10:22:43 nuevos 990450 990447 990444 990441 990438 990435 
+10:23:42 nuevos 990432 
+10:23:48 nuevos 990429 990426 990423 
+10:23:59 nuevos 990420 
+11:29:48 nuevos 115959 115962 115965 115968 115971 115974 
+11:31:57 nuevos 115977 
+11:32:26 nuevos 115995 115992 115989 115986 
+11:32:41 nuevos 115983 115980 
+11:43:39 nuevos 115998 116004 116010 116016 116022 
+11:45:14 nuevos 116028 
+11:45:29 nuevos 116034 116040 116046 116052 
+11:45:43 nuevos 116058 116064 
+11:46:08 nuevos 116070 
+11:46:23 nuevos 116076 116082 116088 116094 
+11:46:48 nuevos 116100 
+11:47:11 nuevos 116106 116112 116118 
+11:47:23 nuevos 116124 
+11:47:32 nuevos 116130 
+11:47:51 nuevos 116136 116142 116148 116154 
+11:48:07 nuevos 116394 116388 
+11:48:25 nuevos 116382 116376 
+11:48:50 nuevos 116370 116364 
+11:49:06 nuevos 116358 116352 116346 
+11:49:23 nuevos 116340 116334 
+11:49:34 nuevos 116328 116322 
+11:49:40 nuevos 116316 
+11:49:56 nuevos 116310 
+11:50:16 nuevos 116304 
+11:50:35 nuevos 116298 
+11:52:53 nuevos 116292 
+11:52:59 nuevos 116286 
+11:53:45 nuevos 116280 
+11:53:52 nuevos 116274 
+11:54:08 nuevos 116268 
+12:08:43 nuevos 996000 
+12:09:07 nuevos 116262 
+12:09:46 nuevos 116256 
+12:10:21 nuevos 116250 
+12:10:36 nuevos 116244 
+12:12:27 nuevos 116238 
+12:14:10 nuevos 116232 
+12:15:55 nuevos 116226 
+12:17:45 nuevos 116220 
+12:19:37 nuevos 116214 
+12:21:22 nuevos 116208 
+12:23:08 nuevos 116202 
+12:25:16 nuevos 116196 
+12:26:42 nuevos 116190 
+12:29:46 nuevos 116184 
+12:30:18 nuevos 116178 
+12:31:48 nuevos 116172 
+12:40:13 nuevos 116166 
+12:40:27 nuevos 116160 
+12:57:42 nuevos 990483 990480 990477 990474 990471 990468 
+12:58:14 nuevos 990465 990462 
+12:58:28 nuevos 990459 990456 990453 
+13:07:22 nuevos 119946 119952 119958 119964 119970 119976 
+13:08:13 nuevos 119982 119988 119994 
+13:09:10 nuevos 120000 
+13:14:12 nuevos 120006 
+13:15:12 nuevos 120012 
+13:16:15 nuevos 120018 
+13:16:53 nuevos 120024 
+13:18:20 nuevos 120030 120042 
+13:18:37 nuevos 120048 
+13:18:43 nuevos 120054 
+13:18:56 nuevos 120060 
+13:19:17 nuevos 120066 
+13:19:24 nuevos 120072 
+13:19:32 nuevos 120078 
+13:19:40 nuevos 120084 120090 
+13:20:17 nuevos 120096 120102 
+13:20:37 nuevos 120108 120114 
+13:20:56 nuevos 120126 
+13:21:16 nuevos 120138 120144 
+13:21:24 nuevos 120156 120162 
+13:22:07 nuevos 120168 120174 
+13:22:38 nuevos 120180 
+13:22:57 nuevos 120186 120198 
+13:23:06 nuevos 120204 
+13:23:24 nuevos 120222 120234 
+13:30:11 parada por control
+fin 13:30:13;      15 NO_APARECE_EN_LISTA       1 NO_VIVO_O_PR_EN_GAPS      42 PR_AJENO_ANTES_1       4 PR_AJENO_ANTES_2       2 PR_AJENO_ANTES_3       6 PUSH_FALLO      22 SIMULACRO_OK      24 SUBIDO 
+
+== 13:30:13 RES
+     15 NO_APARECE_EN_LISTA
+      1 NO_VIVO_O_PR_EN_GAPS
+     42 PR_AJENO_ANTES_1
+      4 PR_AJENO_ANTES_2
+      2 PR_AJENO_ANTES_3
+      6 PUSH_FALLO
+     22 SIMULACRO_OK
+     24 SUBIDO
+L-meta-120078	PR_AJENO_ANTES_1	0
+L-meta-119988	PUSH_FALLO	682
+L-meta-120096	PR_AJENO_ANTES_2	1
+L-meta-120102	PR_AJENO_ANTES_2	1
+L-meta-120000	PUSH_FALLO	696
+L-meta-120024	SUBIDO 13:21:15	262
+L-meta-120144	PR_AJENO_ANTES_1	1
+L-meta-120018	SUBIDO 13:21:19	304
+L-meta-120054	SUBIDO 13:22:34	208
+L-meta-120198	PR_AJENO_ANTES_1	1
+L-meta-120108	SUBIDO 13:23:23	166
+L-meta-120234	PR_AJENO_ANTES_1	1
+L-meta-120222	PR_AJENO_ANTES_3	1
+L-meta-120126	SUBIDO 13:23:26	149
+L-meta-120138	SUBIDO 13:23:41	145
+== PUSH_ERR
+13:20:53 L-meta-120018 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+13:23:00 L-meta-120108 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       c33580fd1ffc3516a3175e3c94eb4edeef6dbe8d -> L-meta-120108 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+13:23:10 L-meta-120126 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       94a3f710a3eb02bbb257891b42db8faa17af131e -> L-meta-120126 (missing necessary objects)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+     30 STATUS NO no
+     20 STATUS OK 10
+     12 STATUS OK 11
+     11 STATUS OK 12
+      6 STATUS OK 13
+      3 STATUS OK 14
+      1 STATUS OK 16
+      4 STATUS OK 19
+      1 STATUS OK 5 
+      1 STATUS OK 6 
+      5 STATUS OK 7 
+      9 STATUS OK 8 
+     11 STATUS OK 9 
+     13 STATUS OK V=
+      2 STATUS OK n=
+      2 STATUS OK ne
+     13 STATUS OK po
+      2 STATUS OK si
+13:23:13	120180	STATUS NO not_found_35.0s lado9	35
+13:23:24	120234	STATUS OK 9 puertas 0.00 s lado9	0
+13:23:24	120222	STATUS OK 10 puertas 0.00 s lado9	0
+13:23:32	120186	STATUS NO not_found_35.0s lado9	35
+13:23:41	120204	STATUS NO not_found_35.0s lado9	35
