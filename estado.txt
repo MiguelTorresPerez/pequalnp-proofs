@@ -1,0 +1,121 @@
+upstream dbec303ac7 Prove L-meta-770 (#130480); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 419 s
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 02:39:10
+14:59:12 nuevos 990599 990596 990593 990590 990587 990584 
+14:59:24 nuevos 990581 
+15:00:11 nuevos 990578 
+15:00:17 nuevos 990575 990572 990569 990566 
+15:00:29 nuevos 990563 117893 118271 118313 
+15:00:41 nuevos 118535 118571 118715 
+15:00:49 nuevos 118835 119498 119510 119522 
+15:00:55 nuevos 119534 
+15:01:04 nuevos 119576 119588 119945 119954 119957 
+15:01:10 nuevos 119960 119963 
+15:01:16 nuevos 119969 119975 119984 
+15:01:24 nuevos 119987 119993 119996 
+15:01:30 nuevos 120023 120029 
+15:01:38 nuevos 120047 120050 
+15:02:06 nuevos 120059 120065 120071 120077 120089 
+15:02:12 nuevos 120095 120101 120107 120113 120125 
+15:02:18 nuevos 120131 120137 120143 120146 120149 120152 
+15:02:24 nuevos 120155 120161 120167 120170 
+15:02:32 nuevos 120191 120197 120206 120209 
+15:02:38 nuevos 120215 120218 120221 
+15:02:45 nuevos 120224 120233 
+15:02:53 nuevos 120239 
+15:02:58 nuevos 120314 120392 
+15:03:06 nuevos 120428 120434 
+15:03:12 nuevos 120458 120470 120560 
+15:03:18 nuevos 120566 120584 
+15:03:25 nuevos 120620 120638 120668 120692 
+15:03:31 nuevos 120704 
+15:03:37 nuevos 120752 120770 120794 120818 
+15:04:06 nuevos 120824 120872 120890 121028 121046 121058 
+15:04:14 nuevos 121184 121250 121460 
+15:04:22 nuevos 121604 121610 121634 
+15:04:28 nuevos 121658 
+15:04:42 nuevos 121748 
+15:04:48 nuevos 121760 
+15:04:56 nuevos 121772 121814 121892 121904 
+15:05:30 nuevos 121928 121934 122006 122018 122048 122084 
+15:05:38 nuevos 122114 
+15:05:45 nuevos 122174 
+15:05:57 nuevos 122180 122192 122204 122210 122264 
+15:06:04 nuevos 122324 
+15:06:10 nuevos 122384 122468 122552 
+15:06:23 nuevos 122618 122630 122684 
+15:06:36 nuevos 122834 
+15:07:12 nuevos 122852 122858 122864 122888 122942 
+15:08:07 nuevos 19028 19157 25004 25010 25013 25022 
+15:08:13 nuevos 25025 25031 119939 
+15:08:19 nuevos 119942 120410 120440 
+15:08:42 nuevos 120500 120674 120728 
+15:08:54 nuevos 121328 
+15:09:57 nuevos 122120 123023 123026 123365 
+15:15:37 nuevos 25157 
+15:23:01 parada por control
+fin 15:23:03;       1 NO_PASA_COMPROBACIONES      28 PR_AJENO_ANTES_1      20 PR_AJENO_ANTES_2       7 PR_AJENO_ANTES_3       1 PR_AJENO_ANTES_4      12 SIMULACRO_OK 
+
+== 15:23:03 RES
+      1 NO_PASA_COMPROBACIONES
+     28 PR_AJENO_ANTES_1
+     20 PR_AJENO_ANTES_2
+      7 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+     12 SIMULACRO_OK
+L-meta-122834	PR_AJENO_ANTES_1	13
+L-meta-122552	PR_AJENO_ANTES_1	41
+L-meta-122468	PR_AJENO_ANTES_1	41
+L-meta-122204	NO_PASA_COMPROBACIONES	56
+L-meta-122888	PR_AJENO_ANTES_1	41
+L-meta-120500	PR_AJENO_ANTES_2	6
+L-meta-121328	PR_AJENO_ANTES_2	1
+L-meta-120728	PR_AJENO_ANTES_2	14
+L-meta-119942	PR_AJENO_ANTES_1	42
+L-meta-120440	PR_AJENO_ANTES_1	42
+L-meta-120410	PR_AJENO_ANTES_1	42
+L-meta-123023	PR_AJENO_ANTES_1	1
+L-meta-123365	PR_AJENO_ANTES_1	1
+L-meta-122120	PR_AJENO_ANTES_2	1
+L-meta-25157	PR_AJENO_ANTES_1	41
+== PUSH_ERR
+== GEN
+     10 STATUS NO CA
+      2 STATUS NO L_
+     24 STATUS NO SA
+      5 STATUS NO fo
+     13 STATUS NO no
+     15 STATUS NO on
+     17 STATUS NO st
+      1 STATUS OK 12
+      2 STATUS OK 19
+      1 STATUS OK 8 
+     52 STATUS OK M=
+      6 STATUS OK V=
+      2 STATUS OK n=
+      3 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+15:09:57	123365	STATUS OK 8 puertas 0.01 s lado9	0
+15:09:57	123026	STATUS NO L_meta_123026 PLAN_FAIL (0.02s) lit3	0
+15:09:57	123023	STATUS OK neg L_meta_123023 mode=nonmono_fnot nodes=133 bytes=243775 t=0.08s -> /pq/trabajo/gen/L_meta_123023.lean lit3	0
+15:10:04	122120	STATUS OK M=13 k_fnot=11 Df=1 Dsub=86 subs=5 bytes=217231 secs=4.57 onenot8	7
+15:15:37	25157	STATUS OK pos L_meta_25157 size=10/10 t=0.01s -> /pq/trabajo/gen/L_meta_25157.lean lit3	0
