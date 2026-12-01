@@ -1,0 +1,584 @@
+upstream d482740546 L-meta-118857 (#127046); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 525 s
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 0
+vigia hasta 07:37:59
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+19:58:07 caliente: paquete e07c74086403 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+19:58:07 nuevos 4514 124618 124622 124606 124602 124614 
+19:58:14 nuevos 124610 124550 124590 124354 124362 124494 
+19:58:20 nuevos 124558 124514 124458 
+19:58:26 nuevos 124478 
+19:58:32 nuevos 124402 124526 
+19:58:38 nuevos 124394 124346 124462 124538 124586 
+19:58:44 nuevos 124474 124582 124366 
+19:58:50 nuevos 124338 
+19:58:55 nuevos 124438 124370 124530 
+19:59:02 nuevos 124466 124358 124546 124562 
+19:59:10 nuevos 124566 124570 124434 
+19:59:16 nuevos 124374 
+19:59:21 nuevos 124506 124418 124574 
+19:59:27 nuevos 124398 
+19:59:33 nuevos 124554 124414 124518 
+19:59:39 nuevos 124454 124482 
+19:59:45 nuevos 124534 
+19:59:51 nuevos 124450 
+19:59:57 nuevos 124430 
+20:00:03 nuevos 124378 124422 124578 124382 
+20:00:11 nuevos 124470 124350 
+20:00:17 nuevos 124406 
+20:00:23 nuevos 124426 124522 
+20:00:29 nuevos 124594 124446 124542 
+20:00:41 nuevos 124490 124486 
+20:00:46 nuevos 124342 124502 124390 124442 
+20:00:52 nuevos 124498 124510 124162 124174 
+20:00:58 nuevos 124178 
+20:01:04 nuevos 124286 124254 124302 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:01:14 caliente: paquete c9a5ceac0098 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:01:14 nuevos 124278 124298 124114 124118 
+20:01:22 nuevos 124098 
+20:01:28 nuevos 124242 
+20:01:34 nuevos 124138 124318 124266 124238 
+20:01:40 nuevos 124094 
+20:01:46 nuevos 124214 124226 124154 124202 
+20:01:52 nuevos 124134 124150 
+20:01:58 nuevos 124122 124306 124198 124258 
+20:02:04 nuevos 124090 124218 124330 
+20:02:13 nuevos 124194 
+20:02:19 nuevos 124110 124234 
+20:02:25 nuevos 124262 124146 124126 124270 
+20:02:31 nuevos 124106 124182 
+20:02:37 nuevos 124206 
+20:02:43 nuevos 124142 124334 124310 
+20:02:48 nuevos 124282 124102 124222 124314 
+20:03:01 nuevos 124322 124274 124294 124158 124246 
+20:03:07 nuevos 124130 124170 124166 124190 
+20:03:15 nuevos 124230 
+20:03:21 nuevos 124326 124250 25014 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta un-not-2005 ['valor_activa'] pasos devueltos: 7
+20:04:17 caliente: paquete 195fd0d8a72e valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:04:17 nuevos 124614 124610 124622 124618 124606 124602 
+20:07:55 nuevos 990918 990914 990910 990906 990902 990898 
+20:08:52 nuevos 990894 
+20:08:58 nuevos 990890 
+20:09:05 nuevos 990886 990882 990878 
+20:09:11 nuevos 990874 
+20:09:26 nuevos 990870 
+20:09:32 nuevos 990866 990862 
+20:09:44 nuevos 990858 
+20:09:50 nuevos 990854 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 129
+20:18:08 caliente: paquete 4c36dcbc1484 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:18:08 nuevos 990918 124606 124622 124602 124618 124614 
+20:18:15 nuevos 124610 124378 124550 124458 
+20:18:22 nuevos 124546 
+20:18:29 nuevos 124450 124534 124390 124586 
+20:18:43 nuevos 124350 
+20:18:51 nuevos 124358 124446 
+20:19:08 nuevos 124486 124514 124466 
+20:19:15 nuevos 124362 
+20:19:22 nuevos 124490 
+20:19:38 nuevos 124506 
+20:19:48 nuevos 124510 124394 124402 
+20:19:55 nuevos 124542 124422 
+20:20:05 nuevos 124502 124482 
+20:20:14 nuevos 124430 
+20:20:21 nuevos 124406 
+20:20:28 nuevos 124442 124382 
+20:20:35 nuevos 124498 124418 
+20:20:49 nuevos 124342 
+20:20:57 nuevos 124470 
+20:21:06 nuevos 124454 124494 
+20:21:14 nuevos 124462 124594 124570 
+20:21:29 nuevos 124590 
+20:21:37 nuevos 124582 124438 124558 124554 
+20:21:54 nuevos 124530 124526 
+20:22:09 nuevos 124574 124578 124538 124566 
+20:22:17 nuevos 124562 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:26:46 caliente: paquete 712983dd1d99 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:26:46 nuevos 990926 990922 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:53:42 caliente: paquete b75d1bcf9531 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:54:10 nuevos 990930 
+21:00:07 nuevos 124646 124626 124654 124650 124642 124662 
+21:00:46 nuevos 124658 
+21:01:40 nuevos 124638 
+21:01:48 nuevos 124630 
+21:01:55 nuevos 124674 
+21:03:21 nuevos 124670 124666 
+21:03:28 nuevos 124634 
+21:07:10 nuevos 124678 124682 124686 
+21:09:31 nuevos 124814 124742 124786 124830 124822 124750 
+21:09:44 nuevos 124854 124858 124838 124802 124870 
+21:09:50 nuevos 124846 124866 124706 124810 124730 124722 
+21:10:08 nuevos 124758 124774 124738 124718 124834 124778 
+21:10:15 nuevos 124790 124734 124714 124806 124798 124770 
+21:10:35 nuevos 124746 124690 124754 124782 124726 124702 
+21:10:52 nuevos 124710 124842 124818 124762 124698 124794 
+21:11:26 nuevos 124826 124850 124862 124874 
+21:16:30 nuevos 124878 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-124674 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+21:21:20 caliente: paquete 8bdda8c7655c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-124674 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+tiempos L-meta-124662 SUBIDO 21:04:45 278 | enunciado 21:00:07 gen 21:00:07 compilado 21:03:48 guard 21:03:48 push 21:04:41 fin 21:04:45 | 'PEqualNP.Outside.L_meta_124662' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:45
+tiempos L-meta-124650 SUBIDO 21:04:47 279 | enunciado 21:00:07 gen 21:00:08 compilado 21:03:56 guard 21:03:56 push 21:04:44 fin 21:04:47 | 'PEqualNP.Outside.L_meta_124650' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:47
+busca_err 20:09:53 busca error api 2 L-meta-990854
+busca_err 20:12:29 busca por ficheros L-meta-990870: 0
+busca_err 20:12:34 busca por ficheros L-meta-990866: 0
+busca_err 20:12:38 busca por ficheros L-meta-990862: 0
+busca_err 20:12:40 busca por ficheros L-meta-990858: 0
+busca_err 20:12:43 busca por ficheros L-meta-990854: 0
+busca_err 20:20:41 busca error api 1 L-meta-124498
+busca_err 20:20:44 busca error api 2 L-meta-124498
+busca_err 20:21:49 busca por ficheros L-meta-124498: 0
+busca_err 21:00:07 busca error api 1 L-meta-124662
+busca_err 21:00:07 busca error api 1 L-meta-124654
+busca_err 21:00:07 busca error api 1 L-meta-124642
+busca_err 21:00:07 busca error api 1 L-meta-124646
+busca_err 21:00:08 busca error api 1 L-meta-124650
+busca_err 21:00:10 busca error api 2 L-meta-124654
+busca_err 21:00:10 busca error api 2 L-meta-124662
+busca_err 21:00:11 busca error api 2 L-meta-124642
+busca_err 21:00:11 busca error api 2 L-meta-124646
+busca_err 21:00:11 busca error api 2 L-meta-124650
+busca_err 21:03:08 busca por ficheros L-meta-124654: 2
+busca_err 21:03:12 busca por ficheros L-meta-124642: 2
+busca_err 21:03:36 busca por ficheros L-meta-124646: 0
+busca_err 21:03:44 busca por ficheros L-meta-124662: 0
+busca_err 21:03:53 busca por ficheros L-meta-124650: 0
+21:30:27 caliente: paquete 5bf2425547e4 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-124674 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+tiempos L-meta-124662 SUBIDO 21:04:45 278 | enunciado 21:00:07 gen 21:00:07 compilado 21:03:48 guard 21:03:48 push 21:04:41 fin 21:04:45 | 'PEqualNP.Outside.L_meta_124662' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:45
+tiempos L-meta-124650 SUBIDO 21:04:47 279 | enunciado 21:00:07 gen 21:00:08 compilado 21:03:56 guard 21:03:56 push 21:04:44 fin 21:04:47 | 'PEqualNP.Outside.L_meta_124650' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:47
+busca_err 20:09:53 busca error api 2 L-meta-990854
+busca_err 20:12:29 busca por ficheros L-meta-990870: 0
+busca_err 20:12:34 busca por ficheros L-meta-990866: 0
+busca_err 20:12:38 busca por ficheros L-meta-990862: 0
+busca_err 20:12:40 busca por ficheros L-meta-990858: 0
+busca_err 20:12:43 busca por ficheros L-meta-990854: 0
+busca_err 20:20:41 busca error api 1 L-meta-124498
+busca_err 20:20:44 busca error api 2 L-meta-124498
+busca_err 20:21:49 busca por ficheros L-meta-124498: 0
+busca_err 21:00:07 busca error api 1 L-meta-124662
+busca_err 21:00:07 busca error api 1 L-meta-124654
+busca_err 21:00:07 busca error api 1 L-meta-124642
+busca_err 21:00:07 busca error api 1 L-meta-124646
+busca_err 21:00:08 busca error api 1 L-meta-124650
+busca_err 21:00:10 busca error api 2 L-meta-124654
+busca_err 21:00:10 busca error api 2 L-meta-124662
+busca_err 21:00:11 busca error api 2 L-meta-124642
+busca_err 21:00:11 busca error api 2 L-meta-124646
+busca_err 21:00:11 busca error api 2 L-meta-124650
+busca_err 21:03:08 busca por ficheros L-meta-124654: 2
+busca_err 21:03:12 busca por ficheros L-meta-124642: 2
+busca_err 21:03:36 busca por ficheros L-meta-124646: 0
+busca_err 21:03:44 busca por ficheros L-meta-124662: 0
+busca_err 21:03:53 busca por ficheros L-meta-124650: 0
+21:34:34 caliente: paquete ff4e1037f65c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:00:13 nuevos 993246 993242 993238 993234 993230 993226 
+22:00:20 nuevos 993222 993218 993214 993210 993206 
+22:00:26 nuevos 993202 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-124674 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+tiempos L-meta-124662 SUBIDO 21:04:45 278 | enunciado 21:00:07 gen 21:00:07 compilado 21:03:48 guard 21:03:48 push 21:04:41 fin 21:04:45 | 'PEqualNP.Outside.L_meta_124662' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:45
+tiempos L-meta-124650 SUBIDO 21:04:47 279 | enunciado 21:00:07 gen 21:00:08 compilado 21:03:56 guard 21:03:56 push 21:04:44 fin 21:04:47 | 'PEqualNP.Outside.L_meta_124650' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:47
+busca_err 20:09:53 busca error api 2 L-meta-990854
+busca_err 20:12:29 busca por ficheros L-meta-990870: 0
+busca_err 20:12:34 busca por ficheros L-meta-990866: 0
+busca_err 20:12:38 busca por ficheros L-meta-990862: 0
+busca_err 20:12:40 busca por ficheros L-meta-990858: 0
+busca_err 20:12:43 busca por ficheros L-meta-990854: 0
+busca_err 20:20:41 busca error api 1 L-meta-124498
+busca_err 20:20:44 busca error api 2 L-meta-124498
+busca_err 20:21:49 busca por ficheros L-meta-124498: 0
+busca_err 21:00:07 busca error api 1 L-meta-124662
+busca_err 21:00:07 busca error api 1 L-meta-124654
+busca_err 21:00:07 busca error api 1 L-meta-124642
+busca_err 21:00:07 busca error api 1 L-meta-124646
+busca_err 21:00:08 busca error api 1 L-meta-124650
+busca_err 21:00:10 busca error api 2 L-meta-124654
+busca_err 21:00:10 busca error api 2 L-meta-124662
+busca_err 21:00:11 busca error api 2 L-meta-124642
+busca_err 21:00:11 busca error api 2 L-meta-124646
+busca_err 21:00:11 busca error api 2 L-meta-124650
+busca_err 21:03:08 busca por ficheros L-meta-124654: 2
+busca_err 21:03:12 busca por ficheros L-meta-124642: 2
+busca_err 21:03:36 busca por ficheros L-meta-124646: 0
+busca_err 21:03:44 busca por ficheros L-meta-124662: 0
+busca_err 21:03:53 busca por ficheros L-meta-124650: 0
+marcas L-meta-124646 PR_AJENO_TRAS_COMPILAR_1 213 | visto 21:00:07 | busca2: 1
+marcas L-meta-124662 SUBIDO 21:04:45 278 | visto 21:00:07 | 
+marcas L-meta-124650 SUBIDO 21:04:47 279 | visto 21:00:07 | 
+marcas L-meta-124674 PUSH_FALLO 229 | visto 21:01:55 | 
+marcas L-meta-993226 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993242 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993246 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993238 SIMULACRO_OK 4 | visto 22:00:13 | 
+marcas L-meta-993230 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993210 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993214 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993218 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993222 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993202 SIMULACRO_OK 4 | visto 22:00:26 | 
+prs_rec cache: no existe todavia
+22:07:10 caliente: paquete 0f9d64b04b8b valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-124674 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+tiempos L-meta-124662 SUBIDO 21:04:45 278 | enunciado 21:00:07 gen 21:00:07 compilado 21:03:48 guard 21:03:48 push 21:04:41 fin 21:04:45 | 'PEqualNP.Outside.L_meta_124662' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:45
+tiempos L-meta-124650 SUBIDO 21:04:47 279 | enunciado 21:00:07 gen 21:00:08 compilado 21:03:56 guard 21:03:56 push 21:04:44 fin 21:04:47 | 'PEqualNP.Outside.L_meta_124650' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## ENCOLADO ## SUBIDO 21:04:47
+busca_err 20:09:53 busca error api 2 L-meta-990854
+busca_err 20:12:29 busca por ficheros L-meta-990870: 0
+busca_err 20:12:34 busca por ficheros L-meta-990866: 0
+busca_err 20:12:38 busca por ficheros L-meta-990862: 0
+busca_err 20:12:40 busca por ficheros L-meta-990858: 0
+busca_err 20:12:43 busca por ficheros L-meta-990854: 0
+busca_err 20:20:41 busca error api 1 L-meta-124498
+busca_err 20:20:44 busca error api 2 L-meta-124498
+busca_err 20:21:49 busca por ficheros L-meta-124498: 0
+busca_err 21:00:07 busca error api 1 L-meta-124662
+busca_err 21:00:07 busca error api 1 L-meta-124654
+busca_err 21:00:07 busca error api 1 L-meta-124642
+busca_err 21:00:07 busca error api 1 L-meta-124646
+busca_err 21:00:08 busca error api 1 L-meta-124650
+busca_err 21:00:10 busca error api 2 L-meta-124654
+busca_err 21:00:10 busca error api 2 L-meta-124662
+busca_err 21:00:11 busca error api 2 L-meta-124642
+busca_err 21:00:11 busca error api 2 L-meta-124646
+busca_err 21:00:11 busca error api 2 L-meta-124650
+busca_err 21:03:08 busca por ficheros L-meta-124654: 2
+busca_err 21:03:12 busca por ficheros L-meta-124642: 2
+busca_err 21:03:36 busca por ficheros L-meta-124646: 0
+busca_err 21:03:44 busca por ficheros L-meta-124662: 0
+busca_err 21:03:53 busca por ficheros L-meta-124650: 0
+marcas L-meta-124646 PR_AJENO_TRAS_COMPILAR_1 213 | visto 21:00:07 | busca2: 1
+marcas L-meta-124662 SUBIDO 21:04:45 278 | visto 21:00:07 | 
+marcas L-meta-124650 SUBIDO 21:04:47 279 | visto 21:00:07 | 
+marcas L-meta-124674 PUSH_FALLO 229 | visto 21:01:55 | 
+marcas L-meta-993226 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993242 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993246 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993238 SIMULACRO_OK 4 | visto 22:00:13 | 
+marcas L-meta-993230 SIMULACRO_OK 5 | visto 22:00:13 | 
+marcas L-meta-993210 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993214 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993218 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993222 SIMULACRO_OK 5 | visto 22:00:20 | 
+marcas L-meta-993202 SIMULACRO_OK 4 | visto 22:00:26 | 
+prs_rec cache: no existe todavia
+22:13:36 caliente: paquete 4c51b90d0ee1 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:19:03 parada por control
+fin 22:19:05;       6 PR_AJENO_ANTES_1       6 PR_AJENO_ANTES_2       2 PR_AJENO_TRAS_COMPILAR_1       1 PUSH_FALLO      31 SIMULACRO_OK       2 SUBIDO 
+
+== 22:19:05 RES
+      6 PR_AJENO_ANTES_1
+      6 PR_AJENO_ANTES_2
+      2 PR_AJENO_TRAS_COMPILAR_1
+      1 PUSH_FALLO
+     31 SIMULACRO_OK
+      2 SUBIDO
+L-meta-124666	PR_AJENO_ANTES_1	0
+L-meta-124646	PR_AJENO_TRAS_COMPILAR_1	213
+L-meta-124662	SUBIDO 21:04:45	278
+L-meta-124650	SUBIDO 21:04:47	279
+L-meta-124674	PUSH_FALLO	229
+L-meta-993226	SIMULACRO_OK	5
+L-meta-993242	SIMULACRO_OK	5
+L-meta-993246	SIMULACRO_OK	5
+L-meta-993238	SIMULACRO_OK	4
+L-meta-993230	SIMULACRO_OK	5
+L-meta-993210	SIMULACRO_OK	5
+L-meta-993214	SIMULACRO_OK	5
+L-meta-993218	SIMULACRO_OK	5
+L-meta-993222	SIMULACRO_OK	5
+L-meta-993202	SIMULACRO_OK	4
+== PUSH_ERR
+21:04:27 L-meta-124674 intento 4:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+21:04:48 L-meta-124674 intento 5:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+21:05:14 L-meta-124674 intento 6:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+== GEN
+    226 STATUS NO U=
+      6 STATUS NO no
+      6 STATUS NO si
+      3 STATUS OK 10
+      4 STATUS OK 12
+      4 STATUS OK 13
+      3 STATUS OK 14
+      1 STATUS OK 15
+      2 STATUS OK 19
+      1 STATUS OK 7 
+      2 STATUS OK 8 
+      2 STATUS OK 9 
+      1 STATUS OK 99
+      1 STATUS OK M=
+     17 STATUS OK V=
+      2 STATUS OK b=
+      1 STATUS OK m=
+      2 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+22:00:20	993210	STATUS OK 13 puertas 0.02 s lado9	0
+22:00:20	993222	STATUS OK 9 puertas 0.23 s lado9	0
+22:00:26	993202	STATUS OK 8 puertas 0.12 s lado9	0
+22:00:48	993234	STATUS NO not_found_35.0s lado9	35
+22:00:55	993206	STATUS NO not_found_35.0s lado9	35
