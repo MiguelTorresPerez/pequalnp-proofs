@@ -1,0 +1,121 @@
+upstream a3775985c1 L-meta-117445 (#126155); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 278 s
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 02:06:10
+14:26:12 nuevos 990521 990518 990515 990512 990509 990506 
+14:27:14 nuevos 990503 990500 
+14:27:22 nuevos 990497 990494 
+14:27:28 nuevos 990491 990488 
+14:27:56 nuevos 116495 116603 116645 
+14:28:04 nuevos 116651 
+14:28:11 nuevos 116783 117305 117311 
+14:28:53 nuevos 117539 117893 118127 118271 118313 118331 
+14:29:01 nuevos 118535 118541 118571 118715 
+14:29:06 nuevos 118835 118955 118973 119498 
+14:29:14 nuevos 119510 119522 119534 119540 
+14:29:20 nuevos 119576 
+14:29:28 nuevos 119588 119636 119804 119954 
+14:29:35 nuevos 119960 119984 119996 120050 120146 
+14:29:41 nuevos 120152 
+14:30:08 nuevos 120170 
+14:30:15 nuevos 120206 120218 120224 120236 
+14:30:23 nuevos 120242 
+14:30:36 nuevos 120314 
+14:30:43 nuevos 120392 
+14:30:51 nuevos 120410 120428 120434 120440 120458 120470 
+14:30:57 nuevos 120500 120560 120566 120584 
+14:31:06 nuevos 120620 120638 120668 
+14:31:14 nuevos 120674 120692 120704 120728 
+14:31:21 nuevos 120752 120770 120788 120794 120818 
+14:31:29 nuevos 120824 120872 120878 120890 121028 121046 
+14:31:35 nuevos 121058 121184 121250 121328 
+14:31:43 nuevos 990560 990557 990551 
+14:31:49 nuevos 990548 990545 
+14:31:58 nuevos 990542 
+14:32:41 nuevos 990539 990536 990533 990530 990527 990524 
+14:33:31 nuevos 121448 121460 121514 121598 121604 121610 
+14:34:07 nuevos 121634 121658 121670 121748 121760 
+14:34:14 nuevos 121772 121814 121892 
+14:34:22 nuevos 121898 121904 
+14:34:37 nuevos 121928 121934 122006 
+14:34:44 nuevos 122018 122030 122036 
+14:34:51 nuevos 122048 122084 122114 
+14:34:58 nuevos 122120 
+14:35:07 nuevos 122174 122180 122192 122204 
+14:35:15 nuevos 122210 
+14:35:21 nuevos 122216 
+14:35:29 nuevos 122264 
+14:35:40 nuevos 122300 122324 122384 
+14:35:50 nuevos 122438 122468 
+14:36:11 nuevos 122534 122552 
+14:36:29 nuevos 122588 122618 122630 
+14:36:47 nuevos 122666 
+14:37:08 nuevos 122678 122684 
+14:37:16 nuevos 122738 
+14:37:23 nuevos 122834 122852 122858 
+14:37:42 nuevos 122864 122888 
+14:37:56 nuevos 122900 122942 122954 
+14:43:41 nuevos 25157 
+14:50:02 parada por control
+fin 14:50:04;       1 NO_PASA_COMPROBACIONES      42 PR_AJENO_ANTES_1      28 PR_AJENO_ANTES_2       7 PR_AJENO_ANTES_3      24 SIMULACRO_OK       3 SUBIDO 
+
+== 14:50:04 RES
+      1 NO_PASA_COMPROBACIONES
+     42 PR_AJENO_ANTES_1
+     28 PR_AJENO_ANTES_2
+      7 PR_AJENO_ANTES_3
+     24 SIMULACRO_OK
+      3 SUBIDO
+L-meta-122120	PR_AJENO_ANTES_1	1
+L-meta-122174	PR_AJENO_ANTES_1	1
+L-meta-122210	PR_AJENO_ANTES_1	1
+L-meta-122324	PR_AJENO_ANTES_2	1
+L-meta-122384	PR_AJENO_ANTES_1	1
+L-meta-122468	PR_AJENO_ANTES_1	1
+L-meta-122552	PR_AJENO_ANTES_2	1
+L-meta-122204	NO_PASA_COMPROBACIONES	59
+L-meta-122588	PR_AJENO_ANTES_1	1
+L-meta-121598	SUBIDO 14:37:23	224
+L-meta-122834	PR_AJENO_ANTES_1	1
+L-meta-122300	SUBIDO 14:37:47	116
+L-meta-122888	PR_AJENO_ANTES_2	0
+L-meta-122534	SUBIDO 14:37:51	88
+L-meta-25157	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+14:37:31 L-meta-122300 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+     11 STATUS NO no
+     23 STATUS NO on
+     17 STATUS NO st
+      1 STATUS OK 12
+      4 STATUS OK 19
+     81 STATUS OK M=
+     12 STATUS OK V=
+      2 STATUS OK n=
+      2 STATUS OK ne
+      1 STATUS OK po
+      2 STATUS OK si
+14:38:03	122942	STATUS NO states 709 > 600 onenot8	7
+14:38:04	122864	STATUS NO onenot8_plan status=TIMEOUT_F@13 k_fnot=13 onenot8	22
+14:38:19	122900	STATUS NO onenot8_plan status=TIMEOUT_F@13 k_fnot=13 onenot8	23
+14:38:19	122954	STATUS NO onenot8_plan status=TIMEOUT_F@13 k_fnot=13 onenot8	23
+14:43:41	25157	STATUS OK pos L_meta_25157 size=10/10 t=0.01s -> /pq/trabajo/gen/L_meta_25157.lean lit3	0
