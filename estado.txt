@@ -1,0 +1,399 @@
+upstream 8405564a12 L-meta-123535 (#133268); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 524 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+vigia hasta 10:10:02
+22:30:10 nuevos 124878 124698 124782 124818 124702 124830 
+22:30:16 nuevos 124858 124746 124822 124842 124806 
+22:30:24 nuevos 124862 124846 124874 
+22:30:27 nuevos 124734 
+22:30:30 nuevos 124738 
+22:30:32 nuevos 124682 124834 124678 124722 
+22:30:35 nuevos 124838 
+22:30:38 nuevos 124754 124814 124826 124790 
+22:30:41 nuevos 124690 124718 
+22:30:44 nuevos 124686 124750 124778 124798 
+22:30:47 nuevos 124730 
+22:30:49 nuevos 124758 124786 124774 124866 124714 
+22:30:53 nuevos 124802 
+22:30:56 nuevos 124810 124742 124870 124726 124854 
+22:30:59 nuevos 124710 
+22:31:03 nuevos 124770 124762 124794 124850 124622 
+22:31:11 nuevos 124602 124606 124610 124614 25014 
+22:39:52 nuevos 991006 991002 990998 990994 990990 990986 
+22:40:51 nuevos 990982 
+22:41:04 nuevos 990978 
+22:41:10 nuevos 990974 
+22:41:13 nuevos 990970 
+22:41:23 nuevos 990966 990962 
+22:41:29 nuevos 990958 
+22:41:33 nuevos 990954 
+22:41:44 nuevos 990950 
+22:41:53 nuevos 990946 
+22:41:56 nuevos 990942 
+22:41:59 nuevos 990938 
+22:42:03 nuevos 990934 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+marcas L-meta-990990 SIMULACRO_OK 87 | visto 22:39:52 | T busca 22:39:54 ; T compilado 22:41:20
+marcas L-meta-990982 SIMULACRO_OK 30 | visto 22:40:51 | T busca 22:40:55 ; T compilado 22:41:22
+marcas L-meta-991006 SIMULACRO_OK 90 | visto 22:39:52 | T busca 22:39:56 ; T compilado 22:41:26
+marcas L-meta-990978 SIMULACRO_OK 28 | visto 22:41:04 | T busca 22:41:06 ; T compilado 22:41:32
+marcas L-meta-990962 SIMULACRO_OK 20 | visto 22:41:23 | T busca 22:41:23 ; T compilado 22:41:43
+marcas L-meta-990966 SIMULACRO_OK 30 | visto 22:41:23 | T busca 22:41:23 ; T compilado 22:41:53
+marcas L-meta-990950 SIMULACRO_OK 8 | visto 22:41:44 | T busca 22:41:47 ; T compilado 22:41:53
+marcas L-meta-990974 SIMULACRO_OK 38 | visto 22:41:10 | T busca 22:41:22 ; T compilado 22:41:58
+marcas L-meta-990946 SIMULACRO_OK 6 | visto 22:41:53 | T busca 22:41:55 ; T compilado 22:41:59
+marcas L-meta-990942 SIMULACRO_OK 5 | visto 22:41:56 | T busca 22:41:58 ; T compilado 22:42:03
+marcas L-meta-990954 SIMULACRO_OK 29 | visto 22:41:33 | T busca 22:41:36 ; T compilado 22:42:03
+marcas L-meta-990970 SIMULACRO_OK 57 | visto 22:41:13 | T busca 22:41:16 ; T compilado 22:42:10
+marcas L-meta-990938 SIMULACRO_OK 10 | visto 22:41:59 | T busca 22:42:03 ; T compilado 22:42:11
+marcas L-meta-990934 SIMULACRO_OK 13 | visto 22:42:03 | T busca 22:42:03 ; T compilado 22:42:16
+prs_rec cache 310 PR; refrescada hace 20 s; cubre 2720 s
+22:42:22 caliente: paquete 3dbcd1d61a2a valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:46:23 caliente: reparto 3/8
+22:46:24 nuevos 991003 990995 990987 990979 990971 990963 
+22:46:49 nuevos 990955 
+22:46:55 nuevos 990947 
+22:46:59 nuevos 990939 6163 
+22:47:02 nuevos 5707 5691 
+22:47:06 nuevos 5739 5611 
+22:47:09 nuevos 6155 
+22:47:11 nuevos 5419 
+22:47:14 nuevos 124699 
+22:47:17 nuevos 124731 
+22:47:20 nuevos 124811 124859 124747 
+22:47:26 nuevos 124819 
+22:47:29 nuevos 124723 124707 124771 
+22:47:32 nuevos 124835 
+22:47:35 nuevos 124851 124779 124691 
+22:47:42 nuevos 124827 124715 124803 
+22:47:47 nuevos 124763 124739 124787 
+22:47:50 nuevos 124867 
+22:47:53 nuevos 124795 124875 
+22:47:56 nuevos 124843 124683 
+22:47:58 nuevos 25467 
+22:52:31 caliente: reparto 2/4
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+diag L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+tiempos L-lib-6163 SUBIDO 22:48:42 103 | enunciado 22:46:59 gen 22:46:59 compilado 22:47:07 guard 22:47:08 push 22:48:35 fin 22:48:42 | T busca 22:47:00 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6163' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:10 ## T antes_push 22:47:16 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 ->
+tiempos L-lib-5691 SUBIDO 22:48:45 103 | enunciado 22:47:02 gen 22:47:02 compilado 22:47:11 guard 22:47:11 push 22:48:37 fin 22:48:45 | T busca 22:47:04 ## T compilado 22:47:11 ## 'PEqualNP.Outside.L_lib_5691' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:12 ## T antes_push 22:47:16 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+marcas L-meta-990971 SIMULACRO_OK 32 | visto 22:46:24 | T busca 22:46:30 ; T compilado 22:46:55
+marcas L-meta-990963 SIMULACRO_OK 32 | visto 22:46:24 | T busca 22:46:30 ; T compilado 22:46:56
+marcas L-meta-991003 SIMULACRO_OK 34 | visto 22:46:24 | T busca 22:46:27 ; T compilado 22:47:01
+marcas L-meta-990979 SIMULACRO_OK 37 | visto 22:46:24 | T busca 22:46:30 ; T compilado 22:47:01
+marcas L-meta-990947 SIMULACRO_OK 7 | visto 22:46:55 | T busca 22:46:58 ; T compilado 22:47:03
+marcas L-lib-5707 PR_AJENO_ANTES_1 2 | visto 22:47:02 | busca: 1
+marcas L-lib-5739 PR_AJENO_ANTES_1 0 | visto 22:47:06 | busca: 1
+marcas L-meta-990939 SIMULACRO_OK 9 | visto 22:46:59 | T busca 22:47:04 ; T compilado 22:47:11
+marcas L-lib-5611 NO_PASA_COMPROBACIONES 8 | visto 22:47:06 | T busca 22:47:06 ; T compilado 22:47:14
+marcas L-meta-990955 SIMULACRO_OK 27 | visto 22:46:49 | T busca 22:46:52 ; T compilado 22:47:17
+marcas L-lib-6155 NO_PASA_COMPROBACIONES 8 | visto 22:47:08 | T busca 22:47:10 ; T compilado 22:47:17
+marcas L-lib-5419 NO_PASA_COMPROBACIONES 8 | visto 22:47:11 | T busca 22:47:12 ; T compilado 22:47:19
+marcas L-lib-6163 SUBIDO 22:48:42 103 | visto 22:46:59 | T busca 22:47:00 ; T compilado 22:47:07 ; T comprobado 22:47:10 ; T antes_push 22:47:16 ; T push 22:48:35 ; pr_directo: http 201 136774 ; T pr_directo 22:48:39
+marcas L-lib-5691 SUBIDO 22:48:45 103 | visto 22:47:02 | T busca 22:47:04 ; T compilado 22:47:11 ; T comprobado 22:47:12 ; T antes_push 22:47:16 ; T push 22:48:37 ; pr_directo: http 201 136775 ; T pr_directo 22:48:40
+prs_rec cache 593 PR; refrescada hace 237 s; cubre 2937 s
+22:52:33 selecciona: reparto por hash instalado
+22:52:33 caliente: paquete e0fd70501436 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:52:34 nuevos 991000 990997 990988 990983 990981 990976 
+22:53:24 nuevos 990969 990960 990957 990948 
+22:53:27 nuevos 990943 
+22:53:36 nuevos 990941 990936 
+22:53:39 nuevos 124876 
+22:53:42 nuevos 124732 
+22:53:45 nuevos 124857 
+22:53:48 nuevos 124680 124677 124841 
+22:53:51 nuevos 124808 
+22:53:54 nuevos 124817 124793 
+22:53:57 nuevos 124724 124801 124836 
+22:54:01 nuevos 124711 124751 
+22:54:04 nuevos 124848 124689 124855 
+22:54:07 nuevos 124764 124815 
+22:54:10 nuevos 124745 124860 124705 
+22:54:13 nuevos 124869 124753 
+22:54:16 nuevos 124820 124713 124696 
+22:54:19 nuevos 124785 124829 124772 
+22:54:22 nuevos 124791 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+diag L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+tiempos L-lib-6163 SUBIDO 22:48:42 103 | enunciado 22:46:59 gen 22:46:59 compilado 22:47:07 guard 22:47:08 push 22:48:35 fin 22:48:42 | T busca 22:47:00 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6163' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:10 ## T antes_push 22:47:16 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 ->
+tiempos L-lib-5691 SUBIDO 22:48:45 103 | enunciado 22:47:02 gen 22:47:02 compilado 22:47:11 guard 22:47:11 push 22:48:37 fin 22:48:45 | T busca 22:47:04 ## T compilado 22:47:11 ## 'PEqualNP.Outside.L_lib_5691' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:12 ## T antes_push 22:47:16 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+marcas L-lib-5691 SUBIDO 22:48:45 103 | visto 22:47:02 | T busca 22:47:04 ; T compilado 22:47:11 ; T comprobado 22:47:12 ; T antes_push 22:47:16 ; T push 22:48:37 ; pr_directo: http 201 136775 ; T pr_directo 22:48:40
+marcas L-meta-990981 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990976 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990983 SIMULACRO_OK 49 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:23
+marcas L-meta-991000 SIMULACRO_OK 47 | visto 22:52:34 | T busca 22:52:37 ; T compilado 22:53:23
+marcas L-meta-990997 SIMULACRO_OK 51 | visto 22:52:34 | T busca 22:52:34 ; T compilado 22:53:25
+marcas L-meta-990988 SIMULACRO_OK 55 | visto 22:52:34 | T busca 22:52:35 ; T compilado 22:53:30
+marcas L-meta-990948 SIMULACRO_OK 7 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:31
+marcas L-meta-990943 SIMULACRO_OK 7 | visto 22:53:27 | T busca 22:53:29 ; T compilado 22:53:36
+marcas L-meta-990969 SIMULACRO_OK 17 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:41
+marcas L-meta-990960 SIMULACRO_OK 18 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:42
+marcas L-meta-990941 SIMULACRO_OK 6 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:45
+marcas L-meta-990936 SIMULACRO_OK 8 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:47
+marcas L-meta-990957 SIMULACRO_OK 49 | visto 22:53:24 | T busca 22:53:29 ; T compilado 22:54:18
+prs_rec cache 591 PR; refrescada hace 117 s; cubre 2817 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+22:55:37 caliente: paquete 99137879b050 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+tiempos L-lib-6163 SUBIDO 22:48:42 103 | enunciado 22:46:59 gen 22:46:59 compilado 22:47:07 guard 22:47:08 push 22:48:35 fin 22:48:42 | T busca 22:47:00 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6163' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:10 ## T antes_push 22:47:16 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 ->
+tiempos L-lib-5691 SUBIDO 22:48:45 103 | enunciado 22:47:02 gen 22:47:02 compilado 22:47:11 guard 22:47:11 push 22:48:37 fin 22:48:45 | T busca 22:47:04 ## T compilado 22:47:11 ## 'PEqualNP.Outside.L_lib_5691' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:12 ## T antes_push 22:47:16 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+marcas L-lib-5691 SUBIDO 22:48:45 103 | visto 22:47:02 | T busca 22:47:04 ; T compilado 22:47:11 ; T comprobado 22:47:12 ; T antes_push 22:47:16 ; T push 22:48:37 ; pr_directo: http 201 136775 ; T pr_directo 22:48:40
+marcas L-meta-990981 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990976 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990983 SIMULACRO_OK 49 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:23
+marcas L-meta-991000 SIMULACRO_OK 47 | visto 22:52:34 | T busca 22:52:37 ; T compilado 22:53:23
+marcas L-meta-990997 SIMULACRO_OK 51 | visto 22:52:34 | T busca 22:52:34 ; T compilado 22:53:25
+marcas L-meta-990988 SIMULACRO_OK 55 | visto 22:52:34 | T busca 22:52:35 ; T compilado 22:53:30
+marcas L-meta-990948 SIMULACRO_OK 7 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:31
+marcas L-meta-990943 SIMULACRO_OK 7 | visto 22:53:27 | T busca 22:53:29 ; T compilado 22:53:36
+marcas L-meta-990969 SIMULACRO_OK 17 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:41
+marcas L-meta-990960 SIMULACRO_OK 18 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:42
+marcas L-meta-990941 SIMULACRO_OK 6 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:45
+marcas L-meta-990936 SIMULACRO_OK 8 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:47
+marcas L-meta-990957 SIMULACRO_OK 49 | visto 22:53:24 | T busca 22:53:29 ; T compilado 22:54:18
+prs_rec cache 591 PR; refrescada hace 300 s; cubre 3000 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+22:58:39 caliente: paquete 9cf6d84ad489 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:59:28 nuevos 25157 
+23:00:41 nuevos 124912 124906 124933 124965 124952 124897 
+23:00:47 nuevos 124959 124973 124904 
+23:00:53 nuevos 124946 124883 
+23:00:59 nuevos 124971 124938 124944 
+23:01:03 nuevos 124910 
+23:01:06 nuevos 124927 124919 
+23:01:09 nuevos 124895 124950 124967 
+23:01:12 nuevos 124881 
+23:01:15 nuevos 124931 124888 124925 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+diag L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+diag L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+tiempos L-lib-6163 SUBIDO 22:48:42 103 | enunciado 22:46:59 gen 22:46:59 compilado 22:47:07 guard 22:47:08 push 22:48:35 fin 22:48:42 | T busca 22:47:00 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6163' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:10 ## T antes_push 22:47:16 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 ->
+tiempos L-lib-5691 SUBIDO 22:48:45 103 | enunciado 22:47:02 gen 22:47:02 compilado 22:47:11 guard 22:47:11 push 22:48:37 fin 22:48:45 | T busca 22:47:04 ## T compilado 22:47:11 ## 'PEqualNP.Outside.L_lib_5691' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:12 ## T antes_push 22:47:16 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+marcas L-lib-5691 SUBIDO 22:48:45 103 | visto 22:47:02 | T busca 22:47:04 ; T compilado 22:47:11 ; T comprobado 22:47:12 ; T antes_push 22:47:16 ; T push 22:48:37 ; pr_directo: http 201 136775 ; T pr_directo 22:48:40
+marcas L-meta-990981 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990976 SIMULACRO_OK 48 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:22
+marcas L-meta-990983 SIMULACRO_OK 49 | visto 22:52:34 | T busca 22:52:36 ; T compilado 22:53:23
+marcas L-meta-991000 SIMULACRO_OK 47 | visto 22:52:34 | T busca 22:52:37 ; T compilado 22:53:23
+marcas L-meta-990997 SIMULACRO_OK 51 | visto 22:52:34 | T busca 22:52:34 ; T compilado 22:53:25
+marcas L-meta-990988 SIMULACRO_OK 55 | visto 22:52:34 | T busca 22:52:35 ; T compilado 22:53:30
+marcas L-meta-990948 SIMULACRO_OK 7 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:31
+marcas L-meta-990943 SIMULACRO_OK 7 | visto 22:53:27 | T busca 22:53:29 ; T compilado 22:53:36
+marcas L-meta-990969 SIMULACRO_OK 17 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:41
+marcas L-meta-990960 SIMULACRO_OK 18 | visto 22:53:24 | T busca 22:53:26 ; T compilado 22:53:42
+marcas L-meta-990941 SIMULACRO_OK 6 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:45
+marcas L-meta-990936 SIMULACRO_OK 8 | visto 22:53:36 | T busca 22:53:41 ; T compilado 22:53:47
+marcas L-meta-990957 SIMULACRO_OK 49 | visto 22:53:24 | T busca 22:53:29 ; T compilado 22:54:18
+prs_rec cache 593 PR; refrescada hace 989 s; cubre 3689 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-5419 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-6155 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+fallo L-lib-5611 NO_PASA_COMPROBACIONES | rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## REFUSED: the step is not on the desk (not open, not in its checked or withdrawn lists): ask the desk for a step that is still open ## NO_PASA_COMPROBACIONES
+23:15:59 caliente: paquete 6372389c1bcf valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6
+23:32:11 nuevos 991014 
+23:44:03 parada por control
+fin 23:44:05;       1 NO_APARECE_EN_LISTA       3 NO_PASA_COMPROBACIONES       2 PR_AJENO_ANTES_1      41 SIMULACRO_OK       2 SUBIDO 
+
+== 23:44:05 RES
+      1 NO_APARECE_EN_LISTA
+      3 NO_PASA_COMPROBACIONES
+      2 PR_AJENO_ANTES_1
+     41 SIMULACRO_OK
+      2 SUBIDO
+L-lib-5691	SUBIDO 22:48:45	103
+L-meta-990981	SIMULACRO_OK	48
+L-meta-990976	SIMULACRO_OK	48
+L-meta-990983	SIMULACRO_OK	49
+L-meta-991000	SIMULACRO_OK	47
+L-meta-990997	SIMULACRO_OK	51
+L-meta-990988	SIMULACRO_OK	55
+L-meta-990948	SIMULACRO_OK	7
+L-meta-990943	SIMULACRO_OK	7
+L-meta-990969	SIMULACRO_OK	17
+L-meta-990960	SIMULACRO_OK	18
+L-meta-990941	SIMULACRO_OK	6
+L-meta-990936	SIMULACRO_OK	8
+L-meta-990957	SIMULACRO_OK	49
+L-meta-25157	NO_APARECE_EN_LISTA	1230
+== PUSH_ERR
+22:47:35 L-lib-6163 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 -> L-lib-6163 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+22:48:01 L-lib-6163 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       8f41181c057dc9b2f9ef7908387070b5fe6888a7 -> L-lib-6163 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+22:48:02 L-lib-5691 intento 3:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       7b54bb259923a6618111a80a7fa54660f640c3d0 -> L-lib-5691 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+    114 STATUS NO U=
+      2 STATUS NO no
+     19 STATUS NO si
+      4 STATUS OK 19
+      3 STATUS OK 99
+      1 STATUS OK M=
+      7 STATUS OK N=
+     17 STATUS OK V=
+      3 STATUS OK b=
+      2 STATUS OK m=
+      6 STATUS OK n=
+      2 STATUS OK ne
+      1 STATUS OK po
+      3 STATUS OK si
+23:01:21	124927	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:27	124881	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:30	124925	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:30	124888	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:32:17	991014	STATUS NO U=12: cota inferior 11 fuera de alcance (max 10) valor_activa	6
