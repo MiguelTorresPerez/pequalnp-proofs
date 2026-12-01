@@ -1,0 +1,277 @@
+upstream 2829604a28 L-lib-4940 (#131550); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 461 s
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 0
+vigia hasta 05:16:23
+17:36:29 nuevos 123634 124030 123649 123733 123715 123955 
+17:36:36 nuevos 123697 123988 124063 123787 123742 
+17:36:43 nuevos 123916 123616 
+17:36:49 nuevos 123901 124054 
+17:36:55 nuevos 123808 123952 123997 123919 123604 
+17:37:07 nuevos 123778 123904 123679 123691 
+17:37:13 nuevos 123889 123580 123958 123970 
+17:37:19 nuevos 123784 123619 123730 
+17:37:24 nuevos 123985 123898 123805 
+17:37:36 nuevos 123880 123700 123646 
+17:37:43 nuevos 123682 124015 
+17:37:51 nuevos 123934 123817 123586 
+17:37:57 nuevos 124000 123739 
+17:38:05 nuevos 123760 123589 123667 
+17:38:11 nuevos 124021 123913 123811 
+17:38:17 nuevos 123754 
+17:38:25 nuevos 123673 123631 124051 124039 
+17:38:36 nuevos 123601 123877 124081 123928 
+17:38:42 nuevos 123799 123949 123967 
+17:38:48 nuevos 124075 123583 123922 
+17:38:54 nuevos 123925 123577 123709 123625 
+17:39:08 nuevos 123823 123775 123745 123757 123991 
+17:39:15 nuevos 123796 123661 124033 124042 
+17:39:21 nuevos 123628 123643 123793 
+17:39:27 nuevos 123940 124069 123871 123826 
+17:39:38 nuevos 123769 123820 123607 
+17:39:44 nuevos 123847 124027 123814 123931 
+17:39:52 nuevos 124024 124048 123853 
+17:39:59 nuevos 123841 123964 123766 
+17:40:06 nuevos 123835 123838 123868 
+17:40:12 nuevos 124060 123859 123748 
+17:40:19 nuevos 123982 124006 
+17:40:30 nuevos 123670 
+17:40:39 nuevos 123610 123994 123874 
+17:40:47 nuevos 123637 124045 123598 
+17:40:55 nuevos 123946 123772 124012 
+17:41:12 nuevos 123736 123979 123883 
+17:41:29 nuevos 123613 123892 123973 
+17:41:51 nuevos 123865 123862 124066 
+17:41:57 nuevos 123790 123685 123844 
+17:42:11 nuevos 123658 123622 123895 
+17:42:19 nuevos 123718 123727 123592 123781 
+17:42:26 nuevos 123829 123688 124057 
+17:42:33 nuevos 124036 123886 123937 124084 123961 
+17:42:39 nuevos 123910 123721 123724 123694 123856 
+17:42:45 nuevos 123976 123664 123595 123703 123712 
+17:43:04 nuevos 123706 124018 123640 123655 123943 
+17:43:10 nuevos 124072 124078 
+17:43:17 nuevos 123850 123907 123763 124009 
+17:43:34 nuevos 123751 123802 123652 
+17:43:40 nuevos 123676 124003 123832 
+17:43:46 nuevos 123499 123364 123181 
+17:43:53 nuevos 123232 123112 123259 
+17:44:14 nuevos 123148 123280 123253 
+17:44:41 nuevos 123199 
+17:44:47 nuevos 123157 123193 
+17:44:54 nuevos 123163 123205 123241 
+17:45:07 nuevos 123175 123142 123124 
+17:45:15 nuevos 123118 123286 123226 
+17:45:22 nuevos 123100 123211 123298 
+17:45:28 nuevos 123274 123238 123106 
+17:45:44 nuevos 123268 123220 123187 123262 
+17:45:51 nuevos 123217 123154 123136 
+17:45:58 nuevos 123304 123169 123292 
+17:46:06 nuevos 123130 123247 
+18:01:24 caliente: reparto 1/4
+18:01:25 nuevos 25157 123617 123585 124053 124017 123665 
+18:01:50 nuevos 123969 123885 123605 123773 123725 123753 
+18:02:09 nuevos 123813 123933 123609 123749 124029 
+18:02:27 nuevos 124013 124041 123821 123929 123837 123833 
+18:02:34 nuevos 123621 123917 123941 124049 123869 
+18:02:40 nuevos 124077 123777 124061 123909 
+18:03:06 nuevos 124005 123693 123801 123717 123593 
+18:03:24 nuevos 123653 123945 123893 123701 123729 
+18:03:32 nuevos 123857 123993 123789 
+18:03:38 nuevos 123825 124073 124037 123845 
+18:03:44 nuevos 123765 123761 
+18:03:50 nuevos 123905 123977 
+18:03:57 nuevos 123581 123657 
+18:04:04 nuevos 123981 123669 
+18:04:11 nuevos 123677 123957 124001 123897 123737 123645 
+18:04:17 nuevos 123641 123797 123873 123785 123681 
+18:04:23 nuevos 123689 123861 123629 123989 124085 123705 
+18:04:33 nuevos 123849 123965 123597 124025 123881 
+18:05:48 nuevos 990849 990845 990841 990837 990833 990829 
+18:06:25 nuevos 990825 990821 
+18:06:49 nuevos 990817 990813 990809 990805 
+18:07:10 nuevos 990801 990797 
+18:07:31 nuevos 990793 990789 
+18:07:37 nuevos 990785 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123691 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123871 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123643 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123643__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5484 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124018 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_124018__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5204 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123790 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123790__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5143 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+18:09:29 caliente: paquete b697651ec011 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+18:09:29 nuevos 124413 124417 124461 124453 124397 124361 
+18:09:35 nuevos 124341 
+18:09:42 nuevos 124457 
+18:09:48 nuevos 124441 124465 
+18:09:54 nuevos 124337 124485 124421 124433 
+18:10:02 nuevos 124437 124409 
+18:10:08 nuevos 124349 124477 124353 124425 
+18:10:14 nuevos 124429 124449 
+18:10:21 nuevos 124401 124445 
+18:10:29 nuevos 124389 124373 124381 124405 
+18:10:35 nuevos 124345 
+18:10:41 nuevos 124469 
+18:10:48 nuevos 124377 124473 124385 124369 124481 
+18:11:00 nuevos 124393 
+18:11:13 nuevos 124365 124357 124257 124233 124305 124121 
+18:11:19 nuevos 124205 124309 
+18:11:25 nuevos 124093 
+18:11:34 nuevos 124117 124105 124229 
+18:11:40 nuevos 124157 124129 124241 124189 
+18:11:57 nuevos 124141 124181 124313 124265 
+18:12:14 nuevos 124281 124237 124225 124261 124245 124277 
+18:12:35 nuevos 124293 124113 124217 124109 124253 124325 
+18:12:41 nuevos 124133 
+18:12:47 nuevos 124297 124289 
+18:12:53 nuevos 124273 
+18:12:59 nuevos 124165 124169 124089 
+18:13:06 nuevos 124161 
+18:13:13 nuevos 124097 124137 124213 124285 
+18:13:19 nuevos 124329 124321 124193 
+18:13:25 nuevos 124173 
+18:13:32 nuevos 124249 124197 124301 
+18:13:45 nuevos 124269 124209 124101 
+18:13:52 nuevos 124201 124177 124221 124145 
+18:13:58 nuevos 124317 
+18:14:06 nuevos 124333 124153 
+18:14:23 nuevos 124149 124125 124185 
+18:15:03 nuevos 124493 124501 124505 124489 124497 
+18:17:00 nuevos 124521 124513 124529 124533 124509 124517 
+18:17:24 nuevos 124525 
+18:21:06 nuevos 124597 124589 124593 
+18:23:07 nuevos 124561 124553 124545 124537 124541 124557 
+18:23:32 nuevos 124549 
+18:27:12 nuevos 124585 124569 124573 124581 124577 124565 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123691 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123871 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123643 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123643__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5484 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124018 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_124018__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5204 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123790 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123790__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5143 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+18:51:11 caliente: paquete b91241df9641 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+19:27:03 parada por control
+fin 19:27:05;       3 NO_PASA_COMPROBACIONES      56 PR_AJENO_ANTES_1      11 PR_AJENO_ANTES_2       3 PR_AJENO_ANTES_3      12 PR_AJENO_ANTES_4       6 PR_AJENO_ANTES_5       8 PR_AJENO_ANTES_6       4 PR_AJENO_ANTES_7       1 PR_AJENO_ANTES_8       1 PR_AJENO_TRAS_COMPILAR_1       2 PUSH_FALLO      14 SIMULACRO_OK       4 SUBIDO 
+
+== 19:27:05 RES
+      3 NO_PASA_COMPROBACIONES
+     56 PR_AJENO_ANTES_1
+     11 PR_AJENO_ANTES_2
+      3 PR_AJENO_ANTES_3
+     12 PR_AJENO_ANTES_4
+      6 PR_AJENO_ANTES_5
+      8 PR_AJENO_ANTES_6
+      4 PR_AJENO_ANTES_7
+      1 PR_AJENO_ANTES_8
+      1 PR_AJENO_TRAS_COMPILAR_1
+      2 PUSH_FALLO
+     14 SIMULACRO_OK
+      4 SUBIDO
+L-meta-990825	SIMULACRO_OK	40
+L-meta-990817	SIMULACRO_OK	23
+L-meta-990805	SIMULACRO_OK	26
+L-meta-990821	SIMULACRO_OK	71
+L-meta-990809	PR_AJENO_ANTES_1	41
+L-meta-990793	SIMULACRO_OK	16
+L-meta-990801	PR_AJENO_ANTES_1	41
+L-meta-990797	PR_AJENO_ANTES_1	41
+L-meta-990785	SIMULACRO_OK	14
+L-meta-990789	SIMULACRO_OK	19
+L-meta-124257	PR_AJENO_ANTES_2	1
+L-meta-124105	PR_AJENO_ANTES_1	1
+L-meta-124297	PR_AJENO_ANTES_1	0
+L-meta-124545	SUBIDO 18:25:22	132
+L-meta-124541	SUBIDO 18:26:03	173
+== PUSH_ERR
+17:41:31 L-meta-123871 intento 2:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+17:41:36 L-meta-123871 intento 3:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+17:41:43 L-meta-123871 intento 4:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+== GEN
+      1 STATUS NO SA
+    303 STATUS NO U=
+      1 STATUS NO fi
+      3 STATUS NO si
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK M=
+     77 STATUS OK V=
+      1 STATUS OK b=
+     38 STATUS OK m=
+      2 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+18:27:22	124581	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=14 sub_nd=1294005 top_nd=80000 valor_activa	10
+18:27:25	124569	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=2046782 top_nd=80000 valor_activa	13
+18:27:25	124573	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=1977636 top_nd=80000 valor_activa	13
+18:27:28	124577	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=2525013 top_nd=80000 valor_activa	16
+18:27:28	124585	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=14 sub_nd=2470659 top_nd=80000 valor_activa	16
