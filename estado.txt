@@ -1,0 +1,259 @@
+upstream eb12a00cc0 Land 208 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 536 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+vigia hasta 09:17:22
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+21:37:29 caliente: paquete ff4e1037f65c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+21:37:29 nuevos 124707 124711 124835 124679 124783 124871 
+21:37:35 nuevos 124791 124843 124767 124731 124803 
+21:37:41 nuevos 124683 124759 124795 124727 
+21:37:47 nuevos 124847 124747 124811 124739 124775 
+21:37:53 nuevos 124723 124815 124763 124851 124755 124719 
+21:37:59 nuevos 124703 124787 124779 124735 124743 124855 
+21:38:06 nuevos 124695 124807 124771 124799 124823 124875 
+21:38:12 nuevos 124691 124863 124699 124867 124859 124751 
+21:38:18 nuevos 124819 124839 124687 124831 124827 124715 
+21:38:26 nuevos 124631 124659 124635 124655 124663 124627 
+21:38:32 nuevos 124671 124667 124643 124639 124651 
+21:38:37 nuevos 124675 124647 124611 124619 
+21:38:43 nuevos 124623 124615 124603 124607 
+21:38:50 nuevos 25467 
+22:00:08 nuevos 993247 993243 993239 993235 993231 993227 
+22:00:14 nuevos 993223 993219 993215 
+22:00:20 nuevos 993211 993207 993203 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-124635 PR_AJENO_ANTES_3 1 | visto 21:38:26 | busca: 3
+marcas L-meta-124627 PR_AJENO_ANTES_1 1 | visto 21:38:26 | busca: 1
+marcas L-meta-124659 PR_AJENO_ANTES_2 1 | visto 21:38:26 | busca: 2
+marcas L-meta-993235 SIMULACRO_OK 141 | visto 22:00:08 | 
+prs_rec cache: no existe todavia
+22:07:10 caliente: paquete 0f9d64b04b8b valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-124635 PR_AJENO_ANTES_3 1 | visto 21:38:26 | busca: 3
+marcas L-meta-124627 PR_AJENO_ANTES_1 1 | visto 21:38:26 | busca: 1
+marcas L-meta-124659 PR_AJENO_ANTES_2 1 | visto 21:38:26 | busca: 2
+marcas L-meta-993235 SIMULACRO_OK 141 | visto 22:00:08 | 
+prs_rec cache: no existe todavia
+22:13:30 caliente: paquete 4c51b90d0ee1 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:39:52 nuevos 991007 991003 990999 990995 990991 990987 
+22:40:13 nuevos 990983 
+22:40:25 nuevos 990979 
+22:40:38 nuevos 990975 
+22:40:44 nuevos 990971 
+22:40:53 nuevos 990967 990963 
+22:40:59 nuevos 990959 
+22:41:06 nuevos 990955 
+22:41:12 nuevos 990951 
+22:41:18 nuevos 990947 990943 
+22:41:24 nuevos 990939 990935 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+busca_err 22:41:06 busca error api 1 L-meta-990955
+busca_err 22:41:07 busca error api 1 L-meta-990959
+marcas L-meta-990983 SIMULACRO_OK 35 | visto 22:40:13 | 
+marcas L-meta-990979 SIMULACRO_OK 27 | visto 22:40:25 | 
+marcas L-meta-991007 SIMULACRO_OK 50 | visto 22:39:52 | 
+marcas L-meta-990963 SIMULACRO_OK 15 | visto 22:40:53 | 
+marcas L-meta-990975 SIMULACRO_OK 28 | visto 22:40:38 | 
+marcas L-meta-990967 SIMULACRO_OK 21 | visto 22:40:53 | 
+marcas L-meta-990951 SIMULACRO_OK 8 | visto 22:41:12 | 
+marcas L-meta-990947 SIMULACRO_OK 5 | visto 22:41:18 | 
+marcas L-meta-990943 SIMULACRO_OK 5 | visto 22:41:18 | 
+marcas L-meta-990971 SIMULACRO_OK 50 | visto 22:40:44 | 
+marcas L-meta-990955 SIMULACRO_OK 29 | visto 22:41:06 | 
+marcas L-meta-990939 SIMULACRO_OK 9 | visto 22:41:24 | 
+marcas L-meta-990935 SIMULACRO_OK 14 | visto 22:41:24 | 
+marcas L-meta-990959 SIMULACRO_OK 45 | visto 22:40:59 | 
+prs_rec cache: no existe todavia
+22:41:57 caliente: paquete 3dbcd1d61a2a valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:41:57 nuevos 6155 6175 6263 5383 5283 5931 
+22:42:04 nuevos 5939 5903 5275 
+22:43:23 nuevos 5519 
+22:43:29 nuevos 6119 
+22:43:36 nuevos 5919 5651 
+22:43:42 nuevos 5355 6035 
+22:43:49 nuevos 5859 5479 
+22:43:55 nuevos 5587 
+22:44:06 nuevos 6287 
+22:44:13 nuevos 5867 
+22:45:08 nuevos 6135 
+22:45:16 nuevos 5751 
+22:45:23 nuevos 6027 
+22:45:30 nuevos 5543 
+22:46:11 caliente: reparto 7/8
+22:46:20 nuevos 5679 
+22:46:28 nuevos 5759 
+22:46:42 nuevos 5575 5687 
+22:46:56 nuevos 5791 
+22:47:04 nuevos 5943 5535 5327 5391 
+22:47:13 nuevos 5711 6007 6087 5423 
+22:51:13 parada por control
+fin 22:51:15;       3 DIFF_RARO       1 NO_PASA_COMPROBACIONES      14 PR_AJENO_ANTES_1       4 PR_AJENO_ANTES_2       2 PR_AJENO_ANTES_3      20 SIMULACRO_OK       8 SUBIDO 
+
+== 22:51:15 RES
+      3 DIFF_RARO
+      1 NO_PASA_COMPROBACIONES
+     14 PR_AJENO_ANTES_1
+      4 PR_AJENO_ANTES_2
+      2 PR_AJENO_ANTES_3
+     20 SIMULACRO_OK
+      8 SUBIDO
+L-lib-5759	PR_AJENO_ANTES_2	1
+L-lib-5859	SUBIDO 22:46:36	167
+L-lib-5687	PR_AJENO_ANTES_1	1
+L-lib-5791	PR_AJENO_ANTES_1	1
+L-lib-5867	SUBIDO 22:46:58	165
+L-lib-5543	SUBIDO 22:47:01	91
+L-lib-5903	SUBIDO 22:47:03	299
+L-lib-5535	PR_AJENO_ANTES_1	1
+L-lib-5327	PR_AJENO_ANTES_2	1
+L-lib-5939	SUBIDO 22:47:12	308
+L-lib-5423	PR_AJENO_ANTES_2	1
+L-lib-6087	PR_AJENO_ANTES_1	1
+L-lib-6007	NO_PASA_COMPROBACIONES	6
+L-lib-5575	SUBIDO 22:47:54	72
+L-lib-5391	SUBIDO 22:48:19	75
+== PUSH_ERR
+22:46:26 L-lib-5867 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       345148db30a94a8aa693dfbdf71d46607c51240b -> L-lib-5867 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+22:47:54 L-lib-5391 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+22:48:00 L-lib-5391 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+     12 STATUS NO CA
+      1 STATUS NO Ru
+      8 STATUS NO SA
+     54 STATUS NO U=
+      9 STATUS NO no
+      2 STATUS NO si
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK M=
+     29 STATUS OK N=
+      9 STATUS OK V=
+      1 STATUS OK b=
+      1 STATUS OK m=
+      6 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+22:47:04	5327	STATUS OK N=12 usados=12 primos=26 813 bytes 0.00s subcubo	0
+22:47:13	6087	STATUS OK N=12 usados=12 primos=25 813 bytes 0.00s subcubo	0
+22:47:13	5711	STATUS NO no encuentro cubierta con 15 (sat=False) subcubo	0
+22:47:13	6007	STATUS OK N=13 usados=13 primos=29 834 bytes 0.00s subcubo	0
+22:47:13	5423	STATUS OK N=16 usados=16 primos=32 896 bytes 0.00s subcubo	0
