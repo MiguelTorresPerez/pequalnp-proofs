@@ -1,0 +1,52 @@
+upstream 987cd8a6ae L-meta-97095 (#96607); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 269 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7v2 /tmp/fnot128_plan
+bin mono7v2 /tmp/dag6_plan
+vigia hasta 13:16:56
+01:40:04 nuevos 990220 990217 990214 990211 990208 990205 
+01:41:04 nuevos 990202 990199 990196 
+01:41:10 nuevos 990193 
+01:58:47 nuevos 996001 
+02:09:55 nuevos 996007 
+02:10:58 nuevos 996010 
+02:13:05 parada por control
+fin 02:13:07;       3 NO_PASA_COMPROBACIONES       8 SIMULACRO_OK 
+
+== 02:13:07 RES
+      3 NO_PASA_COMPROBACIONES
+      8 SIMULACRO_OK
+L-meta-990211	SIMULACRO_OK	55
+L-meta-990220	SIMULACRO_OK	58
+L-meta-990217	NO_PASA_COMPROBACIONES	59
+L-meta-990214	SIMULACRO_OK	61
+L-meta-990199	SIMULACRO_OK	4
+L-meta-990202	SIMULACRO_OK	4
+L-meta-990205	SIMULACRO_OK	66
+L-meta-990196	SIMULACRO_OK	4
+L-meta-990193	SIMULACRO_OK	10
+L-meta-990208	NO_PASA_COMPROBACIONES	602
+L-meta-996001	NO_PASA_COMPROBACIONES	601
+== PUSH_ERR
+== GEN
+      2 STATUS OK 19
+      7 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      2 STATUS OK si
+01:41:06	990196	STATUS OK size=14 G=14 K=6 bytes=16172 t=1.93s dos_salidas	2
+01:41:10	990193	STATUS OK V=7 antimono8	0
+01:58:52	996001	STATUS OK V=11 mono7v2	5
+02:09:57	996007	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.92s dos_salidas	2
+02:11:02	996010	STATUS OK V=11 mono7v2	4
