@@ -1,0 +1,27 @@
+upstream 8cb9fc5319 L-meta-97087 (#95357); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 261 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7v2 /tmp/fnot128_plan
+bin mono7v2 /tmp/dag6_plan
+vigia hasta 12:54:06
+01:14:08 nuevos 25014 25467 
+01:31:04 parada por control
+fin 01:31:06; 
+
+== 01:31:06 RES
+== PUSH_ERR
+== GEN
+      2 STATUS NO no
+01:14:43	25014	STATUS NO not_found_35.0s lado9	35
+01:14:43	25467	STATUS NO not_found_35.0s lado9	35
