@@ -1,0 +1,42 @@
+upstream bdcc3620f2 L-meta-95551 (#93473); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 363 s
+bin mono8 /tmp/fnot256_m8
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+vigia hasta 10:48:52
+23:08:54 nuevos 990159 990156 990153 990150 990147 990144 
+23:09:30 nuevos 990141 
+23:09:36 nuevos 25014 
+23:09:42 nuevos 25467 
+00:49:01 parada por control
+fin 00:49:03;       7 SIMULACRO_OK 
+
+== 00:49:03 RES
+      7 SIMULACRO_OK
+L-meta-990144	SIMULACRO_OK	32
+L-meta-990147	SIMULACRO_OK	37
+L-meta-990153	SIMULACRO_OK	47
+L-meta-990159	SIMULACRO_OK	51
+L-meta-990156	SIMULACRO_OK	53
+L-meta-990141	SIMULACRO_OK	17
+L-meta-990150	SIMULACRO_OK	58
+== PUSH_ERR
+== GEN
+      2 STATUS NO no
+      1 STATUS OK 20
+      3 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+23:08:54	990150	STATUS OK neg L_meta_990150 mode=nonmono_fnot nodes=8 bytes=219594 t=0.08s -> /pq/trabajo/gen/L_meta_990150.lean lit3	0
+23:08:56	990144	STATUS OK size=14 G=14 K=6 bytes=16172 t=1.93s dos_salidas	2
+23:09:31	990141	STATUS OK V=7 antimono8	1
+23:10:11	25014	STATUS NO not_found_35.0s lado7	35
+23:10:17	25467	STATUS NO not_found_35.0s lado7	35
