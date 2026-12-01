@@ -1,0 +1,410 @@
+upstream e0622a4282 L-lib-4686 (#130113); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 453 s
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 03:38:59
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+15:59:06 caliente: paquete 70220e4c1458 b2hull tablaN2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+15:59:06 nuevos 990689 990686 990683 990680 990677 990674 
+16:00:09 nuevos 990671 990668 990665 
+16:00:18 nuevos 990662 
+16:00:24 nuevos 990659 990656 
+16:00:31 nuevos 990653 
+16:00:37 nuevos 990650 990647 25157 
+16:01:13 nuevos 123467 123365 123116 123179 123173 
+16:01:20 nuevos 123308 123290 123296 123266 123167 
+16:01:26 nuevos 123110 123284 123122 123128 123191 123257 
+16:01:34 nuevos 123272 123134 123197 123224 123245 123209 
+16:01:41 nuevos 123203 123161 123236 123104 123152 
+16:01:47 nuevos 123302 123185 123098 
+16:01:55 nuevos 123278 123230 123146 123215 123251 123140 
+16:02:03 nuevos 5192 4865 5198 4985 
+16:02:10 nuevos 4871 4997 4787 
+16:02:16 nuevos 5135 4943 5021 4901 
+16:02:22 nuevos 4979 5003 4817 4931 4925 
+16:02:29 nuevos 4919 5177 4793 5093 5033 4967 
+16:02:35 nuevos 5069 5249 4859 4958 4961 5129 
+16:03:18 nuevos 990734 990731 990728 990725 990722 990719 
+16:03:44 nuevos 990716 
+16:03:53 nuevos 990713 
+16:04:00 nuevos 990710 990707 
+16:04:08 nuevos 990704 
+16:04:16 nuevos 990701 990698 990695 
+16:04:25 nuevos 990692 4913 5219 
+16:05:07 nuevos 4757 4763 4745 4769 4739 4781 
+16:05:15 nuevos 4775 122618 122852 122864 122684 122264 
+16:05:21 nuevos 122324 
+16:06:05 nuevos 122858 122834 122888 122468 122384 122552 
+16:06:11 nuevos 122630 
+16:06:18 nuevos 122942 122120 122192 121610 
+16:06:31 nuevos 121934 121760 121904 122048 
+16:06:37 nuevos 122174 121460 122018 122084 
+16:06:46 nuevos 121634 121748 121814 
+16:06:52 nuevos 121892 
+16:06:58 nuevos 121772 122210 
+16:07:07 nuevos 121604 122006 
+16:07:13 nuevos 122114 122204 
+16:07:19 nuevos 122180 121658 
+16:07:25 nuevos 121928 4652 4637 
+16:07:31 nuevos 4667 4613 4646 
+16:07:37 nuevos 4595 4709 4631 4625 4592 
+16:07:43 nuevos 4655 121328 121250 121046 121184 120794 
+16:07:50 nuevos 120890 120770 120752 
+16:07:56 nuevos 121028 120818 120824 120872 121058 
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+16:34:28 caliente: paquete 7d5c4cd3577b b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+16:38:14 nuevos 990782 990779 990776 990773 990770 990767 
+16:38:40 nuevos 990764 990761 
+16:38:49 nuevos 990758 990755 990752 
+16:38:55 nuevos 990749 
+16:39:03 nuevos 990746 990743 
+16:39:18 nuevos 990740 
+16:39:24 nuevos 990737 
+16:41:36 nuevos 993101 993098 993095 993092 993089 993086 
+16:41:53 nuevos 993083 993080 993077 
+16:42:00 nuevos 993074 
+16:42:07 nuevos 993071 
+16:42:13 nuevos 993068 993065 
+16:42:36 nuevos 993062 993059 
+16:42:44 nuevos 993056 993053 
+16:42:50 nuevos 993050 
+16:43:25 nuevos 993047 
+16:43:33 nuevos 993044 
+16:43:54 nuevos 993041 993038 
+16:44:09 nuevos 993035 
+16:44:34 nuevos 993032 
+16:44:40 nuevos 993029 
+16:44:58 nuevos 993026 993023 993020 
+16:45:05 nuevos 993017 
+16:45:24 nuevos 993014 993011 
+16:45:46 nuevos 993008 993005 
+16:46:02 nuevos 993002 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+17:07:24 caliente: paquete 21ca014f6bb6 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:07:24 nuevos 123731 123899 123887 124058 123884 123890 
+17:07:30 nuevos 123809 123719 124025 123662 123722 123797 
+17:07:37 nuevos 123749 123905 123800 
+17:07:44 nuevos 123650 123743 
+17:07:51 nuevos 124046 
+17:07:58 nuevos 124043 123794 123638 
+17:08:05 nuevos 124049 123629 123908 123647 
+17:08:11 nuevos 124040 123656 
+17:08:48 nuevos 123953 123950 
+17:09:11 nuevos 123674 123947 
+17:09:18 nuevos 123824 123896 123971 
+17:09:25 nuevos 124061 123710 123668 123755 
+17:09:32 nuevos 123713 123746 123902 123734 
+17:10:21 nuevos 123659 124052 123716 123821 123944 123725 
+17:10:29 nuevos 123806 124034 123653 124073 123929 
+17:10:35 nuevos 123959 123791 123938 123671 
+17:11:17 nuevos 123881 123815 124028 123878 123779 
+17:11:27 nuevos 123737 
+17:11:33 nuevos 123968 123818 123632 
+17:11:39 nuevos 123956 123974 123782 
+17:11:45 nuevos 123752 123728 124067 
+17:11:52 nuevos 123785 
+17:11:58 nuevos 123875 
+17:12:05 nuevos 123776 123914 
+17:12:12 nuevos 124055 
+17:12:18 nuevos 123893 
+17:12:24 nuevos 123962 123917 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+17:12:34 caliente: paquete 1ca031f9d48a valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:12:34 nuevos 123626 
+17:12:59 nuevos 123920 
+17:13:31 nuevos 123935 123740 
+17:13:37 nuevos 123641 123923 
+17:13:43 nuevos 124070 123788 
+17:13:50 nuevos 123941 123635 
+17:13:56 nuevos 123665 
+17:14:04 nuevos 123803 123926 123932 123911 
+17:14:10 nuevos 123965 124064 123977 123812 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 99
+17:14:39 caliente: paquete 2df60b2ac03d valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:14:39 nuevos 123914 123917 123959 
+17:14:46 nuevos 124040 
+17:14:53 nuevos 123998 
+17:15:01 nuevos 123803 
+17:15:08 nuevos 123932 
+17:15:14 nuevos 123740 
+17:15:20 nuevos 123788 
+17:15:28 nuevos 123776 
+17:15:42 nuevos 124070 
+17:15:48 nuevos 123656 124043 
+17:15:54 nuevos 123719 123644 
+17:16:28 nuevos 123968 
+17:16:34 nuevos 123878 123725 
+17:17:20 nuevos 123746 
+17:17:26 nuevos 123974 
+17:18:08 nuevos 123749 123752 
+17:18:15 nuevos 123884 
+17:18:21 nuevos 123950 
+17:18:27 nuevos 123944 
+17:18:33 nuevos 123743 
+17:18:40 nuevos 123947 
+17:18:46 nuevos 123713 
+17:18:53 nuevos 123890 
+17:19:13 nuevos 123908 123782 
+17:19:33 nuevos 123653 123875 
+17:19:39 nuevos 123755 
+17:19:46 nuevos 124010 123737 
+17:19:54 nuevos 123995 124061 
+17:20:03 nuevos 123962 124052 
+17:20:21 nuevos 123911 124001 123824 
+17:20:27 nuevos 123923 124064 
+17:20:35 nuevos 123881 
+17:20:53 nuevos 123662 123734 123986 123920 123722 123647 
+17:21:00 nuevos 123812 123821 123806 124013 
+17:21:25 nuevos 123818 124025 123707 123650 123956 
+17:21:49 nuevos 123902 123800 123629 123965 123674 
+17:21:55 nuevos 123785 123893 124004 124007 
+17:22:08 nuevos 123665 123815 124049 123791 
+17:22:14 nuevos 123779 124058 123668 
+17:22:20 nuevos 123635 123641 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123662 NO_PASA_COMPROBACIONES | REFUSED: line 87: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## REFUSED: line 88: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## NO_PASA_COMPROBACIONES ## 'PEqualNP.Outside.V_meta_123662__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True}
+diag L-meta-123953 NO_PASA_COMPROBACIONES | {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 86: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## REFUSED: line 87: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## REFUSED: line 88: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## NO_PASA_COMPROBACIONES
+diag L-meta-123878 NO_PASA_COMPROBACIONES | NO_PASA_COMPROBACIONES ## 'PEqualNP.Outside.V_meta_123878__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## ENCOLADO ## SUBIDO 17:20:17
+diag L-meta-123752 NO_PASA_COMPROBACIONES | REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 17:20:40
+diag L-meta-124034 NO_PASA_COMPROBACIONES | {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 86: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## REFUSED: line 87: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## REFUSED: line 88: a declaration or command outside the file's own namespace (at the top level only imports, `open` lines, the four limit options, `namespace PEq ## NO_PASA_COMPROBACIONES
+diag L-meta-123626 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123626__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5246 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123635 NO_PASA_COMPROBACIONES | error: DEMASIADA_MEMORIA RSS 5019 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES ## busca: 1 ## PR_AJENO_ANTES_1
+diag L-meta-123644 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_rptYcmKg97P/pack/pack-a2f5f4a9e955e9b732b74b6ad95e34e ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_rptYcmKg97P/pack/pack-a2f5f4a ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       9ffa1509ae82a189fe9e4491f314b664e4a94599 -> L-meta-123644 (missing necessary objects) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+17:22:29 caliente: paquete 2d0e7dae152d valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:22:29 nuevos 123938 123809 124022 123971 124037 
+17:22:35 nuevos 123731 123794 123941 123953 
+17:22:42 nuevos 124031 123992 123638 123896 
+17:23:08 nuevos 123710 124016 124019 123905 
+17:23:14 nuevos 124067 123659 123926 124034 
+17:23:21 nuevos 123887 123716 123977 
+17:23:30 nuevos 123797 123935 123626 
+17:23:37 nuevos 123899 123671 123929 
+17:23:54 nuevos 123632 124055 123980 
+17:24:05 nuevos 124073 123989 124046 
+17:24:22 nuevos 123983 124028 123728 
+17:27:11 nuevos 123602 123593 123578 123623 123614 123611 
+17:27:25 nuevos 123584 
+17:27:38 nuevos 123599 
+17:27:58 nuevos 123587 
+17:28:16 nuevos 123590 123620 
+17:28:36 nuevos 123617 
+17:28:55 nuevos 123596 
+17:29:30 nuevos 123608 
+17:30:16 nuevos 123605 123575 
+17:30:24 nuevos 123581 
+17:31:14 nuevos 123773 
+17:31:20 nuevos 123770 
+17:31:27 nuevos 123761 123764 
+17:31:34 nuevos 123767 123758 
+17:33:20 nuevos 123695 123686 123677 123704 123689 
+17:33:28 nuevos 124079 123683 
+17:33:34 nuevos 123698 123701 123692 
+17:34:09 nuevos 124076 
+17:34:28 nuevos 123680 
+17:35:23 nuevos 124082 124085 
+17:39:29 nuevos 123851 123863 123830 123854 123866 123839 
+17:39:36 nuevos 123845 123842 
+17:39:50 nuevos 123848 
+17:40:18 nuevos 123827 
+17:40:44 nuevos 123860 
+17:41:07 nuevos 123857 
+17:41:13 nuevos 123869 
+17:41:54 nuevos 123872 
+17:42:08 nuevos 123836 123833 
+17:46:05 parada por control
+fin 17:46:07;      14 NO_PASA_COMPROBACIONES      37 PR_AJENO_ANTES_1      13 PR_AJENO_ANTES_2      31 PR_AJENO_ANTES_3       8 PR_AJENO_ANTES_4       4 PR_AJENO_ANTES_5       1 PR_AJENO_TRAS_COMPILAR_1       1 PUSH_FALLO      76 SIMULACRO_OK      25 SUBIDO 
+
+== 17:46:07 RES
+     14 NO_PASA_COMPROBACIONES
+     37 PR_AJENO_ANTES_1
+     13 PR_AJENO_ANTES_2
+     31 PR_AJENO_ANTES_3
+      8 PR_AJENO_ANTES_4
+      4 PR_AJENO_ANTES_5
+      1 PR_AJENO_TRAS_COMPILAR_1
+      1 PUSH_FALLO
+     76 SIMULACRO_OK
+     25 SUBIDO
+L-meta-123608	SUBIDO 17:32:06	155
+L-meta-123575	SUBIDO 17:32:27	131
+L-meta-123605	SUBIDO 17:33:06	169
+L-meta-123581	SUBIDO 17:33:08	155
+L-meta-123767	SUBIDO 17:34:37	182
+L-meta-123695	SUBIDO 17:36:36	195
+L-meta-123698	SUBIDO 17:36:39	184
+L-meta-123701	SUBIDO 17:36:43	187
+L-meta-123845	PR_AJENO_ANTES_1	41
+L-meta-123869	PR_AJENO_TRAS_COMPILAR_1	36
+L-meta-123851	SUBIDO 17:41:55	145
+L-meta-123842	SUBIDO 17:42:34	167
+L-meta-123827	SUBIDO 17:42:37	139
+L-meta-123839	SUBIDO 17:42:40	188
+L-meta-123866	SUBIDO 17:43:08	217
+== PUSH_ERR
+17:42:00 L-meta-123842 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       1dbb6c05cf92d4859b96266272289a03d6446c8d -> L-meta-123842 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+17:42:16 L-meta-123827 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+17:42:57 L-meta-123866 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+    201 STATUS NO U=
+     44 STATUS NO fa
+      1 STATUS NO fi
+     14 STATUS NO on
+     13 STATUS NO st
+      3 STATUS NO to
+      6 STATUS OK 19
+      1 STATUS OK 6 
+      1 STATUS OK 8 
+      1 STATUS OK 99
+     27 STATUS OK M=
+     86 STATUS OK V=
+      7 STATUS OK b=
+     68 STATUS OK m=
+      6 STATUS OK n=
+      3 STATUS OK ne
+      1 STATUS OK po
+      3 STATUS OK si
+17:41:12	123857	STATUS NO U=14: cota inferior 13 fuera de alcance (max 9) valor_activa	5
+17:41:14	123869	STATUS OK V=9 bytes=229291 valor_activa	1
+17:42:07	123872	STATUS NO U=10: sideneg2 no refuta 9 puertas y lado9 no encuentra circuito de 9 valor_activa	13
+17:42:13	123836	STATUS NO U=12: cota inferior 11 fuera de alcance (max 9) valor_activa	5
+17:42:13	123833	STATUS NO U=11: cota inferior 10 fuera de alcance (max 9) valor_activa	5
