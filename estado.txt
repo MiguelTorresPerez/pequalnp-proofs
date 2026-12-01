@@ -1,0 +1,343 @@
+upstream 4c6bc48929 L-lib-5090 (#131369); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 469 s
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 04:58:04
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 0
+17:18:11 caliente: paquete 2df60b2ac03d valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:18:11 nuevos 123657 123654 123642 123975 123972 123732 
+17:18:17 nuevos 123801 123984 123798 123915 
+17:18:23 nuevos 123885 123807 123714 
+17:18:29 nuevos 123945 123954 
+17:18:35 nuevos 123756 
+17:18:42 nuevos 123990 
+17:18:49 nuevos 123903 
+17:20:16 nuevos 123780 
+17:20:23 nuevos 123936 123918 
+17:20:29 nuevos 123804 
+17:20:37 nuevos 123744 
+17:20:52 nuevos 123966 
+17:21:04 nuevos 123876 
+17:21:12 nuevos 124011 
+17:21:19 nuevos 123888 
+17:21:37 nuevos 124023 
+17:21:49 nuevos 124032 
+17:21:55 nuevos 123912 
+17:22:13 nuevos 123999 124041 
+17:22:20 nuevos 123963 123789 123894 
+17:22:26 nuevos 124035 123900 123777 123879 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123714 PUSH_FALLO |  ! [rejected]              8c30b084c2c1e8a70ab3dca0a589dce60b5dba3a -> L-meta-123714 (non-fast-forward) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because a pushed branch tip is behind its remote ## hint: counterpart. Check out this branch and integrate the remote changes ## hint: (e.g. 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123903 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+17:22:36 caliente: paquete 2d0e7dae152d valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+17:22:36 nuevos 123948 124002 123630 124074 
+17:22:43 nuevos 123969 124014 123729 123924 124038 
+17:23:13 nuevos 123783 124062 123822 123786 123897 
+17:23:19 nuevos 123957 123993 123882 123978 123792 
+17:23:25 nuevos 123720 124065 123669 123636 123891 
+17:23:32 nuevos 124050 123741 
+17:23:40 nuevos 123942 123819 123660 124005 
+17:23:57 nuevos 123810 124017 123909 123708 123726 
+17:24:10 nuevos 123627 123711 123996 123939 123633 
+17:24:24 nuevos 123987 123666 124020 123651 123750 
+17:24:31 nuevos 124047 123921 123672 123735 123813 
+17:24:37 nuevos 123639 123960 123816 123933 
+17:24:46 nuevos 123747 124053 124059 123906 
+17:24:53 nuevos 123645 123663 124044 124008 123738 
+17:25:00 nuevos 123717 123981 
+17:25:07 nuevos 123795 124056 
+17:25:14 nuevos 123753 123927 123648 
+17:25:21 nuevos 123930 124071 123723 124068 
+17:25:40 nuevos 124029 124026 123951 123468 
+17:25:49 nuevos 123363 123366 123228 123201 
+17:25:55 nuevos 123102 123132 123255 123144 
+17:26:02 nuevos 123126 123234 123207 123189 
+17:26:08 nuevos 123264 123159 123120 
+17:26:15 nuevos 123114 123150 123294 123288 
+17:26:21 nuevos 123096 123249 123138 123165 
+17:26:55 nuevos 123222 
+17:27:04 nuevos 123243 123282 123300 123183 123306 123270 
+17:27:10 nuevos 123171 123195 123108 123213 123276 5133 
+17:27:16 nuevos 123579 123600 123576 123606 
+17:27:23 nuevos 123585 123615 
+17:27:42 nuevos 123591 123597 
+17:28:11 nuevos 123588 123612 
+17:28:27 nuevos 123603 
+17:28:42 nuevos 123609 
+17:28:51 nuevos 123624 
+17:28:58 nuevos 123621 
+17:30:14 nuevos 123618 
+17:30:34 nuevos 123582 
+17:30:55 nuevos 123594 25467 25014 
+17:31:24 nuevos 123768 123765 
+17:31:37 nuevos 123759 123771 
+17:31:44 nuevos 123774 123762 
+17:33:23 nuevos 123684 123681 123687 123699 123678 
+17:33:29 nuevos 123690 123696 123675 124077 
+17:34:08 nuevos 124080 123693 
+17:34:15 nuevos 123705 
+17:35:09 nuevos 123702 
+17:35:28 nuevos 124086 124083 
+17:39:13 nuevos 123873 123867 123843 123849 123834 123825 
+17:39:20 nuevos 123870 123864 123831 
+17:39:26 nuevos 123846 
+17:39:38 nuevos 123840 
+17:39:45 nuevos 123855 123861 
+17:39:52 nuevos 123858 123837 
+17:39:59 nuevos 123852 
+17:40:06 nuevos 123828 
+18:01:52 caliente: reparto 0/4
+18:01:53 nuevos 123812 123784 123644 123788 123632 123740 
+18:02:13 nuevos 123752 123772 123748 123860 124016 124052 
+18:02:35 nuevos 123640 123824 123656 124076 123776 124000 
+18:02:42 nuevos 123664 123616 123668 123832 123592 
+18:03:06 nuevos 123728 
+18:03:12 nuevos 124060 123884 123716 123692 123892 
+18:03:35 nuevos 123760 124064 123688 123916 123596 123680 
+18:03:41 nuevos 124040 123880 123944 124036 
+18:03:47 nuevos 123980 123976 123868 
+18:03:54 nuevos 123580 123904 123604 124028 
+18:04:02 nuevos 124072 
+18:04:10 nuevos 123700 123952 123908 
+18:04:16 nuevos 123920 123872 123808 
+18:04:22 nuevos 123992 123964 
+18:04:29 nuevos 123628 123856 123928 
+18:04:35 nuevos 123676 123896 123796 124084 123712 
+18:04:41 nuevos 123736 123608 123764 123704 123988 
+18:04:48 nuevos 123652 123724 123844 123836 124012 
+18:04:54 nuevos 123848 123800 124004 124048 123940 
+18:05:24 nuevos 123620 123584 123968 123956 123820 
+18:05:45 nuevos 990848 990844 990840 990836 990832 
+18:06:24 nuevos 990828 990824 990820 990816 
+18:06:47 nuevos 990812 990808 
+18:07:07 nuevos 990804 
+18:07:30 nuevos 990800 990796 990792 
+18:07:42 nuevos 990788 
+18:07:49 nuevos 990784 123932 124024 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123714 PUSH_FALLO |  ! [rejected]              8c30b084c2c1e8a70ab3dca0a589dce60b5dba3a -> L-meta-123714 (non-fast-forward) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because a pushed branch tip is behind its remote ## hint: counterpart. Check out this branch and integrate the remote changes ## hint: (e.g. 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123903 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123945 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123945__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5070 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123669 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123669__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5204 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124044 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_124044__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5585 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123600 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-123591 FALLO_COLA | REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## FALLO_COLA ## FALLO_COLA
+diag L-meta-123597 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123597__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5100 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+18:09:20 caliente: paquete b697651ec011 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+18:09:20 nuevos 124444 124344 124464 124352 124452 124372 
+18:09:26 nuevos 124420 124440 
+18:09:33 nuevos 124468 124424 124364 124340 
+18:09:39 nuevos 124400 124476 124348 
+18:09:46 nuevos 124380 124360 
+18:09:52 nuevos 124456 124472 
+18:09:58 nuevos 124368 
+18:10:06 nuevos 124404 124408 124388 124384 124436 
+18:10:12 nuevos 124432 124416 
+18:10:27 nuevos 124392 124480 124376 
+18:10:34 nuevos 124396 
+18:10:40 nuevos 124460 124356 
+18:10:46 nuevos 124428 124412 124484 
+18:10:53 nuevos 124448 124292 124260 124164 124248 
+18:10:59 nuevos 124228 124232 124240 124104 
+18:11:06 nuevos 124132 
+18:11:13 nuevos 124148 124272 
+18:11:21 nuevos 124192 124100 124180 124168 
+18:11:27 nuevos 124124 124304 124112 124336 
+18:11:34 nuevos 124288 124328 
+18:11:40 nuevos 124092 124324 124312 
+18:11:52 nuevos 124256 124316 124320 124296 
+18:12:18 nuevos 124224 124088 124152 124236 124216 124308 
+18:12:39 nuevos 124212 124172 124108 124276 124120 
+18:12:45 nuevos 124252 124200 
+18:12:51 nuevos 124268 124160 
+18:12:57 nuevos 124184 124220 
+18:13:05 nuevos 124284 124332 
+18:13:11 nuevos 124264 124140 124300 124244 
+18:13:17 nuevos 124096 124176 
+18:13:23 nuevos 124188 124116 124208 
+18:13:30 nuevos 124280 124136 124156 124128 
+18:13:44 nuevos 124144 124196 124204 
+18:15:05 nuevos 124500 124496 124492 124504 124488 124508 
+18:17:23 nuevos 124520 124524 124536 124516 124532 124512 
+18:17:40 nuevos 124528 
+18:21:06 nuevos 124596 124592 124588 
+18:23:12 nuevos 124552 124544 124548 124560 124540 124556 
+18:26:55 nuevos 124568 124584 124564 124580 124572 124576 
+18:30:59 nuevos 5092 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+diag L-meta-123714 PUSH_FALLO |  ! [rejected]              8c30b084c2c1e8a70ab3dca0a589dce60b5dba3a -> L-meta-123714 (non-fast-forward) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because a pushed branch tip is behind its remote ## hint: counterpart. Check out this branch and integrate the remote changes ## hint: (e.g. 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123903 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+diag L-meta-123945 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123945__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5070 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123669 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123669__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5204 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124044 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_124044__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5585 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-123600 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-123591 FALLO_COLA | REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## FALLO_COLA ## FALLO_COLA
+diag L-meta-123597 NO_PASA_COMPROBACIONES | 'PEqualNP.Outside.V_meta_123597__k10' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 5100 MB > 5000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+18:51:26 caliente: paquete b91241df9641 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+19:09:02 parada por control
+fin 19:09:04;       1 FALLO_COLA       1 NO_APARECE_EN_LISTA       4 NO_PASA_COMPROBACIONES      46 PR_AJENO_ANTES_1       4 PR_AJENO_ANTES_2       5 PR_AJENO_ANTES_3       6 PR_AJENO_ANTES_4      11 PR_AJENO_ANTES_5       4 PR_AJENO_ANTES_6       2 PR_AJENO_ANTES_7       1 PR_AJENO_ANTES_8       7 PR_AJENO_TRAS_COMPILAR_1       3 PUSH_FALLO      15 SIMULACRO_OK      13 SUBIDO 
+
+== 19:09:04 RES
+      1 FALLO_COLA
+      1 NO_APARECE_EN_LISTA
+      4 NO_PASA_COMPROBACIONES
+     46 PR_AJENO_ANTES_1
+      4 PR_AJENO_ANTES_2
+      5 PR_AJENO_ANTES_3
+      6 PR_AJENO_ANTES_4
+     11 PR_AJENO_ANTES_5
+      4 PR_AJENO_ANTES_6
+      2 PR_AJENO_ANTES_7
+      1 PR_AJENO_ANTES_8
+      7 PR_AJENO_TRAS_COMPILAR_1
+      3 PUSH_FALLO
+     15 SIMULACRO_OK
+     13 SUBIDO
+L-meta-990828	SIMULACRO_OK	46
+L-meta-990816	SIMULACRO_OK	48
+L-meta-990808	PR_AJENO_ANTES_1	41
+L-meta-990800	SIMULACRO_OK	18
+L-meta-990796	SIMULACRO_OK	18
+L-meta-990804	PR_AJENO_ANTES_1	41
+L-meta-990792	SIMULACRO_OK	17
+L-meta-990788	SIMULACRO_OK	9
+L-meta-990820	SIMULACRO_OK	93
+L-meta-990784	SIMULACRO_OK	11
+L-meta-124100	PR_AJENO_ANTES_1	1
+L-meta-124088	PR_AJENO_ANTES_1	1
+L-meta-124216	SUBIDO 18:14:30	132
+L-meta-124528	SUBIDO 18:18:46	66
+L-meta-5092	NO_APARECE_EN_LISTA	1226
+== PUSH_ERR
+18:14:15 L-meta-124216 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       ac63957e55c902eec216884c87c14b45daac493b -> L-meta-124216 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+18:14:19 L-meta-124216 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+18:18:36 L-meta-124528 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+      2 STATUS NO SA
+    304 STATUS NO U=
+      1 STATUS NO fa
+      1 STATUS NO fi
+      4 STATUS NO no
+      6 STATUS NO si
+      2 STATUS OK 19
+      1 STATUS OK 8 
+      1 STATUS OK 99
+      1 STATUS OK M=
+     78 STATUS OK V=
+      2 STATUS OK b=
+     34 STATUS OK m=
+      2 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+18:27:02	124576	STATUS NO U=15 cota inferior 14: STATUS NO CAP root_lb=14 sub_nd=913334 top_nd=80000 valor_activa	7
+18:27:14	124584	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=3331715 top_nd=80000 valor_activa	19
+18:27:15	124580	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=2976290 top_nd=80000 valor_activa	20
+18:27:15	124572	STATUS NO U=17 cota inferior 16: STATUS NO CAP root_lb=15 sub_nd=3193594 top_nd=80000 valor_activa	20
+18:31:00	5092	STATUS OK b=7 m=4 neg L=3 bytes=6121 b2hull	1
