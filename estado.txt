@@ -1,0 +1,496 @@
+upstream dae51e37af L-meta-123321 (#132001); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 515 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+vigia hasta 09:52:19
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+prs_rec cache: no existe todavia
+22:12:25 caliente: paquete 0f9d64b04b8b valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:12:25 nuevos 993249 993245 993241 993237 993233 993229 
+22:12:29 nuevos 993225 
+22:12:33 nuevos 993221 993217 
+22:12:37 nuevos 993213 993209 993205 993201 
+22:12:40 nuevos 25157 124877 
+22:12:44 nuevos 124721 
+22:12:48 nuevos 124821 
+22:12:52 nuevos 124801 
+22:12:56 nuevos 124817 
+22:13:07 nuevos 124865 124809 124681 
+22:13:15 nuevos 124753 124841 124833 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-993233 SIMULACRO_OK 57 | visto 22:12:25 | T busca 22:12:31 ; T compilado 22:13:22
+marcas L-meta-993209 SIMULACRO_OK 45 | visto 22:12:37 | T busca 22:12:39 ; T compilado 22:13:22
+prs_rec cache 217 PR; refrescada hace 48 s; cubre 2748 s
+22:13:26 caliente: paquete 4c51b90d0ee1 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:13:26 nuevos 124773 124741 124717 124733 124777 
+22:13:31 nuevos 124705 124805 124853 124729 124761 
+22:13:37 nuevos 124857 124797 124813 124765 
+22:13:42 nuevos 124789 124785 124861 124757 
+22:13:45 nuevos 124781 
+22:13:48 nuevos 124845 124737 124709 124793 124837 
+22:13:51 nuevos 124725 
+22:13:54 nuevos 124849 124873 124697 124689 124693 
+22:13:57 nuevos 124701 
+22:14:01 nuevos 124829 124769 124825 
+22:14:06 nuevos 124713 
+22:14:09 nuevos 124685 124745 124749 
+22:14:12 nuevos 124869 124677 124625 
+22:14:15 nuevos 124609 124605 124617 
+22:14:18 nuevos 124621 
+22:39:53 nuevos 991005 991001 990997 990993 990989 990985 
+22:40:20 nuevos 990981 
+22:40:26 nuevos 990977 
+22:40:39 nuevos 990973 990969 
+22:40:48 nuevos 990965 
+22:40:55 nuevos 990961 
+22:40:58 nuevos 990957 
+22:41:05 nuevos 990953 
+22:41:11 nuevos 990949 
+22:41:14 nuevos 990945 
+22:41:20 nuevos 990941 
+22:41:23 nuevos 990937 990933 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+marcas L-meta-990981 SIMULACRO_OK 31 | visto 22:40:20 | T busca 22:40:22 ; T compilado 22:40:51
+marcas L-meta-990977 SIMULACRO_OK 29 | visto 22:40:26 | T busca 22:40:29 ; T compilado 22:40:56
+marcas L-meta-991005 SIMULACRO_OK 56 | visto 22:39:53 | T busca 22:40:06 ; T compilado 22:41:01
+marcas L-meta-990961 SIMULACRO_OK 15 | visto 22:40:55 | T busca 22:40:57 ; T compilado 22:41:10
+marcas L-meta-990965 SIMULACRO_OK 24 | visto 22:40:48 | T busca 22:40:49 ; T compilado 22:41:12
+marcas L-meta-990949 SIMULACRO_OK 9 | visto 22:41:11 | T busca 22:41:14 ; T compilado 22:41:20
+marcas L-meta-990945 SIMULACRO_OK 6 | visto 22:41:14 | T busca 22:41:16 ; T compilado 22:41:21
+marcas L-meta-990973 SIMULACRO_OK 35 | visto 22:40:39 | T busca 22:40:49 ; T compilado 22:41:22
+marcas L-meta-990941 SIMULACRO_OK 8 | visto 22:41:20 | T busca 22:41:24 ; T compilado 22:41:30
+marcas L-meta-990969 SIMULACRO_OK 54 | visto 22:40:39 | T busca 22:40:42 ; T compilado 22:41:34
+marcas L-meta-990937 SIMULACRO_OK 10 | visto 22:41:23 | T busca 22:41:26 ; T compilado 22:41:34
+marcas L-meta-990953 SIMULACRO_OK 30 | visto 22:41:05 | T busca 22:41:08 ; T compilado 22:41:35
+marcas L-meta-990933 SIMULACRO_OK 13 | visto 22:41:23 | T busca 22:41:24 ; T compilado 22:41:37
+marcas L-meta-990957 SIMULACRO_OK 47 | visto 22:40:58 | T busca 22:41:08 ; T compilado 22:41:52
+prs_rec cache 283 PR; refrescada hace 32 s; cubre 2732 s
+22:41:56 caliente: paquete 3dbcd1d61a2a valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:41:56 nuevos 5665 5377 5745 5565 6281 5541 
+22:41:59 nuevos 5477 
+22:42:02 nuevos 6089 
+22:42:18 nuevos 5797 
+22:42:34 nuevos 5949 
+22:42:43 nuevos 5597 
+22:42:45 nuevos 5865 5581 
+22:42:48 nuevos 5961 
+22:42:51 nuevos 5433 
+22:42:56 nuevos 5941 5733 
+22:43:00 nuevos 6277 
+22:43:06 nuevos 5601 
+22:43:15 nuevos 5461 
+22:43:18 nuevos 5785 6177 
+22:43:21 nuevos 6225 5693 
+22:43:23 nuevos 5753 
+22:43:26 nuevos 6093 
+22:43:29 nuevos 5637 
+22:43:32 nuevos 6285 
+22:43:35 nuevos 5389 
+22:43:50 nuevos 5885 
+22:43:52 nuevos 5445 
+22:43:57 nuevos 5517 
+22:44:18 nuevos 6065 
+22:44:21 nuevos 6213 
+22:44:33 nuevos 5453 
+22:44:35 nuevos 5673 5521 6025 
+22:44:38 nuevos 6265 5765 
+22:44:42 nuevos 6005 
+22:45:06 nuevos 6069 
+22:45:09 nuevos 5613 5481 
+22:45:12 nuevos 5489 5401 
+22:45:15 nuevos 6113 6033 
+22:45:18 nuevos 6081 5841 
+22:45:21 nuevos 5537 
+22:45:24 nuevos 6169 
+22:45:27 nuevos 5629 6217 
+22:45:30 nuevos 5717 6221 5661 
+22:45:33 nuevos 6129 5657 
+22:45:36 nuevos 5789 
+22:45:39 nuevos 5397 
+22:45:59 nuevos 5645 
+22:46:03 nuevos 6105 5625 
+22:46:06 nuevos 5549 6197 
+22:46:24 nuevos 5585 
+22:46:27 nuevos 6133 
+22:46:45 nuevos 5833 
+22:46:48 nuevos 5889 
+22:46:51 nuevos 5529 
+22:46:54 nuevos 5457 6117 
+22:46:57 nuevos 5653 
+22:47:00 caliente: reparto 5/8
+22:47:01 nuevos 6229 
+22:52:12 caliente: reparto 1/4
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+tiempos L-lib-6197 SUBIDO 22:46:44 38 | enunciado 22:46:06 gen 22:46:06 compilado 22:46:11 guard 22:46:12 push 22:46:30 fin 22:46:44 | T busca 22:46:06 ## T compilado 22:46:11 ## 'PEqualNP.Outside.L_lib_6197' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:17 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:46:44
+tiempos L-lib-5613 SUBIDO 22:46:53 104 | enunciado 22:45:09 gen 22:45:09 compilado 22:45:15 guard 22:45:15 push 22:46:40 fin 22:46:53 | T busca 22:45:10 ## T compilado 22:45:15 ## 'PEqualNP.Outside.L_lib_5613' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:17 ## T antes_push 22:45:20 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo
+tiempos L-lib-6081 SUBIDO 22:47:19 121 | enunciado 22:45:18 gen 22:45:18 compilado 22:45:24 guard 22:45:24 push 22:46:43 fin 22:47:19 | T busca 22:45:19 ## T compilado 22:45:24 ## 'PEqualNP.Outside.L_lib_6081' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:26 ## T antes_push 22:45:28 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-lib-6129 SUBIDO 22:47:22 109 | enunciado 22:45:33 gen 22:45:33 compilado 22:45:39 guard 22:45:39 push 22:46:47 fin 22:47:22 | T busca 22:45:34 ## T compilado 22:45:39 ## 'PEqualNP.Outside.L_lib_6129' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:39 ## T antes_push 22:46:17 ## remote:  ## remote: Create a pull request for 'L-lib-6129' on GitHub by visiting:  ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-6133 SUBIDO 22:47:25 58 | enunciado 22:46:27 gen 22:46:27 compilado 22:46:32 guard 22:46:33 push 22:46:48 fin 22:47:25 | T busca 22:46:27 ## T compilado 22:46:32 ## 'PEqualNP.Outside.L_lib_6133' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:34 ## T antes_push 22:46:37 ## ENCOLADO ## SUBIDO 22:47:25
+tiempos L-lib-5625 SUBIDO 22:47:28 85 | enunciado 22:46:03 gen 22:46:03 compilado 22:46:10 guard 22:46:10 push 22:46:49 fin 22:47:28 | T busca 22:46:05 ## T compilado 22:46:10 ## 'PEqualNP.Outside.L_lib_5625' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:15 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote:  ## remote: Create a pull request for 'L-lib-5625' on GitHub by visiting: 
+tiempos L-lib-6117 SUBIDO 22:47:31 37 | enunciado 22:46:54 gen 22:46:54 compilado 22:46:59 guard 22:47:00 push 22:47:23 fin 22:47:31 | T busca 22:46:54 ## T compilado 22:46:59 ## 'PEqualNP.Outside.L_lib_6117' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:00 ## T antes_push 22:47:04 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:47:31
+tiempos L-lib-6229 SUBIDO 22:47:34 33 | enunciado 22:47:01 gen 22:47:01 compilado 22:47:07 guard 22:47:07 push 22:47:24 fin 22:47:34 | T busca 22:47:02 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6229' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:07 ## T antes_push 22:47:11 ## ENCOLADO ## SUBIDO 22:47:34
+marcas L-lib-6105 PR_AJENO_ANTES_1 2 | visto 22:46:03 | busca: 1
+marcas L-lib-5549 SUBIDO 22:46:23 17 | visto 22:46:06 | T busca 22:46:06 ; T compilado 22:46:11 ; T comprobado 22:46:12 ; T antes_push 22:46:14
+marcas L-lib-5585 PR_AJENO_ANTES_1 1 | visto 22:46:24 | busca: 1
+marcas L-lib-6197 SUBIDO 22:46:44 38 | visto 22:46:06 | T busca 22:46:06 ; T compilado 22:46:11 ; T comprobado 22:46:12 ; T antes_push 22:46:17
+marcas L-lib-5529 PR_AJENO_ANTES_1 2 | visto 22:46:51 | busca: 1
+marcas L-lib-5613 SUBIDO 22:46:53 104 | visto 22:45:09 | T busca 22:45:10 ; T compilado 22:45:15 ; T comprobado 22:45:17 ; T antes_push 22:45:20
+marcas L-lib-5457 PR_AJENO_ANTES_1 0 | visto 22:46:54 | busca: 1
+marcas L-lib-5653 PR_AJENO_ANTES_1 1 | visto 22:46:57 | busca: 1
+marcas L-lib-6081 SUBIDO 22:47:19 121 | visto 22:45:18 | T busca 22:45:19 ; T compilado 22:45:24 ; T comprobado 22:45:26 ; T antes_push 22:45:28
+marcas L-lib-6129 SUBIDO 22:47:22 109 | visto 22:45:33 | T busca 22:45:34 ; T compilado 22:45:39 ; T comprobado 22:45:39 ; T antes_push 22:46:17
+marcas L-lib-6133 SUBIDO 22:47:25 58 | visto 22:46:27 | T busca 22:46:27 ; T compilado 22:46:32 ; T comprobado 22:46:34 ; T antes_push 22:46:37
+marcas L-lib-5625 SUBIDO 22:47:28 85 | visto 22:46:03 | T busca 22:46:05 ; T compilado 22:46:10 ; T comprobado 22:46:12 ; T antes_push 22:46:15
+marcas L-lib-6117 SUBIDO 22:47:31 37 | visto 22:46:54 | T busca 22:46:54 ; T compilado 22:46:59 ; T comprobado 22:47:00 ; T antes_push 22:47:04
+marcas L-lib-6229 SUBIDO 22:47:34 33 | visto 22:47:01 | T busca 22:47:02 ; T compilado 22:47:07 ; T comprobado 22:47:07 ; T antes_push 22:47:11
+prs_rec cache 560 PR; refrescada hace 305 s; cubre 3005 s
+22:52:14 selecciona: reparto por hash instalado
+22:52:15 caliente: paquete e0fd70501436 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:52:15 nuevos 991007 990999 990992 990990 990986 990984 
+22:52:37 nuevos 990978 990971 
+22:52:43 nuevos 990967 
+22:52:57 nuevos 990959 
+22:53:04 nuevos 990952 
+22:53:07 nuevos 990950 990946 
+22:53:17 nuevos 990944 990938 124878 
+22:53:20 nuevos 124714 
+22:53:26 nuevos 124742 124850 
+22:53:29 nuevos 124698 
+22:53:32 nuevos 124691 124700 
+22:53:35 nuevos 124794 124775 124810 
+22:53:38 nuevos 124871 124723 
+22:53:41 nuevos 124687 124867 124831 
+22:53:43 nuevos 124806 124716 
+22:53:46 nuevos 124827 124838 124735 
+22:53:49 nuevos 124804 
+22:53:52 nuevos 124679 124812 124859 
+22:53:55 nuevos 124780 124844 
+22:53:58 nuevos 124819 124852 124754 
+22:54:02 nuevos 124756 124846 124782 
+22:54:05 nuevos 124728 124740 124796 
+22:54:08 nuevos 124763 124702 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+tiempos L-lib-6197 SUBIDO 22:46:44 38 | enunciado 22:46:06 gen 22:46:06 compilado 22:46:11 guard 22:46:12 push 22:46:30 fin 22:46:44 | T busca 22:46:06 ## T compilado 22:46:11 ## 'PEqualNP.Outside.L_lib_6197' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:17 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:46:44
+tiempos L-lib-5613 SUBIDO 22:46:53 104 | enunciado 22:45:09 gen 22:45:09 compilado 22:45:15 guard 22:45:15 push 22:46:40 fin 22:46:53 | T busca 22:45:10 ## T compilado 22:45:15 ## 'PEqualNP.Outside.L_lib_5613' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:17 ## T antes_push 22:45:20 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo
+tiempos L-lib-6081 SUBIDO 22:47:19 121 | enunciado 22:45:18 gen 22:45:18 compilado 22:45:24 guard 22:45:24 push 22:46:43 fin 22:47:19 | T busca 22:45:19 ## T compilado 22:45:24 ## 'PEqualNP.Outside.L_lib_6081' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:26 ## T antes_push 22:45:28 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-lib-6129 SUBIDO 22:47:22 109 | enunciado 22:45:33 gen 22:45:33 compilado 22:45:39 guard 22:45:39 push 22:46:47 fin 22:47:22 | T busca 22:45:34 ## T compilado 22:45:39 ## 'PEqualNP.Outside.L_lib_6129' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:39 ## T antes_push 22:46:17 ## remote:  ## remote: Create a pull request for 'L-lib-6129' on GitHub by visiting:  ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-6133 SUBIDO 22:47:25 58 | enunciado 22:46:27 gen 22:46:27 compilado 22:46:32 guard 22:46:33 push 22:46:48 fin 22:47:25 | T busca 22:46:27 ## T compilado 22:46:32 ## 'PEqualNP.Outside.L_lib_6133' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:34 ## T antes_push 22:46:37 ## ENCOLADO ## SUBIDO 22:47:25
+tiempos L-lib-5625 SUBIDO 22:47:28 85 | enunciado 22:46:03 gen 22:46:03 compilado 22:46:10 guard 22:46:10 push 22:46:49 fin 22:47:28 | T busca 22:46:05 ## T compilado 22:46:10 ## 'PEqualNP.Outside.L_lib_5625' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:15 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote:  ## remote: Create a pull request for 'L-lib-5625' on GitHub by visiting: 
+tiempos L-lib-6117 SUBIDO 22:47:31 37 | enunciado 22:46:54 gen 22:46:54 compilado 22:46:59 guard 22:47:00 push 22:47:23 fin 22:47:31 | T busca 22:46:54 ## T compilado 22:46:59 ## 'PEqualNP.Outside.L_lib_6117' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:00 ## T antes_push 22:47:04 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:47:31
+tiempos L-lib-6229 SUBIDO 22:47:34 33 | enunciado 22:47:01 gen 22:47:01 compilado 22:47:07 guard 22:47:07 push 22:47:24 fin 22:47:34 | T busca 22:47:02 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6229' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:07 ## T antes_push 22:47:11 ## ENCOLADO ## SUBIDO 22:47:34
+marcas L-meta-990986 SIMULACRO_OK 20 | visto 22:52:15 | T busca 22:52:17 ; T compilado 22:52:35
+marcas L-meta-990992 SIMULACRO_OK 27 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:42
+marcas L-meta-990999 SIMULACRO_OK 39 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:53
+marcas L-meta-990971 SIMULACRO_OK 23 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:01
+marcas L-meta-990990 SIMULACRO_OK 49 | visto 22:52:15 | T busca 22:52:16 ; T compilado 22:53:04
+marcas L-meta-990978 SIMULACRO_OK 28 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:05
+marcas L-meta-990967 SIMULACRO_OK 29 | visto 22:52:43 | T busca 22:52:46 ; T compilado 22:53:12
+marcas L-meta-990950 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-990946 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-991007 SIMULACRO_OK 48 | visto 22:52:15 | T busca 22:52:31 ; T compilado 22:53:19
+marcas L-meta-990944 SIMULACRO_OK 6 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:23
+marcas L-meta-990938 SIMULACRO_OK 7 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:25
+marcas L-meta-990952 SIMULACRO_OK 27 | visto 22:53:04 | T busca 22:53:06 ; T compilado 22:53:32
+marcas L-meta-990959 SIMULACRO_OK 48 | visto 22:52:57 | T busca 22:53:06 ; T compilado 22:53:52
+prs_rec cache 590 PR; refrescada hace 180 s; cubre 2880 s
+selecciona: reparto por hash ya estaba
+22:56:18 caliente: paquete 99137879b050 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+tiempos L-lib-6197 SUBIDO 22:46:44 38 | enunciado 22:46:06 gen 22:46:06 compilado 22:46:11 guard 22:46:12 push 22:46:30 fin 22:46:44 | T busca 22:46:06 ## T compilado 22:46:11 ## 'PEqualNP.Outside.L_lib_6197' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:17 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:46:44
+tiempos L-lib-5613 SUBIDO 22:46:53 104 | enunciado 22:45:09 gen 22:45:09 compilado 22:45:15 guard 22:45:15 push 22:46:40 fin 22:46:53 | T busca 22:45:10 ## T compilado 22:45:15 ## 'PEqualNP.Outside.L_lib_5613' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:17 ## T antes_push 22:45:20 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo
+tiempos L-lib-6081 SUBIDO 22:47:19 121 | enunciado 22:45:18 gen 22:45:18 compilado 22:45:24 guard 22:45:24 push 22:46:43 fin 22:47:19 | T busca 22:45:19 ## T compilado 22:45:24 ## 'PEqualNP.Outside.L_lib_6081' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:26 ## T antes_push 22:45:28 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-lib-6129 SUBIDO 22:47:22 109 | enunciado 22:45:33 gen 22:45:33 compilado 22:45:39 guard 22:45:39 push 22:46:47 fin 22:47:22 | T busca 22:45:34 ## T compilado 22:45:39 ## 'PEqualNP.Outside.L_lib_6129' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:39 ## T antes_push 22:46:17 ## remote:  ## remote: Create a pull request for 'L-lib-6129' on GitHub by visiting:  ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-6133 SUBIDO 22:47:25 58 | enunciado 22:46:27 gen 22:46:27 compilado 22:46:32 guard 22:46:33 push 22:46:48 fin 22:47:25 | T busca 22:46:27 ## T compilado 22:46:32 ## 'PEqualNP.Outside.L_lib_6133' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:34 ## T antes_push 22:46:37 ## ENCOLADO ## SUBIDO 22:47:25
+tiempos L-lib-5625 SUBIDO 22:47:28 85 | enunciado 22:46:03 gen 22:46:03 compilado 22:46:10 guard 22:46:10 push 22:46:49 fin 22:47:28 | T busca 22:46:05 ## T compilado 22:46:10 ## 'PEqualNP.Outside.L_lib_5625' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:15 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote:  ## remote: Create a pull request for 'L-lib-5625' on GitHub by visiting: 
+tiempos L-lib-6117 SUBIDO 22:47:31 37 | enunciado 22:46:54 gen 22:46:54 compilado 22:46:59 guard 22:47:00 push 22:47:23 fin 22:47:31 | T busca 22:46:54 ## T compilado 22:46:59 ## 'PEqualNP.Outside.L_lib_6117' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:00 ## T antes_push 22:47:04 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:47:31
+tiempos L-lib-6229 SUBIDO 22:47:34 33 | enunciado 22:47:01 gen 22:47:01 compilado 22:47:07 guard 22:47:07 push 22:47:24 fin 22:47:34 | T busca 22:47:02 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6229' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:07 ## T antes_push 22:47:11 ## ENCOLADO ## SUBIDO 22:47:34
+marcas L-meta-990986 SIMULACRO_OK 20 | visto 22:52:15 | T busca 22:52:17 ; T compilado 22:52:35
+marcas L-meta-990992 SIMULACRO_OK 27 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:42
+marcas L-meta-990999 SIMULACRO_OK 39 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:53
+marcas L-meta-990971 SIMULACRO_OK 23 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:01
+marcas L-meta-990990 SIMULACRO_OK 49 | visto 22:52:15 | T busca 22:52:16 ; T compilado 22:53:04
+marcas L-meta-990978 SIMULACRO_OK 28 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:05
+marcas L-meta-990967 SIMULACRO_OK 29 | visto 22:52:43 | T busca 22:52:46 ; T compilado 22:53:12
+marcas L-meta-990950 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-990946 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-991007 SIMULACRO_OK 48 | visto 22:52:15 | T busca 22:52:31 ; T compilado 22:53:19
+marcas L-meta-990944 SIMULACRO_OK 6 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:23
+marcas L-meta-990938 SIMULACRO_OK 7 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:25
+marcas L-meta-990952 SIMULACRO_OK 27 | visto 22:53:04 | T busca 22:53:06 ; T compilado 22:53:32
+marcas L-meta-990959 SIMULACRO_OK 48 | visto 22:52:57 | T busca 22:53:06 ; T compilado 22:53:52
+prs_rec cache 590 PR; refrescada hace 364 s; cubre 3064 s
+selecciona: reparto por hash ya estaba
+22:59:22 caliente: paquete 9cf6d84ad489 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+23:00:42 nuevos 124974 124934 124917 124886 124901 124929 
+23:00:48 nuevos 124892 124957 124903 124955 
+23:00:51 nuevos 124920 
+23:00:54 nuevos 124962 124908 
+23:00:57 nuevos 124936 124943 
+23:01:01 nuevos 124960 
+23:01:05 nuevos 124969 124941 124915 
+23:01:08 nuevos 124899 
+23:01:11 nuevos 124884 124948 124922 
+23:01:14 nuevos 124890 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+tiempos L-lib-6197 SUBIDO 22:46:44 38 | enunciado 22:46:06 gen 22:46:06 compilado 22:46:11 guard 22:46:12 push 22:46:30 fin 22:46:44 | T busca 22:46:06 ## T compilado 22:46:11 ## 'PEqualNP.Outside.L_lib_6197' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:17 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:46:44
+tiempos L-lib-5613 SUBIDO 22:46:53 104 | enunciado 22:45:09 gen 22:45:09 compilado 22:45:15 guard 22:45:15 push 22:46:40 fin 22:46:53 | T busca 22:45:10 ## T compilado 22:45:15 ## 'PEqualNP.Outside.L_lib_5613' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:17 ## T antes_push 22:45:20 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo
+tiempos L-lib-6081 SUBIDO 22:47:19 121 | enunciado 22:45:18 gen 22:45:18 compilado 22:45:24 guard 22:45:24 push 22:46:43 fin 22:47:19 | T busca 22:45:19 ## T compilado 22:45:24 ## 'PEqualNP.Outside.L_lib_6081' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:26 ## T antes_push 22:45:28 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-lib-6129 SUBIDO 22:47:22 109 | enunciado 22:45:33 gen 22:45:33 compilado 22:45:39 guard 22:45:39 push 22:46:47 fin 22:47:22 | T busca 22:45:34 ## T compilado 22:45:39 ## 'PEqualNP.Outside.L_lib_6129' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:45:39 ## T antes_push 22:46:17 ## remote:  ## remote: Create a pull request for 'L-lib-6129' on GitHub by visiting:  ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-6133 SUBIDO 22:47:25 58 | enunciado 22:46:27 gen 22:46:27 compilado 22:46:32 guard 22:46:33 push 22:46:48 fin 22:47:25 | T busca 22:46:27 ## T compilado 22:46:32 ## 'PEqualNP.Outside.L_lib_6133' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:34 ## T antes_push 22:46:37 ## ENCOLADO ## SUBIDO 22:47:25
+tiempos L-lib-5625 SUBIDO 22:47:28 85 | enunciado 22:46:03 gen 22:46:03 compilado 22:46:10 guard 22:46:10 push 22:46:49 fin 22:47:28 | T busca 22:46:05 ## T compilado 22:46:10 ## 'PEqualNP.Outside.L_lib_5625' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:46:12 ## T antes_push 22:46:15 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote:  ## remote: Create a pull request for 'L-lib-5625' on GitHub by visiting: 
+tiempos L-lib-6117 SUBIDO 22:47:31 37 | enunciado 22:46:54 gen 22:46:54 compilado 22:46:59 guard 22:47:00 push 22:47:23 fin 22:47:31 | T busca 22:46:54 ## T compilado 22:46:59 ## 'PEqualNP.Outside.L_lib_6117' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:00 ## T antes_push 22:47:04 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## ENCOLADO ## SUBIDO 22:47:31
+tiempos L-lib-6229 SUBIDO 22:47:34 33 | enunciado 22:47:01 gen 22:47:01 compilado 22:47:07 guard 22:47:07 push 22:47:24 fin 22:47:34 | T busca 22:47:02 ## T compilado 22:47:07 ## 'PEqualNP.Outside.L_lib_6229' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 22:47:07 ## T antes_push 22:47:11 ## ENCOLADO ## SUBIDO 22:47:34
+marcas L-meta-990986 SIMULACRO_OK 20 | visto 22:52:15 | T busca 22:52:17 ; T compilado 22:52:35
+marcas L-meta-990992 SIMULACRO_OK 27 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:42
+marcas L-meta-990999 SIMULACRO_OK 39 | visto 22:52:15 | T busca 22:52:15 ; T compilado 22:52:53
+marcas L-meta-990971 SIMULACRO_OK 23 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:01
+marcas L-meta-990990 SIMULACRO_OK 49 | visto 22:52:15 | T busca 22:52:16 ; T compilado 22:53:04
+marcas L-meta-990978 SIMULACRO_OK 28 | visto 22:52:37 | T busca 22:52:40 ; T compilado 22:53:05
+marcas L-meta-990967 SIMULACRO_OK 29 | visto 22:52:43 | T busca 22:52:46 ; T compilado 22:53:12
+marcas L-meta-990950 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-990946 SIMULACRO_OK 8 | visto 22:53:07 | T busca 22:53:08 ; T compilado 22:53:16
+marcas L-meta-991007 SIMULACRO_OK 48 | visto 22:52:15 | T busca 22:52:31 ; T compilado 22:53:19
+marcas L-meta-990944 SIMULACRO_OK 6 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:23
+marcas L-meta-990938 SIMULACRO_OK 7 | visto 22:53:17 | T busca 22:53:19 ; T compilado 22:53:25
+marcas L-meta-990952 SIMULACRO_OK 27 | visto 22:53:04 | T busca 22:53:06 ; T compilado 22:53:32
+marcas L-meta-990959 SIMULACRO_OK 48 | visto 22:52:57 | T busca 22:53:06 ; T compilado 22:53:52
+prs_rec cache 590 PR; refrescada hace 1343 s; cubre 4043 s
+selecciona: reparto por hash ya estaba
+23:15:41 caliente: paquete 6372389c1bcf valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6
+23:25:01 parada por control
+fin 23:25:03;       1 NO_APARECE_EN_LISTA      24 PR_AJENO_ANTES_1       3 PR_AJENO_ANTES_2       1 PR_AJENO_ANTES_3       1 PR_AJENO_TRAS_COMPILAR_1      37 SIMULACRO_OK      35 SUBIDO 
+
+== 23:25:03 RES
+      1 NO_APARECE_EN_LISTA
+     24 PR_AJENO_ANTES_1
+      3 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_3
+      1 PR_AJENO_TRAS_COMPILAR_1
+     37 SIMULACRO_OK
+     35 SUBIDO
+L-meta-990984	SIMULACRO_OK	20
+L-meta-990986	SIMULACRO_OK	20
+L-meta-990992	SIMULACRO_OK	27
+L-meta-990999	SIMULACRO_OK	39
+L-meta-990971	SIMULACRO_OK	23
+L-meta-990990	SIMULACRO_OK	49
+L-meta-990978	SIMULACRO_OK	28
+L-meta-990967	SIMULACRO_OK	29
+L-meta-990950	SIMULACRO_OK	8
+L-meta-990946	SIMULACRO_OK	8
+L-meta-991007	SIMULACRO_OK	48
+L-meta-990944	SIMULACRO_OK	6
+L-meta-990938	SIMULACRO_OK	7
+L-meta-990952	SIMULACRO_OK	27
+L-meta-990959	SIMULACRO_OK	48
+== PUSH_ERR
+22:46:28 L-lib-5625 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       19e9d538c96e2cfa3e942dcf4a02c9913e975b52 -> L-lib-5625 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+22:46:28 L-lib-6129 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       cbac619e23166f7ba11a918d87df69d10b7fe87d -> L-lib-6129 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+22:47:05 L-lib-6117 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+      6 STATUS NO CA
+      4 STATUS NO SA
+    103 STATUS NO U=
+     11 STATUS NO no
+     14 STATUS NO si
+      5 STATUS OK 19
+      2 STATUS OK 99
+      1 STATUS OK M=
+     64 STATUS OK N=
+     15 STATUS OK V=
+      2 STATUS OK b=
+      3 STATUS OK m=
+      6 STATUS OK n=
+      2 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+23:01:19	124890	STATUS NO U=14: cota inferior 13 fuera de alcance (max 10) valor_activa	5
+23:01:20	124969	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:26	124948	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:26	124884	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:28	124922	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	17
