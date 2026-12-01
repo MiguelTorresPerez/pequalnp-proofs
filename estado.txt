@@ -1,0 +1,430 @@
+upstream 34ea88948d Land 266 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 512 s
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta activa-1712 ['valor_activa'] pasos devueltos: 0
+vigia hasta 07:17:46
+19:37:51 nuevos 25157 124473 124485 124413 124549 124409 
+19:37:56 nuevos 124377 124433 124505 
+19:38:16 nuevos 124529 124425 124349 
+19:38:23 nuevos 124345 124581 124593 124553 124449 
+19:38:30 nuevos 124557 124453 
+19:38:36 nuevos 124521 124369 
+19:38:51 nuevos 124561 124421 124385 124489 
+19:38:57 nuevos 124513 
+19:39:03 nuevos 124565 
+19:39:09 nuevos 124497 124577 124481 124405 
+19:39:16 nuevos 124501 
+19:39:28 nuevos 124537 124441 124341 
+19:39:34 nuevos 124461 124525 
+19:39:40 nuevos 124493 
+19:39:45 nuevos 124357 124361 124445 
+19:39:53 nuevos 124397 124569 124401 124393 
+19:39:59 nuevos 124533 
+19:40:05 nuevos 124469 124437 
+19:40:13 nuevos 124373 124517 124509 124389 
+19:40:18 nuevos 124477 124585 
+19:40:30 nuevos 124597 124353 124465 
+19:40:36 nuevos 124381 124457 
+19:40:42 nuevos 124589 124365 
+19:40:48 nuevos 124573 124337 124129 124249 
+19:40:56 nuevos 124201 
+19:41:02 nuevos 124125 124333 124137 124145 
+19:41:08 nuevos 124329 
+19:41:20 nuevos 124209 124105 124113 
+19:41:25 nuevos 124229 124305 124173 124289 
+19:41:37 nuevos 124153 124273 124089 124169 
+19:41:49 nuevos 124253 124177 
+19:41:56 nuevos 124189 124293 
+19:42:06 nuevos 124221 124097 
+19:42:11 nuevos 124213 124181 
+19:42:18 nuevos 124157 124197 124241 124277 124109 124093 
+19:42:24 nuevos 124133 124297 
+19:42:30 nuevos 124313 124281 
+19:42:36 nuevos 124261 
+19:42:42 nuevos 124101 124225 
+19:42:48 nuevos 124321 
+19:42:54 nuevos 124205 124265 124325 124141 
+19:43:01 nuevos 124185 
+19:43:15 nuevos 124257 124121 124245 
+19:43:20 nuevos 124237 124285 124317 
+19:43:27 nuevos 124217 
+19:43:32 nuevos 124309 124165 
+19:43:38 nuevos 124269 
+19:43:44 nuevos 124193 124117 124233 
+19:43:50 nuevos 124149 124301 124073 
+19:43:56 nuevos 123917 123805 
+19:44:05 nuevos 123861 123977 
+19:44:10 nuevos 123969 123781 123833 123925 
+19:44:16 nuevos 123893 123821 123929 
+19:44:22 nuevos 123845 123873 124077 124081 
+19:44:28 nuevos 123897 124085 123825 124069 123849 
+19:44:33 nuevos 124029 124033 123857 123945 
+19:44:39 nuevos 123869 123957 123889 
+19:44:45 nuevos 124017 123973 124021 123965 
+19:44:51 nuevos 124041 123937 123941 124061 
+19:44:57 nuevos 123961 124005 123985 123989 
+19:45:07 nuevos 123997 124009 124057 124049 
+19:45:12 nuevos 123949 124025 123877 123993 
+19:45:18 nuevos 123913 123901 124053 
+19:45:24 nuevos 124037 123905 123881 124001 
+19:45:30 nuevos 123909 123933 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+19:56:31 caliente: paquete e07c74086403 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+19:56:31 nuevos 124605 124621 124617 124601 124609 124613 
+19:56:37 nuevos 124625 
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:01:49 caliente: paquete c9a5ceac0098 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta un-not-2005 ['valor_activa'] pasos devueltos: 8
+20:03:54 caliente: paquete 195fd0d8a72e valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:03:55 nuevos 124617 124605 124621 124613 124625 124601 
+20:04:06 nuevos 124609 
+20:08:07 nuevos 990917 990913 990909 990905 990901 990897 
+20:08:34 nuevos 990893 
+20:08:40 nuevos 990889 
+20:08:48 nuevos 990885 990881 
+20:08:55 nuevos 990877 
+20:09:03 nuevos 990873 
+20:09:13 nuevos 990869 990865 
+20:09:19 nuevos 990861 990857 990853 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 131
+20:17:30 caliente: paquete 4c36dcbc1484 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:17:30 nuevos 990917 124605 124609 124613 124621 124617 
+20:17:36 nuevos 124601 124625 124501 124361 124449 
+20:17:43 nuevos 124493 124497 124581 
+20:17:55 nuevos 124517 
+20:18:10 nuevos 124573 
+20:18:16 nuevos 124585 124561 124409 
+20:18:22 nuevos 124337 
+20:18:31 nuevos 124509 124593 
+20:18:37 nuevos 124413 124469 
+20:18:43 nuevos 124525 
+20:18:50 nuevos 124393 124425 
+20:18:57 nuevos 124341 
+20:19:06 nuevos 124401 
+20:19:13 nuevos 124521 
+20:19:19 nuevos 124377 124441 
+20:19:25 nuevos 124537 124513 
+20:19:48 nuevos 124457 
+20:19:54 nuevos 124481 124369 124345 
+20:20:22 nuevos 124589 124445 
+20:20:28 nuevos 124597 
+20:20:37 nuevos 124437 124405 
+20:20:43 nuevos 124433 
+20:20:49 nuevos 124569 
+20:20:56 nuevos 124465 
+20:21:05 nuevos 124421 
+20:21:11 nuevos 124453 
+20:21:27 nuevos 124529 124505 124577 124557 124533 
+20:21:36 nuevos 124565 
+20:21:43 nuevos 124489 
+20:21:49 nuevos 124549 
+20:22:07 nuevos 124553 
+20:26:40 nuevos 990925 990921 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:26:58 caliente: paquete 712983dd1d99 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+20:54:01 caliente: paquete b75d1bcf9531 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+20:54:01 nuevos 990929 
+21:00:10 nuevos 124673 124637 124669 124657 124661 124641 
+21:00:16 nuevos 124665 124645 
+21:00:22 nuevos 124649 124629 124633 124653 
+21:07:18 nuevos 124681 124685 124677 
+21:09:47 nuevos 124781 124757 124797 124801 124721 124693 
+21:09:53 nuevos 124737 124829 124861 124729 124817 
+21:10:13 nuevos 124749 124873 124701 124841 124717 124805 
+21:10:21 nuevos 124825 124793 124705 124769 124849 
+21:10:38 nuevos 124845 124813 124837 124785 124713 124833 
+21:11:07 nuevos 124741 124777 124853 124821 124857 124773 
+21:11:37 nuevos 124761 124725 124689 124745 124865 124765 
+21:11:58 nuevos 124869 124733 124697 124753 124789 124709 
+21:12:22 nuevos 124809 
+21:16:21 nuevos 124877 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+21:20:53 caliente: paquete 8bdda8c7655c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+tiempos L-meta-124601 SUBIDO 19:59:01 150 | enunciado 20:17:36 gen 20:17:37 compilado 19:57:13 guard 19:57:13 push 19:58:58 fin 20:17:38 | 'PEqualNP.Outside.V_meta_124601__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## ENCOLADO ## SUBIDO 19:59:01 ## busca: 1 ## PR_AJENO_ANTES_1 ## busca: 1 ## PR_AJENO_ANTES_1
+busca_err 20:09:20 busca error api 1 L-meta-990853
+busca_err 20:09:21 busca error api 1 L-meta-990857
+busca_err 20:09:21 busca error api 1 L-meta-990861
+busca_err 20:09:23 busca error api 2 L-meta-990853
+busca_err 20:09:24 busca error api 2 L-meta-990857
+busca_err 20:09:25 busca error api 2 L-meta-990861
+busca_err 20:10:50 busca por ficheros L-meta-990853: 0
+busca_err 20:11:06 busca por ficheros L-meta-990857: 0
+busca_err 20:11:12 busca por ficheros L-meta-990861: 0
+busca_err 21:00:13 busca error api 1 L-meta-124661
+busca_err 21:00:17 busca error api 2 L-meta-124661
+busca_err 21:02:56 busca por ficheros L-meta-124661: 0
+21:30:41 caliente: paquete 5bf2425547e4 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+tiempos L-meta-124601 SUBIDO 19:59:01 150 | enunciado 20:17:36 gen 20:17:37 compilado 19:57:13 guard 19:57:13 push 19:58:58 fin 20:17:38 | 'PEqualNP.Outside.V_meta_124601__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## ENCOLADO ## SUBIDO 19:59:01 ## busca: 1 ## PR_AJENO_ANTES_1 ## busca: 1 ## PR_AJENO_ANTES_1
+busca_err 20:09:20 busca error api 1 L-meta-990853
+busca_err 20:09:21 busca error api 1 L-meta-990857
+busca_err 20:09:21 busca error api 1 L-meta-990861
+busca_err 20:09:23 busca error api 2 L-meta-990853
+busca_err 20:09:24 busca error api 2 L-meta-990857
+busca_err 20:09:25 busca error api 2 L-meta-990861
+busca_err 20:10:50 busca por ficheros L-meta-990853: 0
+busca_err 20:11:06 busca por ficheros L-meta-990857: 0
+busca_err 20:11:12 busca por ficheros L-meta-990861: 0
+busca_err 21:00:13 busca error api 1 L-meta-124661
+busca_err 21:00:17 busca error api 2 L-meta-124661
+busca_err 21:02:56 busca por ficheros L-meta-124661: 0
+21:33:46 caliente: paquete ff4e1037f65c valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:00:17 nuevos 993249 993245 993241 993237 993233 993229 
+22:00:23 nuevos 993225 
+22:00:30 nuevos 993221 993217 993213 993209 993205 
+22:00:36 nuevos 993201 
+22:01:05 parada por control
+fin 22:01:07;       4 PR_AJENO_ANTES_1       7 PR_AJENO_ANTES_2       3 PR_AJENO_ANTES_3       1 PR_AJENO_ANTES_4       1 PR_AJENO_TRAS_COMPILAR_1      24 SIMULACRO_OK       1 SUBIDO 
+
+== 22:01:07 RES
+      4 PR_AJENO_ANTES_1
+      7 PR_AJENO_ANTES_2
+      3 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+      1 PR_AJENO_TRAS_COMPILAR_1
+     24 SIMULACRO_OK
+      1 SUBIDO
+L-meta-990877	SIMULACRO_OK	41
+L-meta-990853	SIMULACRO_OK	102
+L-meta-990857	SIMULACRO_OK	110
+L-meta-990861	SIMULACRO_OK	114
+L-meta-124601	PR_AJENO_ANTES_1	1
+L-meta-124449	PR_AJENO_ANTES_2	1
+L-meta-990917	SIMULACRO_OK	20
+L-meta-124597	PR_AJENO_ANTES_2	0
+L-meta-990921	SIMULACRO_OK	18
+L-meta-990925	SIMULACRO_OK	27
+L-meta-990929	SIMULACRO_OK	19
+L-meta-124661	PR_AJENO_TRAS_COMPILAR_1	288
+L-meta-993233	SIMULACRO_OK	19
+L-meta-993209	SIMULACRO_OK	19
+L-meta-993201	SIMULACRO_OK	25
+== PUSH_ERR
+== GEN
+     12 STATUS NO CA
+      1 STATUS NO Ru
+      8 STATUS NO SA
+    279 STATUS NO U=
+      7 STATUS NO si
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK M=
+     26 STATUS OK V=
+      1 STATUS OK b=
+      1 STATUS OK m=
+      6 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK po
+      1 STATUS OK si
+22:00:30	993217	STATUS NO SAT root_lb=8 sub_nd=18144 top_nd=398 sideneg2	0
+22:00:31	993205	STATUS NO SAT root_lb=9 sub_nd=107108 top_nd=7 sideneg2	1
+22:00:36	993213	STATUS NO CAP root_lb=10 sub_nd=300378 top_nd=300000 sideneg2	6
+22:00:37	993201	STATUS OK n=5 N=7 sideneg2	1
+22:00:37	993221	STATUS NO CAP root_lb=10 sub_nd=450380 top_nd=300000 sideneg2	7
