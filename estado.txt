@@ -1,0 +1,111 @@
+upstream 487b8ae704 L-meta-117385 (#125218); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 409 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 00:37:33
+12:57:35 nuevos 990483 990480 990477 990474 990471 990468 
+12:58:38 nuevos 990465 990462 
+12:58:44 nuevos 990459 990456 990453 
+12:58:52 nuevos 116124 
+12:58:58 nuevos 116118 116112 
+12:59:07 nuevos 116106 116100 116094 116088 116082 
+12:59:13 nuevos 25014 
+13:00:03 nuevos 25467 116052 
+13:00:11 nuevos 116076 
+13:02:07 nuevos 116070 
+13:03:45 nuevos 116064 
+13:05:32 nuevos 116058 
+13:06:21 nuevos 116028 
+13:07:16 nuevos 116022 116016 119946 119952 119958 119964 
+13:08:11 nuevos 119970 119976 119982 119988 
+13:10:15 nuevos 119994 120000 
+13:14:28 nuevos 120006 
+13:15:12 nuevos 120012 120018 120024 
+13:16:15 nuevos 120030 120036 
+13:16:22 nuevos 120042 120048 
+13:16:41 nuevos 120054 
+13:16:57 nuevos 120060 
+13:17:07 nuevos 120066 120072 
+13:17:14 nuevos 120078 
+13:18:17 nuevos 120084 
+13:18:56 nuevos 120090 
+13:19:38 nuevos 120096 
+13:20:06 nuevos 120102 
+13:20:14 nuevos 120108 
+13:22:15 nuevos 120114 
+13:22:30 nuevos 120126 
+13:22:49 nuevos 120138 
+13:23:06 nuevos 120156 120162 120168 120174 
+13:23:41 nuevos 120180 120186 120198 120204 120222 120234 
+13:30:14 nuevos 116010 
+13:31:01 parada por control
+fin 13:31:03;      12 PR_AJENO_ANTES_1       5 PR_AJENO_ANTES_2       2 PR_AJENO_ANTES_3       1 PR_AJENO_ANTES_4       4 PUSH_FALLO      11 SIMULACRO_OK       8 SUBIDO 
+
+== 13:31:03 RES
+     12 PR_AJENO_ANTES_1
+      5 PR_AJENO_ANTES_2
+      2 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+      4 PUSH_FALLO
+     11 SIMULACRO_OK
+      8 SUBIDO
+L-meta-120066	PR_AJENO_ANTES_1	1
+L-meta-120000	SUBIDO 13:17:53	455
+L-meta-120096	PR_AJENO_ANTES_2	1
+L-meta-120102	PR_AJENO_ANTES_1	2
+L-meta-120024	PUSH_FALLO	416
+L-meta-120018	PUSH_FALLO	438
+L-meta-120126	PR_AJENO_ANTES_1	1
+L-meta-120138	PR_AJENO_ANTES_1	1
+L-meta-120072	SUBIDO 13:22:58	351
+L-meta-120054	PUSH_FALLO	354
+L-meta-120078	SUBIDO 13:23:29	375
+L-meta-120108	PUSH_FALLO	198
+L-meta-120222	PR_AJENO_ANTES_3	1
+L-meta-120198	PR_AJENO_ANTES_1	1
+L-meta-120234	PR_AJENO_ANTES_1	1
+== PUSH_ERR
+13:23:12 L-meta-120108 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+13:23:17 L-meta-120108 intento 3:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+13:23:24 L-meta-120108 intento 4:
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+== GEN
+     27 STATUS NO no
+      5 STATUS OK 10
+      7 STATUS OK 11
+      2 STATUS OK 12
+      1 STATUS OK 14
+      2 STATUS OK 19
+      3 STATUS OK 7 
+      7 STATUS OK 8 
+      8 STATUS OK 9 
+      6 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+13:23:41	120198	STATUS OK 7 puertas 0.00 s lado9	0
+13:24:16	120180	STATUS NO not_found_35.0s lado9	35
+13:24:16	120204	STATUS NO not_found_35.0s lado9	35
+13:24:16	120186	STATUS NO not_found_35.0s lado9	35
+13:30:14	116010	STATUS OK 14 puertas 0.00 s lado9	0
