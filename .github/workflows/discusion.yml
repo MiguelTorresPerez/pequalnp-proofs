@@ -23,6 +23,19 @@ jobs:
             git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
             git add respuesta.json; git commit -q -m "respuesta" && git push -q origin HEAD:discusion || true
           fi
+          if [ -f comentar.md ]; then
+            N=$(head -1 consulta.txt | tr -cd 0-9)
+            RTA=$(sed -n '1s/^REPLY_TO: //p' comentar.md)
+            gh api graphql -f query="query{repository(owner:\"open-goat\",name:\"pequalnp-proofs\"){discussion(number:$N){id comments(first:30){nodes{id createdAt}}}}}" > ids.json
+            DID=$(jq -r '.data.repository.discussion.id' ids.json)
+            RT=$(jq -r --arg t "$RTA" '[.data.repository.discussion.comments.nodes[]|select(.createdAt==$t)][0].id' ids.json)
+            BODY=$(tail -n +3 comentar.md)
+            URL=$(gh api graphql -f query='mutation($d:ID!,$r:ID!,$b:String!){addDiscussionComment(input:{discussionId:$d,replyToId:$r,body:$b}){comment{url}}}' -f d="$DID" -f r="$RT" -f b="$BODY" --jq '.data.addDiscussionComment.comment.url')
+            echo "COMENTADO $URL"
+            git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            echo "$URL" > comentado.txt; git rm -q comentar.md; rm -f ids.json; git add comentado.txt
+            git commit -q -m "comentario enviado" && git push -q origin HEAD:discusion || true
+          fi
           if [ -f enviar.md ]; then
             CAT=$(gh api graphql -f query='query{repository(owner:"open-goat",name:"pequalnp-proofs"){discussionCategories(first:20){nodes{id name}}}}' --jq '.data.repository.discussionCategories.nodes[]|select(.name=="Q&A")|.id')
             TITLE=$(sed -n '1s/^TITLE: //p' enviar.md)
