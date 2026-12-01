@@ -1,0 +1,112 @@
+upstream 3394688d25 Prove L-lib-4852 (#131234); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 456 s
+bin b2hull /tmp/b2hull_noop
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 03:05:26
+15:25:29 nuevos 996000 25014 25467 119430 119526 119544 
+15:25:35 nuevos 119856 
+15:25:41 nuevos 119946 119949 
+15:25:56 nuevos 119967 119973 
+15:26:11 nuevos 119979 119991 119997 120000 
+15:26:17 nuevos 120006 120009 120015 120021 120027 
+15:26:23 nuevos 120033 120039 120045 120057 
+15:26:29 nuevos 120075 120081 120084 120087 
+15:26:35 nuevos 120090 120093 120099 120105 
+15:26:41 nuevos 120108 120111 120114 
+15:26:48 nuevos 120117 120123 
+15:26:54 nuevos 120135 120141 120147 
+15:27:17 nuevos 120156 120159 120162 120165 120168 120174 
+15:27:23 nuevos 120177 120183 
+15:27:29 nuevos 120186 120189 
+15:27:37 nuevos 120195 
+15:27:43 nuevos 120201 
+15:27:49 nuevos 120204 
+15:27:55 nuevos 120213 120225 120231 120240 
+15:28:08 nuevos 120300 120402 120414 120486 120492 
+15:28:15 nuevos 120510 120528 120546 120588 120606 
+15:28:21 nuevos 120624 120702 120738 
+15:28:27 nuevos 120750 120870 120888 
+15:28:50 nuevos 120936 120972 
+15:28:56 nuevos 120978 121044 121056 121080 
+15:29:04 nuevos 121092 121140 121200 121236 
+15:29:10 nuevos 121242 121272 121338 121572 
+15:29:16 nuevos 121608 
+15:29:27 nuevos 121764 
+15:29:35 nuevos 121896 
+15:29:46 nuevos 121908 
+15:29:58 nuevos 121926 121932 
+15:30:04 nuevos 121938 121998 122106 122214 
+15:30:10 nuevos 122232 
+15:30:16 nuevos 122268 
+15:30:22 nuevos 122304 
+15:30:30 nuevos 122352 122424 
+15:30:49 nuevos 122586 122646 
+15:30:57 nuevos 990642 990639 990633 
+15:31:05 nuevos 990630 990627 990624 
+15:31:26 nuevos 990621 
+15:32:07 nuevos 990618 990615 990612 990609 990606 990603 
+15:32:15 nuevos 990600 122808 
+15:32:21 nuevos 122940 122946 
+15:32:34 nuevos 123363 123366 
+15:36:02 parada por control
+fin 15:36:04;      17 PR_AJENO_ANTES_1      13 PR_AJENO_ANTES_2      10 PR_AJENO_ANTES_3       2 PR_AJENO_ANTES_5      14 SIMULACRO_OK 
+
+== 15:36:04 RES
+     17 PR_AJENO_ANTES_1
+     13 PR_AJENO_ANTES_2
+     10 PR_AJENO_ANTES_3
+      2 PR_AJENO_ANTES_5
+     14 SIMULACRO_OK
+L-meta-990633	SIMULACRO_OK	33
+L-meta-990630	SIMULACRO_OK	32
+L-meta-990624	SIMULACRO_OK	32
+L-meta-990639	SIMULACRO_OK	44
+L-meta-990621	SIMULACRO_OK	17
+L-meta-990627	SIMULACRO_OK	31
+L-meta-990612	SIMULACRO_OK	5
+L-meta-990609	SIMULACRO_OK	5
+L-meta-990606	SIMULACRO_OK	7
+L-meta-990603	SIMULACRO_OK	10
+L-meta-122808	PR_AJENO_ANTES_1	1
+L-meta-990600	SIMULACRO_OK	16
+L-meta-990615	SIMULACRO_OK	26
+L-meta-123363	PR_AJENO_ANTES_3	1
+L-meta-990618	SIMULACRO_OK	43
+== PUSH_ERR
+== GEN
+      5 STATUS NO CA
+     31 STATUS NO SA
+     13 STATUS NO no
+      5 STATUS NO on
+     12 STATUS NO st
+      1 STATUS OK 11
+      2 STATUS OK 19
+      2 STATUS OK 8 
+     39 STATUS OK M=
+      6 STATUS OK V=
+      2 STATUS OK b=
+      3 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+15:32:28	122808	STATUS OK M=15 k_fnot=13 Df=1 Dsub=461 subs=20 bytes=374002 secs=10.39 onenot8	13
+15:32:34	123363	STATUS OK 8 puertas 0.05 s lado9	0
+15:32:34	123366	STATUS NO SAT root_lb=7 sub_nd=10978 top_nd=240 sideneg2	0
+15:32:39	122940	STATUS NO states 3968 > 600 onenot8	17
+15:32:44	122946	STATUS NO onenot8_plan status=TIMEOUT_F@13 k_fnot=13 onenot8	22
