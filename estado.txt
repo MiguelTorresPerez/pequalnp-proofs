@@ -1,0 +1,397 @@
+upstream 754af8fdfe Prove L-meta-2381 (#131362); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 478 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+vigia hasta 09:34:28
+21:54:32 nuevos 124876 124720 124760 124820 124676 124780 
+21:54:37 nuevos 124724 124696 124692 124748 
+21:54:43 nuevos 124788 124868 124752 124712 
+21:54:48 nuevos 124812 124704 124860 124700 124816 124680 
+21:54:54 nuevos 124840 124864 124776 124852 124872 124836 
+21:55:02 nuevos 124732 124708 124772 124804 124848 
+21:55:09 nuevos 124784 124832 124856 124808 
+21:55:12 nuevos 124688 
+21:55:15 nuevos 124736 124764 124740 
+21:55:18 nuevos 124792 124824 
+21:55:21 nuevos 124796 124800 
+21:55:24 nuevos 124684 124728 
+21:55:27 nuevos 124828 124756 124716 
+21:55:30 nuevos 124744 124844 
+21:55:34 nuevos 124608 124616 124624 124620 
+21:55:37 nuevos 124612 124604 
+22:00:07 nuevos 993248 993244 993240 993236 993232 993228 
+22:00:40 nuevos 993224 993220 993216 993212 993208 
+22:00:42 nuevos 993204 
+22:00:48 nuevos 993200 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-124612 PR_AJENO_ANTES_1 6 | visto 21:55:37 | busca: 1
+marcas L-meta-993228 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993248 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993244 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993236 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993240 SIMULACRO_OK 29 | visto 22:00:07 | T busca 22:00:10 ; T compilado 22:00:39
+marcas L-meta-993216 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993220 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993212 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993224 SIMULACRO_OK 5 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993204 SIMULACRO_OK 4 | visto 22:00:42 | T busca 22:00:43 ; T compilado 22:00:47
+prs_rec cache 282 PR; refrescada hace 365 s; cubre 3065 s
+22:06:46 caliente: paquete 0f9d64b04b8b valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-124612 PR_AJENO_ANTES_1 6 | visto 21:55:37 | busca: 1
+marcas L-meta-993228 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993248 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993244 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993236 SIMULACRO_OK 31 | visto 22:00:07 | T busca 22:00:09 ; T compilado 22:00:38
+marcas L-meta-993240 SIMULACRO_OK 29 | visto 22:00:07 | T busca 22:00:10 ; T compilado 22:00:39
+marcas L-meta-993216 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993220 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993212 SIMULACRO_OK 6 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993224 SIMULACRO_OK 5 | visto 22:00:40 | T busca 22:00:41 ; T compilado 22:00:46
+marcas L-meta-993204 SIMULACRO_OK 4 | visto 22:00:42 | T busca 22:00:43 ; T compilado 22:00:47
+prs_rec cache 282 PR; refrescada hace 744 s; cubre 3444 s
+22:13:05 caliente: paquete 4c51b90d0ee1 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+22:39:52 nuevos 991004 991000 990996 990992 990988 990984 
+22:40:20 nuevos 990980 
+22:40:24 nuevos 990976 
+22:40:41 nuevos 990972 990968 
+22:40:49 nuevos 990964 
+22:40:55 nuevos 990960 990956 
+22:41:02 nuevos 990952 
+22:41:15 nuevos 990948 
+22:41:18 nuevos 990944 990940 
+22:41:24 nuevos 990936 990932 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+marcas L-meta-991000 SIMULACRO_OK 43 | visto 22:39:52 | T busca 22:39:57 ; T compilado 22:40:40
+marcas L-meta-990988 SIMULACRO_OK 53 | visto 22:39:52 | T busca 22:39:54 ; T compilado 22:40:47
+marcas L-meta-990980 SIMULACRO_OK 31 | visto 22:40:20 | T busca 22:40:24 ; T compilado 22:40:52
+marcas L-meta-990976 SIMULACRO_OK 30 | visto 22:40:24 | T busca 22:40:25 ; T compilado 22:40:53
+marcas L-meta-991004 SIMULACRO_OK 54 | visto 22:39:52 | T busca 22:40:05 ; T compilado 22:40:59
+marcas L-meta-990960 SIMULACRO_OK 18 | visto 22:40:55 | T busca 22:40:58 ; T compilado 22:41:14
+marcas L-meta-990964 SIMULACRO_OK 26 | visto 22:40:49 | T busca 22:40:51 ; T compilado 22:41:15
+marcas L-meta-990972 SIMULACRO_OK 32 | visto 22:40:41 | T busca 22:40:47 ; T compilado 22:41:17
+marcas L-meta-990948 SIMULACRO_OK 6 | visto 22:41:15 | T busca 22:41:17 ; T compilado 22:41:21
+marcas L-meta-990944 SIMULACRO_OK 5 | visto 22:41:18 | T busca 22:41:19 ; T compilado 22:41:23
+marcas L-meta-990940 SIMULACRO_OK 5 | visto 22:41:18 | T busca 22:41:20 ; T compilado 22:41:25
+marcas L-meta-990952 SIMULACRO_OK 27 | visto 22:41:02 | T busca 22:41:04 ; T compilado 22:41:30
+marcas L-meta-990968 SIMULACRO_OK 51 | visto 22:40:41 | T busca 22:40:43 ; T compilado 22:41:33
+marcas L-meta-990936 SIMULACRO_OK 8 | visto 22:41:24 | T busca 22:41:26 ; T compilado 22:41:34
+prs_rec cache 284 PR; refrescada hace 10 s; cubre 2710 s
+22:41:35 caliente: paquete 3dbcd1d61a2a valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:46:35 caliente: reparto 1/8
+22:46:36 nuevos 991001 990993 990985 990977 990969 990961 
+22:47:03 nuevos 990953 990945 
+22:47:06 nuevos 990937 5689 
+22:47:09 nuevos 6025 
+22:47:12 nuevos 5985 5905 6289 5737 
+22:47:15 nuevos 124809 124833 124721 124697 
+22:47:18 nuevos 124793 
+22:47:21 nuevos 124745 124681 124849 124689 
+22:47:24 nuevos 124785 
+22:47:27 nuevos 124737 124753 124705 124817 
+22:47:30 nuevos 124825 124841 
+22:47:35 nuevos 124769 124713 124865 124761 
+22:47:40 nuevos 124857 124729 
+22:47:43 nuevos 124801 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+marcas L-meta-990993 SIMULACRO_OK 25 | visto 22:46:36 | T busca 22:46:36 ; T compilado 22:47:00
+marcas L-meta-990969 SIMULACRO_OK 28 | visto 22:46:36 | T busca 22:46:42 ; T compilado 22:47:04
+marcas L-meta-990961 SIMULACRO_OK 28 | visto 22:46:36 | T busca 22:46:42 ; T compilado 22:47:04
+marcas L-lib-5689 PR_AJENO_ANTES_2 0 | visto 22:47:06 | busca: 2
+marcas L-meta-991001 SIMULACRO_OK 30 | visto 22:46:36 | T busca 22:46:39 ; T compilado 22:47:09
+marcas L-meta-990945 SIMULACRO_OK 7 | visto 22:47:03 | T busca 22:47:05 ; T compilado 22:47:09
+marcas L-meta-990977 SIMULACRO_OK 34 | visto 22:46:36 | T busca 22:46:42 ; T compilado 22:47:10
+marcas L-lib-6025 PR_AJENO_ANTES_1 3 | visto 22:47:09 | busca: 1
+marcas L-lib-6289 RETIRADO 0 | visto 22:47:12 | 
+marcas L-lib-5905 RETIRADO 0 | visto 22:47:12 | 
+marcas L-lib-5985 RETIRADO 0 | visto 22:47:12 | 
+marcas L-lib-5737 RETIRADO 0 | visto 22:47:12 | 
+marcas L-meta-990937 SIMULACRO_OK 7 | visto 22:47:06 | T busca 22:47:09 ; T compilado 22:47:15
+marcas L-meta-990953 SIMULACRO_OK 24 | visto 22:47:03 | T busca 22:47:05 ; T compilado 22:47:27
+prs_rec cache 560 PR; refrescada hace 269 s; cubre 2969 s
+22:51:39 selecciona: reparto por hash instalado
+22:51:39 caliente: paquete e0fd70501436 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+22:51:39 nuevos 991007 990990 990971 990965 990959 990946 
+22:51:48 nuevos 990938 
+22:52:04 nuevos 990933 
+22:52:13 nuevos 124878 124742 
+22:52:19 nuevos 124723 
+22:52:22 nuevos 124806 124775 
+22:52:25 nuevos 124691 
+22:52:28 nuevos 124867 124714 
+22:52:31 nuevos 124685 124794 
+22:52:33 nuevos 124749 124819 
+22:52:37 caliente: reparto 0/4
+22:52:38 nuevos 991003 990994 990989 
+22:52:41 nuevos 990982 990975 990963 
+22:53:08 nuevos 990954 
+22:53:11 nuevos 990949 
+22:53:18 nuevos 990942 
+22:53:21 nuevos 990935 124877 
+22:53:27 nuevos 124771 124727 
+22:53:30 nuevos 124725 
+22:53:33 nuevos 124759 124719 
+22:53:38 nuevos 124683 124710 124821 124863 
+22:53:41 nuevos 124835 124731 
+22:53:43 nuevos 124799 124695 124875 
+22:53:46 nuevos 124814 
+22:53:49 nuevos 124823 124842 124778 
+22:53:52 nuevos 124837 
+22:53:55 nuevos 124773 124733 124767 124790 
+22:53:57 nuevos 124861 124786 
+22:54:01 nuevos 124765 124802 
+22:54:05 nuevos 124738 124746 
+22:54:08 nuevos 124750 124854 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin subcubo /tmp/subcubo_noop
+marcas L-meta-990933 SIMULACRO_OK 15 | visto 22:52:04 | T busca 22:52:05 ; T compilado 22:52:19
+marcas L-meta-990990 SIMULACRO_OK 39 | visto 22:51:39 | T busca 22:51:41 ; T compilado 22:52:20
+marcas L-meta-991007 SIMULACRO_OK 42 | visto 22:51:39 | T busca 22:51:43 ; T compilado 22:52:25
+marcas L-meta-990959 SIMULACRO_OK 56 | visto 22:51:39 | T busca 22:51:45 ; T compilado 22:52:40
+marcas L-meta-990994 SIMULACRO_OK 28 | visto 22:52:38 | T busca 22:52:38 ; T compilado 22:53:06
+marcas L-meta-990963 SIMULACRO_OK 28 | visto 22:52:41 | T busca 22:52:43 ; T compilado 22:53:09
+marcas L-meta-991003 SIMULACRO_OK 35 | visto 22:52:38 | T busca 22:52:41 ; T compilado 22:53:16
+marcas L-meta-990982 SIMULACRO_OK 37 | visto 22:52:41 | T busca 22:52:43 ; T compilado 22:53:18
+marcas L-meta-990949 SIMULACRO_OK 7 | visto 22:53:11 | T busca 22:53:12 ; T compilado 22:53:19
+marcas L-meta-990989 SIMULACRO_OK 44 | visto 22:52:38 | T busca 22:52:40 ; T compilado 22:53:24
+marcas L-meta-990942 SIMULACRO_OK 6 | visto 22:53:18 | T busca 22:53:22 ; T compilado 22:53:26
+marcas L-meta-990935 SIMULACRO_OK 14 | visto 22:53:21 | T busca 22:53:22 ; T compilado 22:53:35
+marcas L-meta-990975 SIMULACRO_OK 37 | visto 22:52:41 | T busca 22:53:02 ; T compilado 22:53:36
+marcas L-meta-990954 SIMULACRO_OK 28 | visto 22:53:08 | T busca 22:53:11 ; T compilado 22:53:37
+prs_rec cache 590 PR; refrescada hace 142 s; cubre 2842 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-5737 RETIRADO | RETIRADO
+fallo L-lib-5985 RETIRADO | RETIRADO
+fallo L-lib-5905 RETIRADO | RETIRADO
+fallo L-lib-6289 RETIRADO | RETIRADO
+22:55:43 caliente: paquete 99137879b050 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn subcubo
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+marcas L-meta-990933 SIMULACRO_OK 15 | visto 22:52:04 | T busca 22:52:05 ; T compilado 22:52:19
+marcas L-meta-990990 SIMULACRO_OK 39 | visto 22:51:39 | T busca 22:51:41 ; T compilado 22:52:20
+marcas L-meta-991007 SIMULACRO_OK 42 | visto 22:51:39 | T busca 22:51:43 ; T compilado 22:52:25
+marcas L-meta-990959 SIMULACRO_OK 56 | visto 22:51:39 | T busca 22:51:45 ; T compilado 22:52:40
+marcas L-meta-990994 SIMULACRO_OK 28 | visto 22:52:38 | T busca 22:52:38 ; T compilado 22:53:06
+marcas L-meta-990963 SIMULACRO_OK 28 | visto 22:52:41 | T busca 22:52:43 ; T compilado 22:53:09
+marcas L-meta-991003 SIMULACRO_OK 35 | visto 22:52:38 | T busca 22:52:41 ; T compilado 22:53:16
+marcas L-meta-990982 SIMULACRO_OK 37 | visto 22:52:41 | T busca 22:52:43 ; T compilado 22:53:18
+marcas L-meta-990949 SIMULACRO_OK 7 | visto 22:53:11 | T busca 22:53:12 ; T compilado 22:53:19
+marcas L-meta-990989 SIMULACRO_OK 44 | visto 22:52:38 | T busca 22:52:40 ; T compilado 22:53:24
+marcas L-meta-990942 SIMULACRO_OK 6 | visto 22:53:18 | T busca 22:53:22 ; T compilado 22:53:26
+marcas L-meta-990935 SIMULACRO_OK 14 | visto 22:53:21 | T busca 22:53:22 ; T compilado 22:53:35
+marcas L-meta-990975 SIMULACRO_OK 37 | visto 22:52:41 | T busca 22:53:02 ; T compilado 22:53:36
+marcas L-meta-990954 SIMULACRO_OK 28 | visto 22:53:08 | T busca 22:53:11 ; T compilado 22:53:37
+prs_rec cache 590 PR; refrescada hace 324 s; cubre 3024 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-5737 RETIRADO | RETIRADO
+fallo L-lib-5985 RETIRADO | RETIRADO
+fallo L-lib-5905 RETIRADO | RETIRADO
+fallo L-lib-6289 RETIRADO | RETIRADO
+22:58:45 caliente: paquete 9cf6d84ad489 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn
+23:00:40 nuevos 124896 124880 124966 124972 124907 124930 
+23:00:48 nuevos 124926 124924 124913 124882 
+23:00:54 nuevos 124905 124932 124939 124951 
+23:00:57 nuevos 124911 124964 
+23:01:01 nuevos 124958 
+23:01:05 nuevos 124945 124918 124970 
+23:01:10 nuevos 124953 124889 124894 124947 
+23:08:01 parada por control
+fin 23:08:03;       2 PR_AJENO_ANTES_1       1 PR_AJENO_ANTES_2       4 RETIRADO      56 SIMULACRO_OK 
+
+== 23:08:03 RES
+      2 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_2
+      4 RETIRADO
+     56 SIMULACRO_OK
+L-meta-990938	SIMULACRO_OK	11
+L-meta-990933	SIMULACRO_OK	15
+L-meta-990990	SIMULACRO_OK	39
+L-meta-991007	SIMULACRO_OK	42
+L-meta-990959	SIMULACRO_OK	56
+L-meta-990994	SIMULACRO_OK	28
+L-meta-990963	SIMULACRO_OK	28
+L-meta-991003	SIMULACRO_OK	35
+L-meta-990982	SIMULACRO_OK	37
+L-meta-990949	SIMULACRO_OK	7
+L-meta-990989	SIMULACRO_OK	44
+L-meta-990942	SIMULACRO_OK	6
+L-meta-990935	SIMULACRO_OK	14
+L-meta-990975	SIMULACRO_OK	37
+L-meta-990954	SIMULACRO_OK	28
+== PUSH_ERR
+== GEN
+    128 STATUS NO U=
+      3 STATUS NO no
+     18 STATUS NO si
+      2 STATUS OK 10
+      2 STATUS OK 12
+      1 STATUS OK 13
+      3 STATUS OK 14
+      5 STATUS OK 19
+      1 STATUS OK 7 
+      1 STATUS OK 9 
+      3 STATUS OK 99
+      2 STATUS OK M=
+      6 STATUS OK N=
+     23 STATUS OK V=
+      3 STATUS OK b=
+      2 STATUS OK m=
+      4 STATUS OK n=
+      3 STATUS OK ne
+      2 STATUS OK si
+23:01:16	124889	STATUS NO U=13: cota inferior 12 fuera de alcance (max 10) valor_activa	6
+23:01:16	124958	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:20	124918	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	15
+23:01:26	124947	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	16
+23:01:26	124953	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	16
