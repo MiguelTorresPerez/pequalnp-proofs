@@ -1,0 +1,130 @@
+upstream 06ffef74ec Land 294 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 488 s
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+vigia hasta 22:06:44
+10:26:47 nuevos 990452 990449 990446 990443 990440 990437 
+10:27:41 nuevos 990434 
+10:27:47 nuevos 990431 990428 
+10:27:53 nuevos 990425 
+10:27:59 nuevos 990422 25157 
+11:29:52 nuevos 115961 115964 115967 115970 115973 115976 
+11:31:13 nuevos 115979 
+11:31:20 nuevos 115982 
+11:31:27 nuevos 115985 
+11:32:43 nuevos 115994 115991 
+11:32:55 nuevos 115988 
+11:43:42 nuevos 116000 116006 116012 116018 116024 
+11:44:33 nuevos 116030 116036 116042 116048 
+11:44:40 nuevos 116054 
+11:45:52 nuevos 116060 116066 116072 116078 116084 
+11:46:09 nuevos 116090 
+11:46:30 nuevos 116096 116102 116108 
+11:46:52 nuevos 116114 
+11:46:59 nuevos 116120 
+11:47:06 nuevos 116126 116132 
+11:47:32 nuevos 116138 116144 
+11:47:42 nuevos 116150 
+11:47:57 nuevos 116396 116390 116384 116378 116372 
+11:48:20 nuevos 116366 
+11:48:49 nuevos 116360 116354 
+11:49:08 nuevos 116348 116342 
+11:49:22 nuevos 116336 116330 
+11:49:33 nuevos 116324 116318 
+11:49:39 nuevos 116312 
+11:50:26 nuevos 116306 
+11:50:45 nuevos 116300 
+11:53:30 nuevos 116294 
+11:54:14 nuevos 116288 
+11:54:57 nuevos 116282 
+11:55:18 nuevos 116276 
+12:08:30 nuevos 116270 116264 
+12:08:42 nuevos 116258 116252 
+12:10:44 nuevos 116246 
+12:11:53 nuevos 116240 
+12:13:44 nuevos 116234 
+12:15:42 nuevos 116228 
+12:17:25 nuevos 116222 
+12:19:17 nuevos 116216 
+12:21:27 nuevos 116210 
+12:23:14 nuevos 116204 
+12:24:38 nuevos 116198 
+12:25:12 parada por control
+fin 12:25:14;       1 DIFF_RARO       1 FALLO_COLA       7 NO_APARECE_EN_LISTA       3 NO_PASA_COMPROBACIONES      28 PR_AJENO_ANTES_1       1 PR_AJENO_ANTES_2       4 PR_AJENO_TRAS_COMPILAR_1      11 SIMULACRO_OK      12 SUBIDO 
+
+== 12:25:14 RES
+      1 DIFF_RARO
+      1 FALLO_COLA
+      7 NO_APARECE_EN_LISTA
+      3 NO_PASA_COMPROBACIONES
+     28 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_2
+      4 PR_AJENO_TRAS_COMPILAR_1
+     11 SIMULACRO_OK
+     12 SUBIDO
+L-meta-116282	PR_AJENO_ANTES_1	1
+L-meta-116390	NO_APARECE_EN_LISTA	1226
+L-meta-116378	NO_APARECE_EN_LISTA	1226
+L-meta-116264	PR_AJENO_ANTES_1	1
+L-meta-116270	PR_AJENO_ANTES_1	1
+L-meta-116252	PR_AJENO_ANTES_1	0
+L-meta-116366	NO_APARECE_EN_LISTA	1252
+L-meta-116318	NO_APARECE_EN_LISTA	1226
+L-meta-116300	NO_APARECE_EN_LISTA	1227
+L-meta-116240	PR_AJENO_ANTES_1	1
+L-meta-116228	PR_AJENO_ANTES_1	1
+L-meta-116276	NO_APARECE_EN_LISTA	1229
+L-meta-116222	PR_AJENO_ANTES_1	1
+L-meta-116210	PR_AJENO_ANTES_1	1
+L-meta-116204	PR_AJENO_ANTES_1	0
+== PUSH_ERR
+11:45:26 L-meta-116042 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       a57dc3dce16e9c81f8e4fc688130bee3bd646422 -> L-meta-116042 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+11:47:18 L-meta-116090 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       cc833bf9e40d07fbeb0660fd754133846bd7c04e -> L-meta-116090 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+11:47:31 L-meta-116090 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       cc833bf9e40d07fbeb0660fd754133846bd7c04e -> L-meta-116090 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+     11 STATUS NO no
+     10 STATUS OK 10
+     12 STATUS OK 11
+      3 STATUS OK 12
+      1 STATUS OK 13
+      2 STATUS OK 14
+      3 STATUS OK 15
+      2 STATUS OK 19
+      1 STATUS OK 3 
+      1 STATUS OK 5 
+      2 STATUS OK 6 
+      1 STATUS OK 7 
+      6 STATUS OK 8 
+      7 STATUS OK 9 
+      6 STATUS OK V=
+      1 STATUS OK n=
+      1 STATUS OK ne
+     13 STATUS OK po
+      1 STATUS OK si
+12:17:25	116222	STATUS OK 15 puertas 0.00 s lado9	0
+12:19:17	116216	STATUS OK 12 puertas 0.00 s lado9	0
+12:21:27	116210	STATUS OK 10 puertas 0.00 s lado9	0
+12:23:14	116204	STATUS OK 14 puertas 0.00 s lado9	0
+12:24:38	116198	STATUS OK 11 puertas 0.00 s lado9	0
