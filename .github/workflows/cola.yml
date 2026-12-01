@@ -34,5 +34,14 @@ jobs:
           # A step we hold at the desk (marker file reservas/<step>, written only while our lease is live): the desk gives the step to
           # its holder, so another open pull request does not stop ours.
           if [ ! -f "reservas/$STEP" ] && grep -v "^$OWNER " abiertas.txt | grep -E -q "(^|[^0-9A-Za-z])$STEP([^0-9]|$)"; then echo "another open PR already has $STEP: not opening ours"; exit 0; fi
-          gh pr create --repo open-goat/pequalnp-proofs --base main \
-            --head "$OWNER:$STEP" --title "$STEP" --body-file body.md
+          # Up to three tries: GitHub sometimes answers with an error although the pull request was created, so look before trying again.
+          ok=""
+          for i in 1 2 3; do
+            if out=$(gh pr create --repo open-goat/pequalnp-proofs --base main --head "$OWNER:$STEP" --title "$STEP" --body-file body.md 2>&1); then echo "$out"; ok=1; break; fi
+            echo "$out"
+            if echo "$out" | grep -qi "already exists"; then ok=1; break; fi
+            n=$(gh api "repos/open-goat/pequalnp-proofs/pulls?state=open&head=$OWNER:$STEP" --jq 'length' 2>/dev/null || echo 0)
+            if [ "$n" != "0" ]; then echo "the pull request is there"; ok=1; break; fi
+            sleep $((i*20))
+          done
+          [ -n "$ok" ]
