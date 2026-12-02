@@ -1,0 +1,306 @@
+upstream 145fa09a34 L-meta-124593 (#137013); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 478 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 12:24:24
+00:44:28 nuevos 991544 991533 991531 991525 991519 991510 
+00:45:42 nuevos 991506 991497 
+00:45:45 nuevos 991495 991481 
+00:46:04 nuevos 991476 991469 
+00:46:09 nuevos 991462 991457 
+00:46:18 nuevos 991455 991441 
+00:46:23 nuevos 991436 991429 
+00:46:27 nuevos 991422 991417 
+00:47:06 nuevos 991415 991403 991401 
+00:47:09 nuevos 991393 991391 991387 
+00:47:47 nuevos 991385 991379 
+00:48:07 nuevos 991372 991366 
+00:48:13 nuevos 991364 991353 
+00:48:16 nuevos 991351 
+00:48:22 nuevos 991347 
+00:48:25 nuevos 991345 991339 
+00:48:40 nuevos 991332 991326 
+00:48:49 nuevos 991324 991313 991311 
+00:48:55 nuevos 991307 
+00:49:01 nuevos 991305 991294 6385 
+00:49:05 nuevos 6311 
+00:49:08 nuevos 6387 6401 
+00:49:11 nuevos 6443 6429 
+00:49:14 nuevos 6469 6531 
+00:49:16 nuevos 6457 6379 6393 6305 6353 
+00:49:20 nuevos 6441 6313 6565 6527 6567 6455 
+00:49:23 nuevos 6481 6571 6525 6573 6391 6495 
+00:49:26 nuevos 6417 6483 6533 6347 6497 6519 
+00:49:29 nuevos 6415 6339 6351 6403 6559 6345 
+00:49:31 nuevos 6307 124998 124979 125019 125027 125010 
+00:49:34 nuevos 125006 
+00:50:38 nuevos 6801 
+00:50:43 nuevos 6713 
+00:50:47 nuevos 7149 
+00:50:50 nuevos 7315 
+00:50:53 nuevos 6967 
+00:50:57 nuevos 6843 
+00:51:01 nuevos 7121 
+00:51:04 nuevos 6739 6675 
+00:51:07 nuevos 7051 7011 
+00:51:10 nuevos 7177 6649 
+00:51:13 nuevos 7273 6883 
+00:51:16 nuevos 7317 6881 
+00:51:19 nuevos 7093 7053 
+00:51:21 nuevos 7091 6925 
+00:51:24 nuevos 7259 7163 7301 
+00:51:27 nuevos 6747 6753 6927 
+00:51:30 nuevos 7299 7045 7137 6973 
+00:51:32 nuevos 6855 6793 6689 6707 
+00:51:35 nuevos 7161 6621 6663 6705 
+00:51:38 nuevos 6787 7047 6933 6599 
+00:51:41 nuevos 7231 6857 7109 6999 
+00:51:45 nuevos 7087 6959 6971 6895 
+00:51:48 nuevos 6815 7079 7189 7005 
+00:51:50 nuevos 7123 7265 7007 6609 
+00:51:53 nuevos 7135 7085 6841 6869 
+00:51:56 nuevos 7175 6677 7225 6637 
+00:51:59 nuevos 7267 7013 7271 6779 
+00:52:02 nuevos 6635 6919 6817 6711 6791 
+00:52:05 nuevos 6965 6829 6931 6751 6623 
+00:52:08 nuevos 7227 6745 6785 6897 6661 
+00:52:11 nuevos 7039 6803 7233 7219 7303 125004 
+00:52:13 nuevos 124993 125025 124985 124987 125012 
+00:53:55 nuevos 124991 
+00:54:01 nuevos 124913 
+00:54:36 nuevos 124939 
+00:54:51 nuevos 124953 
+00:54:57 nuevos 124918 
+00:55:50 nuevos 124880 
+00:56:31 nuevos 124958 
+00:56:34 nuevos 124972 
+00:56:52 nuevos 124896 
+00:57:04 nuevos 124966 
+00:57:43 nuevos 124951 
+00:58:02 nuevos 124907 
+00:58:15 nuevos 124932 
+00:58:54 nuevos 124889 
+00:59:24 nuevos 124894 
+01:00:07 nuevos 124924 
+01:00:20 nuevos 124945 
+01:00:32 nuevos 124930 
+01:01:31 nuevos 124947 
+01:02:43 nuevos 124964 124970 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+marcas L-meta-991345 SIMULACRO_OK 11 | visto 00:48:25 | T busca 00:48:26 ; T compilado 00:48:36
+marcas L-meta-991326 SIMULACRO_OK 7 | visto 00:48:40 | T busca 00:48:42 ; T compilado 00:48:47
+marcas L-meta-991332 SIMULACRO_OK 7 | visto 00:48:40 | T busca 00:48:42 ; T compilado 00:48:47
+marcas L-meta-991351 SIMULACRO_OK 32 | visto 00:48:16 | T busca 00:48:19 ; T compilado 00:48:49
+marcas L-meta-991347 SIMULACRO_OK 32 | visto 00:48:22 | T busca 00:48:24 ; T compilado 00:48:53
+marcas L-meta-991313 SIMULACRO_OK 6 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:57
+marcas L-meta-991324 SIMULACRO_OK 8 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:58
+marcas L-meta-991311 SIMULACRO_OK 9 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:49:00
+marcas L-meta-991307 SIMULACRO_OK 9 | visto 00:48:55 | T busca 00:48:58 ; T compilado 00:49:05
+marcas L-meta-991305 SIMULACRO_OK 14 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:15
+marcas L-meta-991364 SIMULACRO_OK 55 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:15
+marcas L-meta-991294 SIMULACRO_OK 15 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:16
+marcas L-meta-991353 SIMULACRO_OK 56 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:17
+marcas L-meta-125025 NO_PASA_COMPROBACIONES 604 | visto 00:52:13 | T busca 00:52:44 ; T compilado 01:02:45
+prs_rec cache 64 PR; refrescada hace 124 s; cubre 2824 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+01:03:58 caliente: paquete f4ec4ea4538e valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+marcas L-meta-991345 SIMULACRO_OK 11 | visto 00:48:25 | T busca 00:48:26 ; T compilado 00:48:36
+marcas L-meta-991326 SIMULACRO_OK 7 | visto 00:48:40 | T busca 00:48:42 ; T compilado 00:48:47
+marcas L-meta-991332 SIMULACRO_OK 7 | visto 00:48:40 | T busca 00:48:42 ; T compilado 00:48:47
+marcas L-meta-991351 SIMULACRO_OK 32 | visto 00:48:16 | T busca 00:48:19 ; T compilado 00:48:49
+marcas L-meta-991347 SIMULACRO_OK 32 | visto 00:48:22 | T busca 00:48:24 ; T compilado 00:48:53
+marcas L-meta-991313 SIMULACRO_OK 6 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:57
+marcas L-meta-991324 SIMULACRO_OK 8 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:58
+marcas L-meta-991311 SIMULACRO_OK 9 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:49:00
+marcas L-meta-991307 SIMULACRO_OK 9 | visto 00:48:55 | T busca 00:48:58 ; T compilado 00:49:05
+marcas L-meta-991305 SIMULACRO_OK 14 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:15
+marcas L-meta-991364 SIMULACRO_OK 55 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:15
+marcas L-meta-991294 SIMULACRO_OK 15 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:16
+marcas L-meta-991353 SIMULACRO_OK 56 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:17
+marcas L-meta-125025 NO_PASA_COMPROBACIONES 604 | visto 00:52:13 | T busca 00:52:44 ; T compilado 01:02:45
+prs_rec cache 64 PR; refrescada hace 307 s; cubre 3007 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+01:07:01 caliente: paquete 3f687cfc5468 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124951 NO_PASA_COMPROBACIONES | T compilado 01:08:20 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-124945 NO_PASA_COMPROBACIONES | T compilado 01:11:57 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+marcas L-meta-991332 SIMULACRO_OK 7 | visto 00:48:40 | T busca 00:48:42 ; T compilado 00:48:47
+marcas L-meta-991351 SIMULACRO_OK 32 | visto 00:48:16 | T busca 00:48:19 ; T compilado 00:48:49
+marcas L-meta-991347 SIMULACRO_OK 32 | visto 00:48:22 | T busca 00:48:24 ; T compilado 00:48:53
+marcas L-meta-991313 SIMULACRO_OK 6 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:57
+marcas L-meta-991324 SIMULACRO_OK 8 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:48:58
+marcas L-meta-991311 SIMULACRO_OK 9 | visto 00:48:49 | T busca 00:48:53 ; T compilado 00:49:00
+marcas L-meta-991307 SIMULACRO_OK 9 | visto 00:48:55 | T busca 00:48:58 ; T compilado 00:49:05
+marcas L-meta-991305 SIMULACRO_OK 14 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:15
+marcas L-meta-991364 SIMULACRO_OK 55 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:15
+marcas L-meta-991294 SIMULACRO_OK 15 | visto 00:49:01 | T busca 00:49:02 ; T compilado 00:49:16
+marcas L-meta-991353 SIMULACRO_OK 56 | visto 00:48:13 | T busca 00:48:22 ; T compilado 00:49:17
+marcas L-meta-125025 NO_PASA_COMPROBACIONES 604 | visto 00:52:13 | T busca 00:52:44 ; T compilado 01:02:45
+marcas L-meta-124951 NO_PASA_COMPROBACIONES 604 | visto 00:57:43 | T busca 00:58:20 ; T compilado 01:08:20
+marcas L-meta-124945 NO_PASA_COMPROBACIONES 603 | visto 01:00:20 | T busca 01:01:56 ; T compilado 01:11:57
+prs_rec cache 64 PR; refrescada hace 2751 s; cubre 5451 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-124945 NO_PASA_COMPROBACIONES | T compilado 01:11:57 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+fallo L-meta-124951 NO_PASA_COMPROBACIONES | T compilado 01:08:20 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+fallo L-meta-125025 NO_PASA_COMPROBACIONES | T compilado 01:02:45 ## error: DEMASIADO_LENTO timeout 600 s (tope 300 s) ## rc 98 ## EJES_RAROS ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+01:47:45 caliente: paquete af571fa90387 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+01:55:51 nuevos 125033 125038 125044 125031 125046 
+02:04:02 parada por control
+fin 02:04:04;       3 NO_PASA_COMPROBACIONES       1 PR_AJENO_ANTES_1      44 SIMULACRO_OK 
+
+== 02:04:04 RES
+      3 NO_PASA_COMPROBACIONES
+      1 PR_AJENO_ANTES_1
+     44 SIMULACRO_OK
+L-meta-991332	SIMULACRO_OK	7
+L-meta-991351	SIMULACRO_OK	32
+L-meta-991347	SIMULACRO_OK	32
+L-meta-991313	SIMULACRO_OK	6
+L-meta-991324	SIMULACRO_OK	8
+L-meta-991311	SIMULACRO_OK	9
+L-meta-991307	SIMULACRO_OK	9
+L-meta-991305	SIMULACRO_OK	14
+L-meta-991364	SIMULACRO_OK	55
+L-meta-991294	SIMULACRO_OK	15
+L-meta-991353	SIMULACRO_OK	56
+L-meta-125025	NO_PASA_COMPROBACIONES	604
+L-meta-124951	NO_PASA_COMPROBACIONES	604
+L-meta-124945	NO_PASA_COMPROBACIONES	603
+L-meta-125038	PR_AJENO_ANTES_1	5
+== PUSH_ERR
+== GEN
+     20 STATUS NO U=
+     14 STATUS NO si
+    129 STATUS NO so
+      4 STATUS OK 19
+      2 STATUS OK 99
+      2 STATUS OK M=
+     24 STATUS OK V=
+      2 STATUS OK b=
+      2 STATUS OK id
+      2 STATUS OK m=
+      2 STATUS OK mo
+      4 STATUS OK n=
+      2 STATUS OK ne
+      2 STATUS OK si
+01:56:22	125038	STATUS OK V=10 bytes=241129 name=V_meta_125038__k10 not=1 cert_nd=170 root_lb=10 t=30.74s out=/pq/trabajo/gen/V_meta_125038__k10.lean valor_activa	31
+01:57:26	125031	STATUS NO U=15: cota inferior 14 fuera de alcance (max 10) valor_activa	95
+01:57:32	125044	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	101
+01:57:44	125033	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	113
+01:57:47	125046	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	116
