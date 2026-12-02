@@ -1,0 +1,367 @@
+upstream 1f95228d08 L-lib-7264 (#138581); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 436 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta tnr-0352 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 15:44:34
+04:04:38 nuevos 125268 125275 125240 125242 125339 125192 
+04:04:48 nuevos 125249 125254 125324 125214 
+04:04:59 nuevos 125345 125256 125326 125330 
+04:05:04 nuevos 125159 
+04:05:09 nuevos 125289 
+04:05:12 nuevos 125318 
+04:05:20 nuevos 125296 
+04:05:23 nuevos 125277 125311 125199 125282 
+04:05:34 nuevos 125313 125307 
+04:05:42 nuevos 125294 
+04:05:45 nuevos 125305 125263 
+04:05:48 nuevos 125351 
+04:05:53 nuevos 125280 
+04:06:03 nuevos 125347 
+04:06:07 nuevos 125165 
+04:06:10 nuevos 125261 
+04:06:13 nuevos 125216 125332 
+04:06:21 nuevos 125184 
+04:06:24 nuevos 125202 
+04:06:27 nuevos 125146 
+04:06:29 nuevos 125133 
+04:06:32 nuevos 125150 
+04:06:40 nuevos 125138 125036 125043 
+04:06:50 nuevos 125034 
+04:07:02 nuevos 125041 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+04:07:42 caliente: paquete 534a4a749325 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:08:55 nuevos 25014 
+04:10:43 caliente: reparto 0/4
+04:10:44 nuevos 125272 125337 125335 125258 125264 125239 
+04:10:55 nuevos 125253 125176 125162 125230 
+04:11:04 nuevos 125226 125224 
+04:11:09 nuevos 125300 
+04:11:12 nuevos 125270 125169 125285 
+04:11:15 nuevos 125247 
+04:11:18 nuevos 125293 
+04:11:21 nuevos 125174 
+04:11:24 nuevos 125321 
+04:11:32 nuevos 125266 
+04:11:40 nuevos 125349 125309 
+04:11:45 nuevos 125314 125298 
+04:11:51 nuevos 125279 125291 
+04:12:02 nuevos 125316 125207 
+04:12:08 nuevos 125323 125181 125287 
+04:12:11 nuevos 125245 
+04:12:14 nuevos 125302 
+04:12:17 nuevos 125340 125328 
+04:12:23 nuevos 125251 
+04:12:33 nuevos 125148 125078 
+04:12:39 nuevos 125099 125033 
+04:12:46 nuevos 125044 125031 
+04:13:00 nuevos 125046 
+04:19:18 nuevos 125361 125438 125427 125419 125375 125431 
+04:19:29 nuevos 125396 125404 125433 125363 
+04:19:40 nuevos 125382 125444 125394 
+04:19:45 nuevos 125406 
+04:19:48 nuevos 125377 125380 
+04:19:56 nuevos 125354 
+04:20:01 nuevos 125389 125356 125446 
+04:20:07 nuevos 125412 
+04:20:10 nuevos 125425 125410 
+04:20:12 nuevos 125368 
+04:21:18 nuevos 125499 125484 125503 125478 125467 125501 
+04:21:28 nuevos 125452 125492 125450 125486 125459 
+04:21:39 nuevos 125471 125465 125473 
+04:21:50 nuevos 125490 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+04:25:00 caliente: paquete 9d3c46d474d1 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:34:11 caliente: reparto 2/3
+04:34:12 nuevos 125487 125453 125448 125401 125440 125373 
+04:34:23 nuevos 125430 125405 125398 125456 
+04:34:33 nuevos 125464 125483 
+04:34:36 nuevos 125386 125426 
+04:34:47 nuevos 125409 125489 125395 
+04:34:52 nuevos 125449 
+04:34:55 nuevos 125381 125437 125367 
+04:35:03 nuevos 125455 
+04:35:06 nuevos 125428 125439 125481 
+04:35:14 nuevos 125477 
+04:35:22 nuevos 125400 
+04:35:25 nuevos 125403 125376 125463 
+04:35:33 nuevos 125362 
+04:35:36 nuevos 125393 125480 125495 
+04:35:41 nuevos 125420 
+04:35:46 nuevos 125488 125359 
+04:36:01 nuevos 125391 125429 125454 
+04:36:09 nuevos 125475 125387 125308 125257 
+04:36:14 nuevos 125241 
+04:36:20 nuevos 125304 125273 125283 
+04:36:31 nuevos 125271 
+04:36:36 nuevos 125248 
+04:36:39 nuevos 125338 125260 
+04:36:42 nuevos 125292 125312 
+04:36:58 nuevos 125310 125278 
+04:37:01 nuevos 125319 125147 125145 
+04:37:07 nuevos 125130 125039 
+04:37:16 nuevos 125045 
+04:42:18 nuevos 125543 125546 125511 125548 125534 125529 
+04:43:36 nuevos 125538 125509 
+04:43:39 nuevos 125513 125531 
+04:43:42 nuevos 125523 125517 
+04:43:44 nuevos 125547 125550 
+04:44:32 nuevos 125665 
+04:45:03 nuevos 125527 
+04:45:06 nuevos 125553 
+04:45:09 nuevos 125582 
+04:45:39 nuevos 125648 
+04:45:42 nuevos 125629 125570 
+04:45:45 nuevos 125660 
+04:45:48 nuevos 125651 
+04:46:09 nuevos 125568 
+04:46:27 nuevos 125596 
+04:46:48 nuevos 125586 
+04:46:51 nuevos 125705 
+04:47:16 nuevos 125637 
+04:47:22 caliente: reparto 3/4
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125546 FALLO_COLA | T comprobado 04:43:35 ## T antes_push 04:43:38 ## T push 04:43:48 ## pr_directo: http 201 138841 ## T pr_directo 04:43:51 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125548 FALLO_COLA | T comprobado 04:43:37 ## T antes_push 04:43:41 ## T push 04:43:51 ## pr_directo: http 201 138847 ## T pr_directo 04:43:54 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125547 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+tiempos L-meta-125543 SUBIDO 04:45:02 163 | enunciado 04:42:18 gen 04:42:19 compilado 04:43:36 guard 04:43:37 push 04:43:51 fin 04:45:02 | T busca 04:42:25 ## T compilado 04:43:36 ## 'PEqualNP.Outside.V_meta_125543__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:43:37 ## T antes_push 04:43:41 ## T push 04:43:51 ## pr_directo: http 201 138845 ## T pr_directo 04:43:53 ## ENCOLADO ## SUBIDO 04:45:02
+tiempos L-meta-125538 SUBIDO 04:45:39 121 | enunciado 04:43:36 gen 04:43:37 compilado 04:44:00 guard 04:44:00 push 04:44:07 fin 04:45:39 | T busca 04:43:38 ## T compilado 04:44:00 ## 'PEqualNP.Outside.V_meta_125538__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:44:02 ## base: reuso 506c1c455f ## T antes_push 04:44:03 ## T push 04:44:07 ## pr_directo: http 201 138858 ## T pr_directo 04:44:10 ## ENCOLADO ## SUBIDO 04:45:39
+tiempos L-meta-125550 SUBIDO 04:45:42 116 | enunciado 04:43:44 gen 04:43:46 compilado 04:44:09 guard 04:44:09 push 04:44:44 fin 04:45:42 | T busca 04:43:48 ## T compilado 04:44:09 ## 'PEqualNP.Outside.V_meta_125550__k7' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:44:09 ## base: reuso 506c1c455f ## T antes_push 04:44:10 ## remote:  ## remote: Create a pull request for 'L-meta-125550' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125665 SUBIDO 04:45:44 70 | enunciado 04:44:32 gen 04:44:34 compilado 04:44:51 guard 04:44:51 push 04:45:03 fin 04:45:44 | T busca 04:44:35 ## T compilado 04:44:51 ## 'PEqualNP.Outside.V_meta_125665__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:44:53 ## base: reuso 506c1c455f ## T antes_push 04:44:53 ## T push 04:45:03 ## pr_directo: http 201 138882 ## T pr_directo 04:45:07 ## ENCOLADO ## SUBIDO 04:45:44
+tiempos L-meta-125582 SUBIDO 04:45:47 37 | enunciado 04:45:09 gen 04:45:10 compilado 04:45:27 guard 04:45:28 push 04:45:34 fin 04:45:47 | T busca 04:45:12 ## T compilado 04:45:27 ## 'PEqualNP.Outside.V_meta_125582__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:45:29 ## base: reuso 506c1c455f ## T antes_push 04:45:29 ## T push 04:45:34 ## pr_directo: http 201 138904 ## T pr_directo 04:45:37 ## ENCOLADO ## SUBIDO 04:45:47
+tiempos L-meta-125629 SUBIDO 04:46:47 63 | enunciado 04:45:42 gen 04:45:43 compilado 04:46:25 guard 04:46:25 push 04:46:42 fin 04:46:47 | T busca 04:45:45 ## T compilado 04:46:25 ## 'PEqualNP.Outside.V_meta_125629__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:26 ## base: reuso 506c1c455f ## T antes_push 04:46:26 ## remote: Internal Server Error         ## remote: Request ID E858:3E7A03:4000AAF:5DEC59B:6B0FA2A3         ## remote: Time 2026-12-02T04:46:33Z         ## remote: Create a pull request for 'L-meta-125629' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull
+tiempos L-meta-125596 SUBIDO 04:47:16 47 | enunciado 04:46:27 gen 04:46:29 compilado 04:46:47 guard 04:46:48 push 04:46:54 fin 04:47:16 | T busca 04:46:31 ## T compilado 04:46:47 ## 'PEqualNP.Outside.V_meta_125596__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:49 ## base: reuso 506c1c455f ## T antes_push 04:46:50 ## T push 04:46:54 ## pr_directo: http 201 138960 ## T pr_directo 04:46:57 ## ENCOLADO ## SUBIDO 04:47:16
+marcas L-meta-125546 FALLO_COLA 131 | visto 04:42:18 | T busca 04:42:25 ; T compilado 04:43:33 ; T comprobado 04:43:35 ; T antes_push 04:43:38 ; T push 04:43:48 ; pr_directo: http 201 138841 ; T pr_directo 04:43:51
+marcas L-meta-125543 SUBIDO 04:45:02 163 | visto 04:42:18 | T busca 04:42:25 ; T compilado 04:43:36 ; T comprobado 04:43:37 ; T antes_push 04:43:41 ; T push 04:43:51 ; pr_directo: http 201 138845 ; T pr_directo 04:43:53
+marcas L-meta-125527 PR_AJENO_ANTES_1 1 | visto 04:45:02 | busca: 1
+marcas L-meta-125553 PR_AJENO_ANTES_2 1 | visto 04:45:06 | busca: 2
+marcas L-meta-125548 FALLO_COLA 198 | visto 04:42:18 | T busca 04:42:24 ; T compilado 04:43:36 ; T comprobado 04:43:37 ; T antes_push 04:43:41 ; T push 04:43:51 ; pr_directo: http 201 138847 ; T pr_directo 04:43:54
+marcas L-meta-125538 SUBIDO 04:45:39 121 | visto 04:43:36 | T busca 04:43:38 ; T compilado 04:44:00 ; T comprobado 04:44:02 ; T antes_push 04:44:03 ; T push 04:44:07 ; pr_directo: http 201 138858 ; T pr_directo 04:44:10
+marcas L-meta-125550 SUBIDO 04:45:42 116 | visto 04:43:44 | T busca 04:43:48 ; T compilado 04:44:09 ; T comprobado 04:44:09 ; T antes_push 04:44:10 ; T push 04:44:44 ; pr_directo: http 201 138873 ; T pr_directo 04:44:47
+marcas L-meta-125665 SUBIDO 04:45:44 70 | visto 04:44:32 | T busca 04:44:35 ; T compilado 04:44:51 ; T comprobado 04:44:53 ; T antes_push 04:44:53 ; T push 04:45:03 ; pr_directo: http 201 138882 ; T pr_directo 04:45:07
+marcas L-meta-125582 SUBIDO 04:45:47 37 | visto 04:45:09 | T busca 04:45:12 ; T compilado 04:45:27 ; T comprobado 04:45:29 ; T antes_push 04:45:29 ; T push 04:45:34 ; pr_directo: http 201 138904 ; T pr_directo 04:45:37
+marcas L-meta-125547 PUSH_FALLO 141 | visto 04:43:44 | T busca 04:43:48 ; T compilado 04:44:08 ; T comprobado 04:44:09 ; T antes_push 04:44:10
+marcas L-meta-125648 PR_AJENO_TRAS_COMPILAR_1 39 | visto 04:45:39 | T busca 04:45:46 ; T compilado 04:46:21 ; busca2: 1
+marcas L-meta-125629 SUBIDO 04:46:47 63 | visto 04:45:42 | T busca 04:45:45 ; T compilado 04:46:25 ; T comprobado 04:46:26 ; T antes_push 04:46:26 ; T push 04:46:42 ; pr_directo: http 201 138954 ; T pr_directo 04:46:44
+marcas L-meta-125586 PR_AJENO_ANTES_1 0 | visto 04:46:48 | busca: 1
+marcas L-meta-125596 SUBIDO 04:47:16 47 | visto 04:46:27 | T busca 04:46:31 ; T compilado 04:46:47 ; T comprobado 04:46:49 ; T antes_push 04:46:50 ; T push 04:46:54 ; pr_directo: http 201 138960 ; T pr_directo 04:46:57
+prs_rec cache 258 PR; refrescada hace 8 s; cubre 2708 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-125547 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO
+fallo L-meta-125548 FALLO_COLA | T comprobado 04:43:37 ## T antes_push 04:43:41 ## T push 04:43:51 ## pr_directo: http 201 138847 ## T pr_directo 04:43:54 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125546 FALLO_COLA | T comprobado 04:43:35 ## T antes_push 04:43:38 ## T push 04:43:48 ## pr_directo: http 201 138841 ## T pr_directo 04:43:51 ## FALLO_COLA ## FALLO_COLA
+04:47:26 caliente: paquete f24703931709 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:48:01 nuevos 125584 
+04:48:04 nuevos 125510 125590 
+04:48:07 nuevos 125682 125552 125635 
+04:48:13 nuevos 125559 
+04:48:19 nuevos 125675 
+04:48:24 nuevos 125621 
+04:48:34 nuevos 125677 
+04:48:37 nuevos 125616 
+04:48:43 nuevos 125628 
+04:48:51 nuevos 125649 
+04:48:54 nuevos 125512 
+04:48:56 nuevos 125663 125600 125567 
+04:48:59 nuevos 125696 125694 
+04:49:06 nuevos 125602 
+04:49:12 nuevos 125654 
+04:49:17 nuevos 125689 125642 
+04:49:25 nuevos 125614 125544 
+04:49:31 nuevos 125525 125661 
+04:49:34 nuevos 125571 
+04:50:14 nuevos 125519 
+04:50:20 nuevos 125609 
+04:50:27 nuevos 125592 
+04:50:32 nuevos 125668 125640 
+04:50:36 nuevos 125533 125565 
+04:50:39 nuevos 125506 125578 125573 
+04:50:42 nuevos 125656 
+04:50:45 nuevos 125623 125599 125680 125408 
+04:50:50 nuevos 125497 125436 125415 
+04:50:53 nuevos 125364 
+04:50:59 nuevos 125504 125385 
+04:51:09 nuevos 125358 
+04:51:14 nuevos 125417 125366 
+04:51:17 nuevos 125457 
+04:51:23 nuevos 125379 125434 125422 
+04:51:28 nuevos 125370 125443 
+04:51:34 nuevos 125441 
+04:51:37 nuevos 125462 
+04:51:45 nuevos 125476 
+04:51:48 nuevos 125460 125474 
+04:51:54 nuevos 125469 
+04:51:57 nuevos 125372 
+05:07:46 caliente: reparto 3/3
+05:09:02 parada por control
+fin 05:09:04;       5 FALLO_COLA      27 PR_AJENO_ANTES_1      11 PR_AJENO_ANTES_2       6 PR_AJENO_TRAS_COMPILAR_1       1 PUSH_FALLO      19 SUBIDO 
+
+== 05:09:04 RES
+      5 FALLO_COLA
+     27 PR_AJENO_ANTES_1
+     11 PR_AJENO_ANTES_2
+      6 PR_AJENO_TRAS_COMPILAR_1
+      1 PUSH_FALLO
+     19 SUBIDO
+L-meta-125668	PR_AJENO_ANTES_1	2
+L-meta-125640	PR_AJENO_ANTES_2	2
+L-meta-125565	PR_AJENO_ANTES_1	0
+L-meta-125533	PR_AJENO_ANTES_2	0
+L-meta-125696	SUBIDO 04:50:38	93
+L-meta-125571	SUBIDO 04:50:40	65
+L-meta-125506	PR_AJENO_ANTES_1	1
+L-meta-125578	PR_AJENO_ANTES_2	1
+L-meta-125642	SUBIDO 04:50:42	83
+L-meta-125656	PR_AJENO_ANTES_2	1
+L-meta-125599	PR_AJENO_ANTES_1	2
+L-meta-125623	PR_AJENO_ANTES_1	2
+L-meta-125680	PR_AJENO_ANTES_1	2
+L-meta-125661	SUBIDO 04:50:51	79
+L-meta-125573	SUBIDO 04:51:21	40
+== PUSH_ERR
+04:49:44 L-meta-125642 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       f3f6ad6efafc06e0768ecdc2ff153da9663ed4bc -> L-meta-125642 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+04:49:51 L-meta-125642 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       f3f6ad6efafc06e0768ecdc2ff153da9663ed4bc -> L-meta-125642 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+04:50:02 L-meta-125661 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       6151da3c78fa99eaa75c6dab579964819acad96e -> L-meta-125661 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      1 STATUS NO Ru
+     12 STATUS NO U=
+    103 STATUS NO V=
+      1 STATUS NO no
+      3 STATUS NO si
+     94 STATUS NO ub
+     69 STATUS OK V=
+04:51:56	125460	STATUS NO ub_not_found vmax=16 got=18 valor_tnr	8
+04:51:56	125443	STATUS NO V=16 K=15 fanin:FANIN CAP K=15 t0=-1(120000) 20108.1ms valor_tnr	28
+04:52:09	125474	STATUS NO V=15 K=14 fanin:FANIN CAP K=14 t0=-1(120000) 13028.1ms valor_tnr	21
+04:52:10	125469	STATUS NO V=15 K=14 fanin:FANIN CAP K=14 t0=-1(120000) 7607.2ms valor_tnr	16
+04:52:12	125372	STATUS NO V=15 K=14 fanin:FANIN CAP K=14 t0=-1(120000) 6597.8ms valor_tnr	15
