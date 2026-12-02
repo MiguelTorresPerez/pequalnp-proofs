@@ -1,0 +1,496 @@
+upstream b71c4bc0ba L-lib-6320 (#137134); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 395 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 13:36:56
+01:57:01 nuevos 125036 125041 125043 125034 7191 6819 
+01:57:06 nuevos 7037 6693 
+01:57:08 nuevos 6569 6419 
+01:57:11 nuevos 7089 7061 
+01:57:14 nuevos 6607 7187 
+01:57:17 nuevos 6827 6427 
+01:57:20 nuevos 6723 6529 
+01:57:22 nuevos 6789 6467 
+01:57:25 nuevos 6983 6581 
+01:57:28 nuevos 6915 7269 
+01:57:31 nuevos 7009 6349 
+01:57:34 nuevos 6647 7021 
+01:57:37 nuevos 6433 6981 
+01:57:40 nuevos 6917 7179 
+01:57:42 nuevos 6639 6499 
+01:57:45 nuevos 7139 6873 
+01:57:48 nuevos 7257 7193 
+01:57:51 nuevos 6653 6865 
+01:57:54 nuevos 6761 6867 
+01:57:57 nuevos 6871 6901 
+01:58:02 nuevos 7107 6679 
+01:58:05 nuevos 7295 6957 
+01:58:08 nuevos 7241 6709 
+01:58:11 nuevos 7201 6943 
+01:58:13 nuevos 6557 6859 
+01:58:16 nuevos 6517 7023 
+01:58:19 nuevos 7153 6431 
+01:58:22 nuevos 7281 6941 
+01:58:25 nuevos 6825 7297 
+01:58:28 nuevos 6687 6597 
+01:58:31 nuevos 7151 7255 
+01:58:34 nuevos 7077 6833 
+01:58:36 nuevos 6473 6363 
+01:58:39 nuevos 6541 6645 
+01:58:42 nuevos 6605 6501 
+01:58:45 nuevos 7283 7185 6595 
+01:58:48 nuevos 6691 7147 7243 6903 
+01:58:50 nuevos 7049 6995 6503 7113 6555 
+01:58:53 nuevos 6735 6763 7217 6749 7105 
+01:58:56 nuevos 6651 6777 6515 7215 6459 
+01:58:59 nuevos 6583 7063 7111 7075 6361 
+01:59:04 nuevos 6471 6721 6543 6613 7203 
+01:59:06 nuevos 6611 6737 6425 7229 6929 
+01:59:09 nuevos 6375 7145 6465 6685 6377 6955 
+01:59:12 nuevos 6775 6997 6899 6969 6831 6389 
+01:59:15 nuevos 7035 124994 125029 124980 125008 125020 
+01:59:17 nuevos 125015 
+02:00:41 nuevos 124982 
+02:01:07 nuevos 124996 
+02:01:15 nuevos 125017 
+02:01:36 nuevos 125022 124977 
+02:01:44 nuevos 124989 
+02:01:52 nuevos 25014 
+02:03:07 caliente: reparto 0/4
+02:03:08 nuevos 125038 
+02:03:14 nuevos 125031 
+02:03:32 nuevos 125046 
+02:03:56 nuevos 125033 
+02:04:12 nuevos 125044 
+02:04:21 nuevos 6347 6897 
+02:04:24 nuevos 6469 6855 
+02:04:27 nuevos 6387 7259 
+02:04:29 nuevos 6999 6967 
+02:04:32 nuevos 7231 7121 
+02:04:35 nuevos 6925 7315 
+02:04:38 nuevos 7265 7045 
+02:04:41 nuevos 6817 6481 
+02:04:44 nuevos 6973 7177 
+02:04:47 nuevos 7161 7051 
+02:04:50 nuevos 6803 6567 
+02:04:53 nuevos 6881 6457 
+02:04:56 nuevos 6353 6483 
+02:04:59 nuevos 7007 6663 
+02:05:02 nuevos 7013 6573 
+02:05:06 nuevos 6351 6965 
+02:05:11 nuevos 6519 7123 
+02:05:13 nuevos 6637 7267 
+02:05:16 nuevos 6869 7087 6401 
+02:05:19 nuevos 6429 6791 6527 
+02:05:22 nuevos 7227 7219 7053 
+02:05:24 nuevos 6455 6443 7011 
+02:05:27 nuevos 6525 6621 6391 
+02:05:30 nuevos 7233 7273 6745 
+02:05:33 nuevos 6747 6895 7225 
+02:05:36 nuevos 6689 6959 6787 
+02:05:39 nuevos 6677 6751 6705 
+02:05:41 nuevos 6495 6533 6857 
+02:05:44 nuevos 6441 7317 6675 6415 
+02:05:47 nuevos 6931 6649 6497 6417 
+02:05:50 nuevos 6933 6565 6711 7175 7079 6635 
+02:05:53 nuevos 6609 6531 7137 7093 7301 6403 
+02:05:56 nuevos 6971 6801 6841 7135 7299 7039 
+02:05:58 nuevos 6661 6919 7271 6883 6713 6599 
+02:06:02 nuevos 7085 7163 7149 6793 6385 6753 
+02:06:05 nuevos 7091 6815 6779 7109 7303 6829 
+02:06:10 nuevos 6785 6623 7047 6393 7189 6379 
+02:06:12 nuevos 6559 7005 6843 6739 6571 6927 
+02:06:15 nuevos 125006 124979 125012 124993 124987 124991 
+02:08:01 nuevos 125010 
+02:08:22 nuevos 124998 
+02:08:35 nuevos 125019 125004 
+02:08:41 nuevos 125027 
+02:34:23 caliente: reparto 1/4
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+marcas L-meta-125038 PR_AJENO_ANTES_2 5 | visto 02:03:08 | busca: 2
+prs_rec cache 300 PR; refrescada hace 1859 s; cubre 3520 s
+selecciona: reparto por hash ya estaba
+02:34:26 caliente: paquete 2c8516048660 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:34:27 nuevos 125035 125040 125042 125037 6625 7275 
+02:34:29 nuevos 7223 6491 
+02:34:32 nuevos 7167 6485 
+02:34:35 nuevos 6619 6847 
+02:34:38 nuevos 6659 6909 
+02:34:41 nuevos 6487 7127 
+02:34:44 nuevos 6921 7209 
+02:34:46 nuevos 6811 7261 
+02:34:49 nuevos 7159 6891 
+02:34:52 nuevos 6795 6805 
+02:34:55 nuevos 7003 6961 
+02:34:58 nuevos 7305 7083 
+02:35:01 nuevos 6439 6447 
+02:35:04 nuevos 6631 6839 
+02:35:08 nuevos 6879 7289 
+02:35:10 nuevos 7125 6781 
+02:35:13 nuevos 7133 7249 
+02:35:16 nuevos 6935 6813 
+02:35:19 nuevos 7165 6887 
+02:35:22 nuevos 7237 6893 
+02:35:27 nuevos 7277 6937 
+02:35:29 nuevos 7173 6963 
+02:35:32 nuevos 6845 7043 
+02:35:35 nuevos 6451 6807 
+02:35:38 nuevos 7119 7171 
+02:35:41 nuevos 6949 7221 
+02:35:44 nuevos 7069 6975 
+02:35:46 nuevos 6853 6479 
+02:35:49 nuevos 7015 6665 
+02:35:52 nuevos 6755 7235 
+02:35:55 nuevos 7029 6923 
+02:35:58 nuevos 7055 7001 
+02:36:01 nuevos 6769 6851 7081 
+02:36:05 nuevos 7311 6797 7131 
+02:36:07 nuevos 7097 7041 6633 
+02:36:10 nuevos 7313 7263 6977 
+02:36:13 nuevos 6783 6627 6445 
+02:36:15 nuevos 6885 6757 7057 
+02:36:18 nuevos 7017 7095 6453 
+02:36:21 nuevos 7307 6667 7199 
+02:36:24 nuevos 6989 6493 125000 
+02:36:28 nuevos 124983 125028 
+02:36:31 nuevos 125021 
+02:36:37 nuevos 124981 
+02:36:39 nuevos 125014 
+02:38:22 nuevos 125002 
+02:38:35 nuevos 125023 
+02:38:38 nuevos 124988 
+02:38:54 nuevos 124997 
+02:39:02 nuevos 125009 
+02:39:31 nuevos 125016 
+02:48:51 nuevos 125147 125151 125145 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+marcas L-meta-125038 PR_AJENO_ANTES_2 5 | visto 02:03:08 | busca: 2
+prs_rec cache 300 PR; refrescada hace 3017 s; cubre 4678 s
+selecciona: reparto por hash ya estaba
+02:53:45 caliente: paquete f9c970628ac7 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:53:45 nuevos 6864 6788 6762 6498 6774 6982 
+02:55:07 nuevos 6980 
+02:55:30 nuevos 6830 
+02:55:33 nuevos 6928 
+02:55:37 nuevos 6980 6898 
+02:55:41 nuevos 6824 
+02:55:53 nuevos 6994 
+02:55:56 nuevos 6942 
+02:55:59 nuevos 6968 
+02:56:46 nuevos 7152 
+02:56:49 nuevos 7144 6652 
+02:56:53 nuevos 6826 6872 
+02:56:56 nuevos 7138 
+02:57:10 nuevos 6902 
+02:57:14 nuevos 7150 6644 
+02:57:20 nuevos 6818 
+02:57:23 nuevos 6832 
+02:57:37 nuevos 6464 
+02:57:40 nuevos 6916 
+02:57:43 nuevos 6612 6914 
+02:57:46 nuevos 6900 6956 
+02:57:50 nuevos 6458 7146 
+02:57:55 nuevos 6940 6996 
+02:58:06 nuevos 6954 
+02:58:58 caliente: reparto 2/4
+02:58:59 nuevos 7174 6964 6778 125149 125032 
+02:59:05 nuevos 125045 125039 125047 
+02:59:20 nuevos 7253 
+02:59:23 nuevos 6643 
+02:59:26 nuevos 7285 
+02:59:29 nuevos 6823 
+02:59:33 nuevos 7205 
+02:59:36 nuevos 7239 
+02:59:39 nuevos 6840 
+02:59:45 nuevos 7195 
+02:59:48 nuevos 7155 
+02:59:52 nuevos 6970 
+03:00:00 nuevos 7031 
+03:00:09 nuevos 7103 
+03:00:12 nuevos 7065 
+03:00:26 nuevos 25157 7251 
+03:00:29 nuevos 6842 
+03:00:32 nuevos 6792 
+03:00:36 nuevos 7019 7207 
+03:00:39 nuevos 6966 6800 
+03:00:45 nuevos 7247 7115 
+03:00:48 nuevos 7293 7160 7197 
+03:00:59 nuevos 7141 7059 6889 
+03:01:03 nuevos 7245 6945 7143 
+03:01:14 nuevos 6799 7117 6985 6964 7287 
+03:01:27 nuevos 6972 7279 6894 6932 6816 7169 
+03:01:38 nuevos 6953 7211 7174 6837 6913 6924 
+03:01:41 nuevos 7073 6882 7071 6802 6814 7148 
+03:01:44 nuevos 6911 7027 6907 7309 6930 6896 
+03:01:48 nuevos 6987 6821 7183 6958 6939 7157 
+03:01:51 nuevos 6918 6991 6880 6951 6905 6809 
+03:01:54 nuevos 7033 6979 6835 7162 7181 6993 
+03:01:59 nuevos 7213 7067 6926 7129 7025 6849 
+03:02:03 nuevos 7291 7099 6947 7101 125013 125024 
+03:02:06 nuevos 125030 125007 125011 124986 
+03:04:24 nuevos 125018 
+03:04:30 nuevos 124999 
+03:04:45 nuevos 124984 124990 
+03:04:53 nuevos 125005 124992 
+03:07:05 nuevos 125026 25467 
+03:07:50 nuevos 7006 6998 7012 7004 7010 
+03:13:53 nuevos 125225 125244 125154 125189 125212 125194 
+03:13:56 nuevos 125233 125250 125246 125204 125196 125163 
+03:13:59 nuevos 125177 125161 125156 125227 125219 125210 
+03:14:04 nuevos 125175 125180 125231 125238 125168 125182 
+03:14:08 nuevos 125206 
+03:15:47 nuevos 125252 125301 125273 125315 125271 125303 
+03:15:50 nuevos 125299 125334 125317 125343 125267 125265 
+03:15:53 nuevos 125286 125322 125290 125284 125292 125348 
+03:15:56 nuevos 125341 125320 125336 125329 125278 125308 
+03:15:59 nuevos 125259 
+03:21:18 nuevos 7038 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-lib-6980 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+tiempos L-lib-6998 SUBIDO 03:09:28 98 | enunciado 03:07:50 gen 03:07:50 compilado 03:07:57 guard 03:07:57 push 03:09:18 fin 03:09:28 | T busca 03:07:53 ## T compilado 03:07:57 ## 'PEqualNP.Outside.L_lib_6998' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:20 ## T antes_push 03:08:46 ## T push 03:09:18 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:09:28
+tiempos L-lib-7012 SUBIDO 03:09:30 100 | enunciado 03:07:50 gen 03:07:50 compilado 03:07:57 guard 03:07:57 push 03:09:22 fin 03:09:30 | T busca 03:07:53 ## T compilado 03:07:57 ## 'PEqualNP.Outside.L_lib_7012' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:44 ## T antes_push 03:08:54 ## T push 03:09:22 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:09:30
+tiempos L-lib-7006 SUBIDO 03:09:34 104 | enunciado 03:07:50 gen 03:07:50 compilado 03:08:03 guard 03:08:04 push 03:09:30 fin 03:09:34 | T busca 03:07:53 ## T compilado 03:08:03 ## 'PEqualNP.Outside.L_lib_7006' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:52 ## T antes_push 03:09:01 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 03:09:30 ## pr_directo: no (lista directa: no disponible); decide cola.yml
+tiempos L-lib-7010 SUBIDO 03:09:37 107 | enunciado 03:07:50 gen 03:07:50 compilado 03:07:57 guard 03:07:57 push 03:09:31 fin 03:09:37 | T busca 03:07:53 ## T compilado 03:07:57 ## 'PEqualNP.Outside.L_lib_7010' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:12 ## T antes_push 03:08:42 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 03:09:31 ## pr_directo: no (lista directa: no disponible); decide cola.yml
+tiempos L-lib-7004 SUBIDO 03:09:59 129 | enunciado 03:07:50 gen 03:07:50 compilado 03:08:12 guard 03:08:12 push 03:09:55 fin 03:09:59 | T busca 03:07:53 ## T compilado 03:08:12 ## 'PEqualNP.Outside.L_lib_7004' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:56 ## T antes_push 03:09:14 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       dc864258ffb69e71d05e045aa97d96fb5ba7833e ->
+tiempos L-lib-7038 SUBIDO 03:22:26 68 | enunciado 03:21:18 gen 03:21:18 compilado 03:21:23 guard 03:21:24 push 03:22:15 fin 03:22:26 | T busca 03:21:20 ## T compilado 03:21:23 ## 'PEqualNP.Outside.L_lib_7038' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:21:40 ## base: reuso 2e7d6be7d3 ## T antes_push 03:22:05 ## T push 03:22:15 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:22:26
+busca_err 02:57:14 busca error api 1 L-lib-7150
+busca_err 02:57:16 busca error api 2 L-lib-6902
+busca_err 02:57:18 busca error api 2 L-lib-6644
+busca_err 02:57:18 busca error api 2 L-lib-7150
+busca_err 02:57:19 busca por ficheros L-lib-6872: 1
+busca_err 02:57:21 busca por ficheros L-lib-7138: 2
+busca_err 02:57:22 busca error api 1 L-lib-6818
+busca_err 02:57:23 busca error api 1 L-lib-6832
+busca_err 02:57:25 busca error api 2 L-lib-6818
+busca_err 02:57:27 busca error api 2 L-lib-6832
+busca_err 02:57:35 busca por ficheros L-lib-6902: 1
+busca_err 02:57:42 busca por ficheros L-lib-7150: 2
+busca_err 02:57:57 busca error api 1 L-lib-6940
+busca_err 02:57:57 busca error api 1 L-lib-6996
+busca_err 02:58:00 busca error api 2 L-lib-6996
+busca_err 02:58:00 busca error api 2 L-lib-6940
+busca_err 02:58:04 busca por ficheros L-lib-6644: 1
+busca_err 02:58:08 busca error api 1 L-lib-6954
+busca_err 02:58:10 busca por ficheros L-lib-6818: 2
+busca_err 02:58:11 busca error api 2 L-lib-6954
+busca_err 02:58:14 busca por ficheros L-lib-6832: 1
+busca_err 02:58:20 busca por ficheros L-lib-6996: 1
+busca_err 02:58:30 busca por ficheros L-lib-6940: 3
+busca_err 02:58:32 busca por ficheros L-lib-6954: 2
+marcas L-lib-6880 PR_AJENO_ANTES_3 2 | visto 03:01:51 | busca: 3
+marcas L-lib-7162 PR_AJENO_ANTES_1 1 | visto 03:01:54 | busca: 1
+marcas L-lib-6926 PR_AJENO_ANTES_2 3 | visto 03:01:59 | busca: 2
+marcas L-lib-6998 SUBIDO 03:09:28 98 | visto 03:07:50 | T busca 03:07:53 ; T compilado 03:07:57 ; T comprobado 03:08:20 ; T antes_push 03:08:46 ; T push 03:09:18 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7012 SUBIDO 03:09:30 100 | visto 03:07:50 | T busca 03:07:53 ; T compilado 03:07:57 ; T comprobado 03:08:44 ; T antes_push 03:08:54 ; T push 03:09:22 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7006 SUBIDO 03:09:34 104 | visto 03:07:50 | T busca 03:07:53 ; T compilado 03:08:03 ; T comprobado 03:08:52 ; T antes_push 03:09:01 ; T push 03:09:30 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7010 SUBIDO 03:09:37 107 | visto 03:07:50 | T busca 03:07:53 ; T compilado 03:07:57 ; T comprobado 03:08:12 ; T antes_push 03:08:42 ; T push 03:09:31 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7004 SUBIDO 03:09:59 129 | visto 03:07:50 | T busca 03:07:53 ; T compilado 03:08:12 ; T comprobado 03:08:56 ; T antes_push 03:09:14 ; T push 03:09:55 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-meta-6980 NO_APARECE_EN_LISTA 1252 | visto 02:55:37 | T busca 02:55:09 ; T compilado 02:55:29 ; T busca 02:55:39 ; T compilado 02:55:42 ; T comprobado 02:57:00 ; T antes_push 02:57:08
+marcas L-meta-7174 NO_APARECE_EN_LISTA 1233 | visto 03:01:38 | T busca 02:59:00 ; T compilado 02:59:04 ; busca: 1
+marcas L-meta-6964 NO_APARECE_EN_LISTA 1234 | visto 03:01:14 | T busca 02:59:00 ; T compilado 02:59:04 ; busca: 1
+marcas L-meta-6778 NO_APARECE_EN_LISTA 1247 | visto 02:58:59 | T busca 02:59:00 ; T compilado 02:59:17
+marcas L-meta-25157 NO_APARECE_EN_LISTA 1234 | visto 03:00:26 | T busca 03:00:28 ; T compilado 03:00:32
+marcas L-lib-7038 SUBIDO 03:22:26 68 | visto 03:21:18 | T busca 03:21:20 ; T compilado 03:21:23 ; T comprobado 03:21:40 ; T antes_push 03:22:05 ; T push 03:22:15 ; pr_directo: no (lista directa: no disponible); decide cola.y
+prs_rec cache 558 PR; refrescada hace 13 s; cubre 2713 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-6980 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+03:22:28 caliente: paquete 1334c2152782 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+03:23:18 nuevos 7052 7050 7044 7046 
+03:24:48 nuevos 7084 7090 
+03:25:10 nuevos 7078 
+03:25:13 nuevos 7086 
+03:25:30 caliente: reparto 3/4
+03:25:31 nuevos 125223 125347 
+03:25:34 nuevos 125256 125235 
+03:25:38 nuevos 125307 125294 
+03:25:41 nuevos 125190 125351 
+03:25:44 nuevos 125326 125249 
+03:25:47 nuevos 125184 125165 125313 
+03:25:50 nuevos 125280 125296 125237 
+03:25:53 nuevos 125202 125330 125228 
+03:25:56 nuevos 125275 125221 125209 
+03:26:04 nuevos 125263 125318 125173 
+03:26:08 nuevos 125171 125282 125289 
+03:26:12 nuevos 125200 125268 125261 
+03:26:16 nuevos 125311 125178 125214 
+03:26:20 nuevos 125199 125216 125159 
+03:26:24 nuevos 125345 125277 125240 
+03:26:28 nuevos 125305 125167 125242 
+03:26:34 nuevos 125324 125192 125254 
+03:26:38 nuevos 125186 125339 125332 
+03:26:42 nuevos 125146 125150 125152 
+03:26:50 nuevos 7028 
+03:26:53 nuevos 7082 
+03:27:17 nuevos 7096 
+03:27:49 nuevos 7016 
+03:27:52 nuevos 7068 7042 
+03:27:55 nuevos 7014 7040 7054 
+03:28:03 nuevos 7002 7080 7056 
+03:28:09 nuevos 7094 7000 
+03:30:18 nuevos 7132 7130 7118 7124 7126 
+03:31:44 nuevos 7130 
+03:36:22 nuevos 7208 7198 
+03:37:11 nuevos 7126 
+
+== 03:37:53 RES
+      5 NO_APARECE_EN_LISTA
+     30 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_13
+     26 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_20
+     14 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+      4 PUSH_FALLO
+     18 SUBIDO
+L-lib-7042	PR_AJENO_ANTES_2	1
+L-lib-7014	PR_AJENO_ANTES_3	3
+L-lib-7040	PR_AJENO_ANTES_2	3
+L-lib-7054	PR_AJENO_ANTES_2	3
+L-lib-7080	PR_AJENO_ANTES_1	1
+L-lib-7056	PR_AJENO_ANTES_1	1
+L-lib-7002	PR_AJENO_ANTES_3	1
+L-lib-7096	SUBIDO 03:28:05	48
+L-lib-7000	PR_AJENO_ANTES_3	3
+L-lib-7094	SUBIDO 03:28:48	39
+L-lib-7126	SUBIDO 03:32:23	124
+L-lib-7118	SUBIDO 03:32:25	126
+L-lib-7130	SUBIDO 03:32:28	129
+L-lib-7132	SUBIDO 03:32:30	131
+L-lib-7124	SUBIDO 03:32:32	133
+== PUSH_ERR
+03:37:11 L-lib-7208 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       5caf31473ee94a38c45408254b2ebcf79097c185 -> L-lib-7208 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+03:37:20 L-lib-7208 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       5caf31473ee94a38c45408254b2ebcf79097c185 -> L-lib-7208 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+03:37:33 L-lib-7208 intento 3:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       5caf31473ee94a38c45408254b2ebcf79097c185 -> L-lib-7208 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+     49 STATUS NO U=
+      2 STATUS NO no
+     99 STATUS NO pl
+     22 STATUS NO si
+    395 STATUS NO so
+      1 STATUS OK V=
+    102 STATUS OK id
+      1 STATUS OK po
+03:30:19	7130	STATUS OK id=L-lib-7130 n=6 mode=lb val=14 prims=33 bytes=4847 t=0.00s file=/pq/trabajo/gen/L_lib_7130.lean subcubo	1
+03:31:44	7130	STATUS OK id=L-meta-7130 n=6 mode=lb val=14 prims=33 bytes=4851 t=0.00s file=/pq/trabajo/gen/L_meta_7130.lean subcubo	0
+03:36:22	7198	STATUS OK id=L-lib-7198 n=6 mode=lb val=16 prims=29 bytes=20324 t=0.00s file=/pq/trabajo/gen/L_lib_7198.lean subcubo	0
+03:36:22	7208	STATUS OK id=L-lib-7208 n=6 mode=lb val=15 prims=28 bytes=4878 t=0.00s file=/pq/trabajo/gen/L_lib_7208.lean subcubo	0
+03:37:11	7126	STATUS OK id=L-meta-7126 n=6 mode=lb val=13 prims=26 bytes=4854 t=0.00s file=/pq/trabajo/gen/L_meta_7126.lean subcubo	0
