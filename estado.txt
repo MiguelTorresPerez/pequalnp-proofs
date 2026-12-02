@@ -1,0 +1,871 @@
+upstream ffd069785c L-pcx-618 (#138710); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 424 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta tnr-0352 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 16:01:58
+04:22:03 nuevos 125450 125433 125356 125404 125478 125427 
+04:22:13 nuevos 125389 125412 125380 125354 
+04:22:23 nuevos 125363 125382 
+04:22:31 nuevos 125406 
+04:22:34 nuevos 125471 125492 
+04:22:37 nuevos 125396 
+04:22:40 nuevos 125394 
+04:22:43 nuevos 125503 125368 
+04:22:46 nuevos 125490 
+04:22:49 nuevos 125501 
+04:22:51 nuevos 125473 
+04:22:54 nuevos 125419 
+04:23:00 nuevos 125459 
+04:23:08 nuevos 125465 
+04:23:11 nuevos 125446 125361 
+04:23:14 nuevos 125425 
+04:23:20 nuevos 125484 
+04:23:23 nuevos 125444 
+04:23:25 nuevos 125410 125467 125438 
+04:23:28 nuevos 125377 
+04:23:31 nuevos 125486 
+04:23:34 nuevos 125452 125375 
+04:23:37 nuevos 125431 
+04:23:40 nuevos 125499 
+04:23:43 nuevos 125239 
+04:23:46 nuevos 125340 
+04:23:48 nuevos 125291 
+04:23:51 nuevos 125176 
+04:24:02 nuevos 125337 125251 125266 
+04:24:08 nuevos 125302 
+04:24:11 nuevos 125349 
+04:24:19 nuevos 125287 125253 
+04:24:22 nuevos 125272 
+04:24:27 nuevos 125258 
+04:24:30 nuevos 125298 125335 125207 
+04:24:36 nuevos 125279 
+04:24:39 nuevos 125323 125285 125224 
+04:24:44 nuevos 125245 
+04:24:55 nuevos 125293 125321 
+04:25:05 nuevos 125169 125314 125270 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+04:25:12 caliente: paquete 9d3c46d474d1 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:25:13 nuevos 125181 
+04:25:18 nuevos 125309 
+04:25:23 nuevos 125300 125316 
+04:25:29 nuevos 125174 
+04:25:34 nuevos 125328 125264 
+04:25:37 nuevos 125230 
+04:25:48 nuevos 125247 125078 
+04:25:51 nuevos 125148 125033 
+04:25:56 nuevos 125031 
+04:26:02 nuevos 125044 125046 
+04:33:20 caliente: reparto 0/3
+04:33:21 nuevos 25157 125472 125413 125432 125415 125436 
+04:33:32 nuevos 125416 125378 125460 
+04:33:42 nuevos 125411 125462 125369 
+04:33:51 nuevos 125470 125383 125365 
+04:34:02 nuevos 125441 125423 
+04:34:11 nuevos 125502 125496 
+04:34:14 nuevos 125384 
+04:34:21 nuevos 125360 
+04:34:24 nuevos 125482 
+04:34:30 nuevos 125445 
+04:34:33 nuevos 125466 
+04:34:36 nuevos 125476 
+04:34:41 nuevos 125469 
+04:34:47 nuevos 125447 
+04:34:49 nuevos 125435 
+04:35:02 nuevos 125357 125397 125498 
+04:35:08 nuevos 125458 
+04:35:11 nuevos 125474 
+04:35:17 nuevos 125358 125494 
+04:35:27 nuevos 125417 125500 
+04:35:38 nuevos 125372 125461 125493 125422 
+04:35:46 nuevos 125346 125189 
+04:35:57 nuevos 125286 
+04:36:00 nuevos 125261 125263 
+04:36:07 nuevos 125297 125350 
+04:36:15 nuevos 125311 
+04:36:17 nuevos 125290 125325 
+04:36:26 nuevos 125267 125265 
+04:36:28 nuevos 125284 125341 125289 
+04:36:34 nuevos 125307 
+04:36:39 nuevos 125231 125240 125295 
+04:36:50 nuevos 125320 125336 
+04:36:53 nuevos 125168 125327 
+04:37:02 nuevos 125332 125275 125301 
+04:37:12 nuevos 125305 125299 
+04:37:14 nuevos 125344 125154 125330 
+04:37:27 nuevos 125315 
+04:37:30 nuevos 125303 
+04:37:33 nuevos 125184 
+04:37:36 nuevos 125185 
+04:37:39 nuevos 125343 
+04:37:42 nuevos 125348 125149 
+04:37:45 nuevos 125091 125146 
+04:37:48 nuevos 125085 
+04:37:56 nuevos 125032 
+04:37:59 nuevos 125047 
+04:38:02 nuevos 125036 
+04:38:06 nuevos 25467 
+04:38:42 nuevos 25014 
+04:42:19 nuevos 125512 125515 125524 125507 125519 125544 
+04:43:09 nuevos 125539 125526 
+04:43:11 nuevos 125533 
+04:43:48 nuevos 125541 
+04:43:51 nuevos 125525 
+04:43:53 nuevos 125530 125545 125506 
+04:43:56 nuevos 125542 125522 125510 
+04:44:17 nuevos 125576 125643 125659 125636 
+04:44:33 nuevos 125561 
+04:45:09 nuevos 125674 
+04:45:30 nuevos 125619 
+04:45:51 nuevos 125580 
+04:46:08 nuevos 125552 
+04:46:11 nuevos 125579 125676 
+04:46:13 nuevos 125645 125592 125633 
+04:46:30 nuevos 125653 
+04:46:36 nuevos 125589 
+04:46:42 nuevos 125684 
+04:46:59 nuevos 125604 
+04:47:12 nuevos 125557 
+04:47:18 nuevos 125575 
+04:47:21 nuevos 125601 
+04:47:23 nuevos 125615 125591 
+04:47:27 caliente: reparto 0/4
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+tiempos L-meta-125561 SUBIDO 04:46:11 96 | enunciado 04:44:32 gen 04:44:34 compilado 04:45:04 guard 04:45:04 push 04:45:42 fin 04:46:11 | T busca 04:44:37 ## T compilado 04:45:03 ## 'PEqualNP.Outside.V_meta_125561__k7' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:45:06 ## base: reuso 506c1c455f ## T antes_push 04:45:06 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       df879c5190e7278b2bc14bdb25df02189f63a1f0 ->
+tiempos L-meta-125636 SUBIDO 04:46:23 119 | enunciado 04:44:17 gen 04:44:23 compilado 04:44:59 guard 04:45:00 push 04:46:18 fin 04:46:23 | T busca 04:44:27 ## T compilado 04:44:59 ## 'PEqualNP.Outside.V_meta_125636__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:45:00 ## base: reuso 506c1c455f ## T antes_push 04:45:00 ## remote:  ## remote: Create a pull request for 'L-meta-125636' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125580 SUBIDO 04:46:33 41 | enunciado 04:45:51 gen 04:45:52 compilado 04:46:07 guard 04:46:08 push 04:46:27 fin 04:46:33 | T busca 04:45:53 ## T compilado 04:46:07 ## 'PEqualNP.Outside.V_meta_125580__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:09 ## base: reuso 506c1c455f ## T antes_push 04:46:10 ## remote:  ## remote: Create a pull request for 'L-meta-125580' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125619 SUBIDO 04:46:56 85 | enunciado 04:45:30 gen 04:45:31 compilado 04:45:47 guard 04:45:48 push 04:46:45 fin 04:46:56 | T busca 04:45:31 ## T compilado 04:45:47 ## 'PEqualNP.Outside.V_meta_125619__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:45:49 ## base: reuso 506c1c455f ## T antes_push 04:45:50 ## remote:  ## remote: Create a pull request for 'L-meta-125619' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125592 SUBIDO 04:47:09 54 | enunciado 04:46:13 gen 04:46:15 compilado 04:46:45 guard 04:46:45 push 04:46:56 fin 04:47:09 | T busca 04:46:17 ## T compilado 04:46:45 ## 'PEqualNP.Outside.V_meta_125592__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:46 ## base: reuso 506c1c455f ## T antes_push 04:46:46 ## T push 04:46:56 ## pr_directo: no (lista directa: 1); decide cola.yml ## ENCOLADO ## SUBIDO 04:47:09
+tiempos L-meta-125645 SUBIDO 04:47:21 66 | enunciado 04:46:13 gen 04:46:15 compilado 04:46:45 guard 04:46:46 push 04:46:56 fin 04:47:21 | T busca 04:46:17 ## T compilado 04:46:45 ## 'PEqualNP.Outside.V_meta_125645__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:46 ## base: reuso 506c1c455f ## T antes_push 04:46:46 ## T push 04:46:56 ## pr_directo: http 201 138961 ## T pr_directo 04:46:59 ## ENCOLADO ## SUBIDO 04:47:21
+tiempos L-meta-125633 SUBIDO 04:47:23 68 | enunciado 04:46:13 gen 04:46:15 compilado 04:46:45 guard 04:46:46 push 04:46:57 fin 04:47:23 | T busca 04:46:17 ## T compilado 04:46:45 ## 'PEqualNP.Outside.V_meta_125633__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:46 ## base: reuso 506c1c455f ## T antes_push 04:46:47 ## T push 04:46:57 ## pr_directo: http 201 138962 ## T pr_directo 04:46:59 ## ENCOLADO ## SUBIDO 04:47:23
+tiempos L-meta-125653 SUBIDO 04:47:26 54 | enunciado 04:46:30 gen 04:46:32 compilado 04:46:55 guard 04:46:56 push 04:47:09 fin 04:47:26 | T busca 04:46:33 ## T compilado 04:46:55 ## 'PEqualNP.Outside.V_meta_125653__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 04:46:57 ## base: reuso 506c1c455f ## T antes_push 04:46:58 ## T push 04:47:09 ## pr_directo: http 201 138971 ## T pr_directo 04:47:12 ## ENCOLADO ## SUBIDO 04:47:26
+marcas L-meta-125579 PR_AJENO_ANTES_1 1 | visto 04:46:11 | busca: 1
+marcas L-meta-125636 SUBIDO 04:46:23 119 | visto 04:44:17 | T busca 04:44:27 ; T compilado 04:44:59 ; T comprobado 04:45:00 ; T antes_push 04:45:00 ; T push 04:46:18 ; pr_directo: http 201 138938 ; T pr_directo 04:46:20
+marcas L-meta-125580 SUBIDO 04:46:33 41 | visto 04:45:51 | T busca 04:45:53 ; T compilado 04:46:07 ; T comprobado 04:46:09 ; T antes_push 04:46:10 ; T push 04:46:27 ; pr_directo: http 201 138945 ; T pr_directo 04:46:31
+marcas L-meta-125589 PR_AJENO_ANTES_1 3 | visto 04:46:36 | busca: 1
+marcas L-meta-125619 SUBIDO 04:46:56 85 | visto 04:45:30 | T busca 04:45:31 ; T compilado 04:45:47 ; T comprobado 04:45:49 ; T antes_push 04:45:50 ; T push 04:46:45 ; pr_directo: http 201 138955 ; T pr_directo 04:46:47
+marcas L-meta-125592 SUBIDO 04:47:09 54 | visto 04:46:13 | T busca 04:46:17 ; T compilado 04:46:45 ; T comprobado 04:46:46 ; T antes_push 04:46:46 ; T push 04:46:56 ; pr_directo: no (lista directa: 1); decide cola.yml
+marcas L-meta-125557 PR_AJENO_ANTES_2 2 | visto 04:47:12 | busca: 2
+marcas L-meta-125604 PR_AJENO_TRAS_COMPILAR_1 18 | visto 04:46:59 | T busca 04:47:02 ; T compilado 04:47:18 ; busca2: 1
+marcas L-meta-125645 SUBIDO 04:47:21 66 | visto 04:46:13 | T busca 04:46:17 ; T compilado 04:46:45 ; T comprobado 04:46:46 ; T antes_push 04:46:46 ; T push 04:46:56 ; pr_directo: http 201 138961 ; T pr_directo 04:46:59
+marcas L-meta-125601 PR_AJENO_ANTES_1 0 | visto 04:47:21 | busca: 1
+marcas L-meta-125633 SUBIDO 04:47:23 68 | visto 04:46:13 | T busca 04:46:17 ; T compilado 04:46:45 ; T comprobado 04:46:46 ; T antes_push 04:46:47 ; T push 04:46:57 ; pr_directo: http 201 138962 ; T pr_directo 04:46:59
+marcas L-meta-125653 SUBIDO 04:47:26 54 | visto 04:46:30 | T busca 04:46:33 ; T compilado 04:46:55 ; T comprobado 04:46:57 ; T antes_push 04:46:58 ; T push 04:47:09 ; pr_directo: http 201 138971 ; T pr_directo 04:47:12
+marcas L-meta-125591 PR_AJENO_ANTES_1 2 | visto 04:47:23 | busca: 1
+marcas L-meta-125615 PR_AJENO_ANTES_2 1 | visto 04:47:23 | busca: 2
+prs_rec cache 266 PR; refrescada hace 4 s; cubre 2704 s
+selecciona: reparto por hash ya estaba
+04:47:30 caliente: paquete f24703931709 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:47:30 nuevos 125605 125548 125520 125624 
+04:47:36 nuevos 125534 125672 125560 
+04:47:41 nuevos 125581 125700 125679 
+04:47:47 nuevos 125555 
+04:47:53 nuevos 125702 
+04:47:59 nuevos 125517 
+04:48:06 nuevos 125685 
+04:48:11 nuevos 125618 125613 
+04:48:14 nuevos 125632 
+04:48:17 nuevos 125543 125583 
+04:48:22 nuevos 125666 125597 
+04:48:25 nuevos 125639 
+04:48:31 nuevos 125658 125508 125574 
+04:48:33 nuevos 125588 125630 
+04:48:36 nuevos 125611 125693 
+04:48:42 nuevos 125607 
+04:48:45 nuevos 125664 
+04:48:53 nuevos 125670 
+04:48:59 nuevos 125647 
+04:49:32 nuevos 125691 
+04:49:50 nuevos 125626 
+04:49:53 nuevos 125536 
+04:50:01 nuevos 125562 
+04:50:05 nuevos 125569 
+04:50:21 nuevos 125529 125698 
+04:50:23 nuevos 125687 
+04:50:33 nuevos 125651 
+04:50:39 nuevos 125595 
+05:07:53 caliente: reparto 0/3
+05:09:19 nuevos 125736 125766 125755 125729 125771 125741 
+05:11:04 nuevos 125714 125758 
+05:11:10 nuevos 125737 
+05:11:18 nuevos 125898 
+05:11:37 nuevos 125878 
+05:11:39 nuevos 125725 
+05:11:47 nuevos 125867 
+05:11:58 nuevos 125707 125853 
+05:12:05 nuevos 125774 
+05:12:29 nuevos 125805 125868 
+05:12:38 nuevos 125837 
+05:12:41 nuevos 125732 
+05:12:47 nuevos 125719 
+05:12:50 nuevos 125823 
+05:12:53 nuevos 125893 125767 
+05:13:27 nuevos 125839 
+05:13:32 nuevos 125850 
+05:13:38 nuevos 125845 125901 
+05:13:41 nuevos 125816 
+05:13:44 nuevos 125713 125790 
+05:13:51 nuevos 125877 125852 125812 
+05:14:01 nuevos 125892 
+05:14:11 nuevos 125734 
+05:14:14 nuevos 125818 
+05:14:19 nuevos 125885 
+05:14:27 nuevos 125899 
+05:14:59 nuevos 125738 125831 
+05:15:02 nuevos 125819 125826 
+05:15:06 nuevos 125887 125787 125894 
+05:15:11 nuevos 125781 125772 
+05:15:14 nuevos 125869 
+05:15:17 nuevos 125889 125833 
+05:15:22 nuevos 125733 
+05:15:28 nuevos 125779 125746 
+05:15:31 nuevos 125791 125829 
+05:15:36 nuevos 125783 125860 
+05:15:39 nuevos 125861 
+05:15:41 nuevos 125864 
+05:15:50 nuevos 125872 
+05:16:04 nuevos 125883 
+05:16:15 nuevos 125801 
+05:16:21 nuevos 125884 
+05:16:26 nuevos 125776 
+05:16:29 nuevos 125813 
+05:16:32 nuevos 125769 125855 
+05:16:34 nuevos 125715 125857 
+05:16:40 nuevos 125788 
+05:16:43 nuevos 125775 
+05:16:46 nuevos 125825 125712 
+05:16:51 nuevos 125782 125800 
+05:16:57 nuevos 125851 125806 
+05:20:50 nuevos 125978 125941 125949 125923 126091 126105 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125684 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 04:47:03 ## T push 04:47:14 ## pr_directo: http 201 138978 ## T pr_directo 04:47:18 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125685 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 04:48:28 ## T push 04:48:39 ## pr_directo: http 201 139044 ## T pr_directo 04:48:42 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125666 PUSH_FALLO | remote: Create a pull request for 'L-meta-125666' on GitHub by visiting:         ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull/new/L-meta-125666         ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a29a89c43a4a6ace8cb51f9cfda2b1cd662b17f6 -> L-meta-125666 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+diag L-meta-125850 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:13:56 ## T push 05:14:01 ## pr_directo: http 201 139366 ## T pr_directo 05:14:06 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125852 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:14:19 ## T push 05:14:29 ## pr_directo: http 201 139388 ## T pr_directo 05:14:31 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125899 PUSH_FALLO | remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef0e22b620329ef61f7da627d0 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b1e7b89c67c27b5277100e3e1efa759e99e68766 -> L-meta-125899 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+tiempos L-meta-125877 SUBIDO 05:15:00 67 | enunciado 05:13:51 gen 05:13:53 compilado 05:14:18 guard 05:14:18 push 05:14:29 fin 05:15:00 | T busca 05:13:54 ## T compilado 05:14:18 ## 'PEqualNP.Outside.V_meta_125877__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:14:18 ## base: reuso 506c1c455f ## T antes_push 05:14:19 ## T push 05:14:29 ## pr_directo: http 201 139387 ## T pr_directo 05:14:31 ## ENCOLADO ## SUBIDO 05:15:00
+tiempos L-meta-125816 SUBIDO 05:15:49 126 | enunciado 05:13:41 gen 05:13:43 compilado 05:14:07 guard 05:14:08 push 05:14:35 fin 05:15:49 | T busca 05:13:43 ## T compilado 05:14:07 ## 'PEqualNP.Outside.V_meta_125816__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:14:10 ## base: reuso 506c1c455f ## T antes_push 05:14:10 ## remote:  ## remote: Create a pull request for 'L-meta-125816' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125869 SUBIDO 05:16:00 44 | enunciado 05:15:14 gen 05:15:16 compilado 05:15:33 guard 05:15:33 push 05:15:54 fin 05:16:00 | T busca 05:15:16 ## T compilado 05:15:33 ## 'PEqualNP.Outside.V_meta_125869__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:15:34 ## base: reuso 506c1c455f ## T antes_push 05:15:34 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ce525280eb8d4f88a9fca8385871cb66eb6b236a -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-125861 SUBIDO 05:16:28 48 | enunciado 05:15:39 gen 05:15:40 compilado 05:16:10 guard 05:16:11 push 05:16:24 fin 05:16:28 | T busca 05:15:41 ## T compilado 05:16:10 ## 'PEqualNP.Outside.V_meta_125861__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:16:11 ## base: reuso 506c1c455f ## T antes_push 05:16:11 ## T push 05:16:24 ## pr_directo: http 201 139451 ## T pr_directo 05:16:25 ## ENCOLADO ## SUBIDO 05:16:28
+tiempos L-meta-125860 SUBIDO 05:16:43 65 | enunciado 05:15:36 gen 05:15:38 compilado 05:16:07 guard 05:16:07 push 05:16:38 fin 05:16:43 | T busca 05:15:39 ## T compilado 05:16:07 ## 'PEqualNP.Outside.V_meta_125860__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:16:09 ## base: reuso 506c1c455f ## T antes_push 05:16:10 ## remote:  ## remote: Create a pull request for 'L-meta-125860' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-125872 SUBIDO 05:17:03 71 | enunciado 05:15:50 gen 05:15:51 compilado 05:16:18 guard 05:16:18 push 05:16:58 fin 05:17:03 | T busca 05:15:52 ## T compilado 05:16:17 ## 'PEqualNP.Outside.V_meta_125872__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:16:19 ## base: reuso 506c1c455f ## T antes_push 05:16:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8b4f98e621dc6eee38dbd0ba6b5a6169e5da0053 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer ## remote:  ## remote: Create a pull request for 'L-meta-125872' on GitHub by visitin
+tiempos L-meta-125864 SUBIDO 05:17:05 77 | enunciado 05:15:41 gen 05:15:48 compilado 05:16:17 guard 05:16:17 push 05:16:58 fin 05:17:05 | T busca 05:15:50 ## T compilado 05:16:17 ## 'PEqualNP.Outside.V_meta_125864__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:16:19 ## base: reuso 506c1c455f ## T antes_push 05:16:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       21bea022bf283d11a4bea49f1afe864fbcca3ca9 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer ## remote:  ## remote: Create a pull request for 'L-meta-125864' on GitHub by visitin
+tiempos L-meta-125857 SUBIDO 05:17:08 32 | enunciado 05:16:34 gen 05:16:36 compilado 05:16:54 guard 05:16:55 push 05:17:01 fin 05:17:08 | T busca 05:16:37 ## T compilado 05:16:54 ## 'PEqualNP.Outside.V_meta_125857__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:16:55 ## base: reuso 506c1c455f ## T antes_push 05:16:55 ## T push 05:17:01 ## pr_directo: http 201 139463 ## T pr_directo 05:17:04 ## ENCOLADO ## SUBIDO 05:17:08
+marcas L-meta-125715 PR_AJENO_ANTES_2 1 | visto 05:16:34 | busca: 2
+marcas L-meta-125860 SUBIDO 05:16:43 65 | visto 05:15:36 | T busca 05:15:39 ; T compilado 05:16:07 ; T comprobado 05:16:09 ; T antes_push 05:16:10 ; T push 05:16:38 ; pr_directo: http 201 139454 ; T pr_directo 05:16:40
+marcas L-meta-125788 PR_AJENO_ANTES_1 2 | visto 05:16:40 | busca: 1
+marcas L-meta-125775 PR_AJENO_ANTES_3 0 | visto 05:16:43 | busca: 3
+marcas L-meta-125825 PR_AJENO_ANTES_1 2 | visto 05:16:46 | busca: 1
+marcas L-meta-125712 PR_AJENO_ANTES_1 2 | visto 05:16:46 | busca: 1
+marcas L-meta-125800 PR_AJENO_ANTES_1 2 | visto 05:16:51 | busca: 1
+marcas L-meta-125782 PR_AJENO_ANTES_2 2 | visto 05:16:51 | busca: 2
+marcas L-meta-125806 PR_AJENO_ANTES_2 1 | visto 05:16:57 | busca: 2
+marcas L-meta-125851 PR_AJENO_ANTES_1 1 | visto 05:16:57 | busca: 1
+marcas L-meta-125899 PUSH_FALLO 153 | visto 05:14:27 | T busca 05:14:29 ; T compilado 05:14:46 ; T comprobado 05:14:48 ; T antes_push 05:14:49
+marcas L-meta-125872 SUBIDO 05:17:03 71 | visto 05:15:50 | T busca 05:15:52 ; T compilado 05:16:17 ; T comprobado 05:16:19 ; T antes_push 05:16:19 ; T push 05:16:58 ; pr_directo: http 201 139461 ; T pr_directo 05:17:00
+marcas L-meta-125864 SUBIDO 05:17:05 77 | visto 05:15:41 | T busca 05:15:50 ; T compilado 05:16:17 ; T comprobado 05:16:19 ; T antes_push 05:16:19 ; T push 05:16:58 ; pr_directo: http 201 139462 ; T pr_directo 05:17:00
+marcas L-meta-125857 SUBIDO 05:17:08 32 | visto 05:16:34 | T busca 05:16:37 ; T compilado 05:16:54 ; T comprobado 05:16:55 ; T antes_push 05:16:55 ; T push 05:17:01 ; pr_directo: http 201 139463 ; T pr_directo 05:17:04
+prs_rec cache 681 PR; refrescada hace 27 s; cubre 2727 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-125899 PUSH_FALLO | remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef0e22b620329ef6 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pa ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b1e7b89c67c27b5277100e3e1efa759e99e68766 -> L-meta-125899 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-125852 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:14:19 ## T push 05:14:29 ## pr_directo: http 201 139388 ## T pr_directo 05:14:31 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125850 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:13:56 ## T push 05:14:01 ## pr_directo: http 201 139366 ## T pr_directo 05:14:06 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125666 PUSH_FALLO | remote: Create a pull request for 'L-meta-125666' on GitHub by visiting:         ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull/new/L-meta-125666         ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a29a89c43a4a6ace8cb51f9cfda2b1cd662b17f6 -> L-meta-125666 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-125529 NO_VIVO_O_PR_EN_GAPS | vivo: no ## NO_VIVO_O_PR_EN_GAPS
+fallo L-meta-125685 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 04:48:28 ## T push 04:48:39 ## pr_directo: http 201 139044 ## T pr_directo 04:48:42 ## FALLO_COLA ## FALLO_COLA
+05:21:19 caliente: paquete 1e3217bc7029 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+05:21:20 nuevos 125995 
+05:22:47 nuevos 125915 
+05:22:53 nuevos 126074 
+05:22:58 nuevos 126042 
+05:23:02 nuevos 125997 
+05:23:08 nuevos 125956 
+05:23:11 nuevos 126007 126026 
+05:23:17 nuevos 125998 
+05:23:23 nuevos 126093 
+05:23:29 nuevos 126069 
+05:23:42 nuevos 126073 
+05:23:45 nuevos 126038 
+05:23:48 nuevos 125960 126015 
+05:23:53 nuevos 125992 126096 
+05:23:56 nuevos 126041 126032 
+05:24:22 nuevos 125979 
+05:24:24 nuevos 126095 
+05:24:30 nuevos 126059 
+05:24:42 nuevos 125966 
+05:24:45 nuevos 126060 125970 126019 
+05:24:50 nuevos 126088 
+05:24:54 nuevos 125921 
+05:24:57 nuevos 125959 125932 126056 
+05:25:03 nuevos 126037 
+05:25:18 nuevos 125967 
+05:25:25 nuevos 126055 
+05:25:31 nuevos 126100 
+05:25:36 nuevos 125938 
+05:25:42 nuevos 126027 125954 
+05:25:47 nuevos 125918 125996 
+05:25:53 nuevos 126009 
+05:26:00 nuevos 126003 
+05:26:04 nuevos 126011 
+05:26:08 nuevos 125930 125942 
+05:26:11 nuevos 125987 
+05:26:16 nuevos 126054 125944 126065 
+05:26:19 nuevos 125991 125940 
+05:26:23 nuevos 125986 126020 
+05:26:29 nuevos 126062 
+05:26:32 nuevos 125983 
+05:26:35 nuevos 126043 
+05:26:42 nuevos 125981 
+05:26:46 nuevos 125985 
+05:26:49 nuevos 126047 
+05:26:55 nuevos 126084 
+05:27:01 nuevos 125988 
+05:27:09 nuevos 125920 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-125684 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 04:47:03 ## T push 04:47:14 ## pr_directo: http 201 138978 ## T pr_directo 04:47:18 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125685 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 04:48:28 ## T push 04:48:39 ## pr_directo: http 201 139044 ## T pr_directo 04:48:42 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125666 PUSH_FALLO | remote: Create a pull request for 'L-meta-125666' on GitHub by visiting:         ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull/new/L-meta-125666         ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a29a89c43a4a6ace8cb51f9cfda2b1cd662b17f6 -> L-meta-125666 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+diag L-meta-125850 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:13:56 ## T push 05:14:01 ## pr_directo: http 201 139366 ## T pr_directo 05:14:06 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125852 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:14:19 ## T push 05:14:29 ## pr_directo: http 201 139388 ## T pr_directo 05:14:31 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-125899 PUSH_FALLO | remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef0e22b620329ef61f7da627d0 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b1e7b89c67c27b5277100e3e1efa759e99e68766 -> L-meta-125899 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+diag L-meta-125941 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:21:37 ## T push 05:21:48 ## pr_directo: http 201 139505 ## T pr_directo 05:21:51 ## FALLO_COLA ## FALLO_COLA
+tiempos L-meta-126056 SUBIDO 05:26:14 76 | enunciado 05:24:57 gen 05:24:58 compilado 05:25:35 guard 05:25:35 push 05:25:47 fin 05:26:14 | T busca 05:25:01 ## T compilado 05:25:34 ## 'PEqualNP.Outside.V_meta_126056__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:25:35 ## base: reuso 506c1c455f ## T antes_push 05:25:36 ## T push 05:25:47 ## pr_directo: http 201 139702 ## T pr_directo 05:25:48 ## ENCOLADO ## SUBIDO 05:26:14
+tiempos L-meta-126037 SUBIDO 05:26:16 66 | enunciado 05:25:03 gen 05:25:10 compilado 05:25:38 guard 05:25:38 push 05:25:53 fin 05:26:16 | T busca 05:25:11 ## T compilado 05:25:38 ## 'PEqualNP.Outside.V_meta_126037__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:25:40 ## base: reuso 506c1c455f ## T antes_push 05:25:40 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f7793677c47f4fa1bf9dcc2adbd6c31fd032f97 ->
+tiempos L-meta-126088 SUBIDO 05:26:19 87 | enunciado 05:24:50 gen 05:24:52 compilado 05:25:36 guard 05:25:36 push 05:25:58 fin 05:26:19 | T busca 05:24:54 ## T compilado 05:25:36 ## 'PEqualNP.Outside.V_meta_126088__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:25:36 ## base: reuso 506c1c455f ## T antes_push 05:25:37 ## remote:  ## remote: Create a pull request for 'L-meta-126088' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-126054 SUBIDO 05:27:33 75 | enunciado 05:26:16 gen 05:26:18 compilado 05:26:48 guard 05:26:48 push 05:26:55 fin 05:27:33 | T busca 05:26:20 ## T compilado 05:26:48 ## 'PEqualNP.Outside.V_meta_126054__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:26:49 ## base: reuso 506c1c455f ## T antes_push 05:26:49 ## T push 05:26:55 ## pr_directo: http 201 139718 ## T pr_directo 05:26:57 ## ENCOLADO ## SUBIDO 05:27:33
+tiempos L-meta-125986 SUBIDO 05:27:36 71 | enunciado 05:26:22 gen 05:26:25 compilado 05:26:53 guard 05:26:54 push 05:27:06 fin 05:27:36 | T busca 05:26:27 ## T compilado 05:26:53 ## 'PEqualNP.Outside.V_meta_125986__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:26:54 ## base: reuso 506c1c455f ## T antes_push 05:26:55 ## T push 05:27:06 ## pr_directo: http 201 139720 ## T pr_directo 05:27:08 ## ENCOLADO ## SUBIDO 05:27:36
+tiempos L-meta-126065 SUBIDO 05:27:38 80 | enunciado 05:26:16 gen 05:26:18 compilado 05:26:57 guard 05:26:58 push 05:27:10 fin 05:27:38 | T busca 05:26:20 ## T compilado 05:26:57 ## 'PEqualNP.Outside.V_meta_126065__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:26:58 ## base: reuso 506c1c455f ## T antes_push 05:26:59 ## T push 05:27:10 ## pr_directo: http 201 139723 ## T pr_directo 05:27:13 ## ENCOLADO ## SUBIDO 05:27:38
+tiempos L-meta-126062 SUBIDO 05:27:41 71 | enunciado 05:26:29 gen 05:26:30 compilado 05:26:59 guard 05:26:59 push 05:27:11 fin 05:27:41 | T busca 05:26:32 ## T compilado 05:26:58 ## 'PEqualNP.Outside.V_meta_126062__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:26:59 ## base: reuso 506c1c455f ## T antes_push 05:27:00 ## T push 05:27:11 ## pr_directo: http 201 139724 ## T pr_directo 05:27:13 ## ENCOLADO ## SUBIDO 05:27:41
+tiempos L-meta-125918 SUBIDO 05:28:02 133 | enunciado 05:25:47 gen 05:25:49 compilado 05:26:06 guard 05:26:07 push 05:27:56 fin 05:28:02 | T busca 05:25:50 ## T compilado 05:26:06 ## 'PEqualNP.Outside.V_meta_125918__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 05:26:08 ## base: reuso 506c1c455f ## T antes_push 05:26:08 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5c6c53ae8d14c86dce9a129b740537a94ce31012 ->
+marcas L-meta-126020 PR_AJENO_ANTES_1 2 | visto 05:26:22 | busca: 1
+marcas L-meta-125983 PR_AJENO_ANTES_1 1 | visto 05:26:32 | busca: 1
+marcas L-meta-126043 PR_AJENO_ANTES_1 2 | visto 05:26:35 | busca: 1
+marcas L-meta-125981 PR_AJENO_ANTES_1 2 | visto 05:26:42 | busca: 1
+marcas L-meta-125985 PR_AJENO_ANTES_1 0 | visto 05:26:46 | busca: 1
+marcas L-meta-126047 PR_AJENO_ANTES_1 2 | visto 05:26:49 | busca: 1
+marcas L-meta-126084 PR_AJENO_ANTES_1 2 | visto 05:26:55 | busca: 1
+marcas L-meta-125988 PR_AJENO_ANTES_1 1 | visto 05:27:01 | busca: 1
+marcas L-meta-125920 PR_AJENO_ANTES_1 1 | visto 05:27:09 | busca: 1
+marcas L-meta-126054 SUBIDO 05:27:33 75 | visto 05:26:16 | T busca 05:26:20 ; T compilado 05:26:48 ; T comprobado 05:26:49 ; T antes_push 05:26:49 ; T push 05:26:55 ; pr_directo: http 201 139718 ; T pr_directo 05:26:57
+marcas L-meta-125986 SUBIDO 05:27:36 71 | visto 05:26:22 | T busca 05:26:27 ; T compilado 05:26:53 ; T comprobado 05:26:54 ; T antes_push 05:26:55 ; T push 05:27:06 ; pr_directo: http 201 139720 ; T pr_directo 05:27:08
+marcas L-meta-126065 SUBIDO 05:27:38 80 | visto 05:26:16 | T busca 05:26:20 ; T compilado 05:26:57 ; T comprobado 05:26:58 ; T antes_push 05:26:59 ; T push 05:27:10 ; pr_directo: http 201 139723 ; T pr_directo 05:27:13
+marcas L-meta-126062 SUBIDO 05:27:41 71 | visto 05:26:29 | T busca 05:26:32 ; T compilado 05:26:58 ; T comprobado 05:26:59 ; T antes_push 05:27:00 ; T push 05:27:11 ; pr_directo: http 201 139724 ; T pr_directo 05:27:13
+marcas L-meta-125918 SUBIDO 05:28:02 133 | visto 05:25:47 | T busca 05:25:50 ; T compilado 05:26:06 ; T comprobado 05:26:08 ; T antes_push 05:26:08 ; T push 05:27:56 ; pr_directo: http 201 139730 ; T pr_directo 05:27:59
+prs_rec cache 918 PR; refrescada hace 138 s; cubre 2838 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-125941 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:21:37 ## T push 05:21:48 ## pr_directo: http 201 139505 ## T pr_directo 05:21:51 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125899 PUSH_FALLO | remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pack-bbae0ef0e22b620329ef6 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/b/nw/b6/f6/61/1318063111/1469980271.git/objects/ghq_iTgTcyPWidk/pack/pa ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b1e7b89c67c27b5277100e3e1efa759e99e68766 -> L-meta-125899 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-125852 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:14:19 ## T push 05:14:29 ## pr_directo: http 201 139388 ## T pr_directo 05:14:31 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125850 FALLO_COLA | base: reuso 506c1c455f ## T antes_push 05:13:56 ## T push 05:14:01 ## pr_directo: http 201 139366 ## T pr_directo 05:14:06 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-125666 PUSH_FALLO | remote: Create a pull request for 'L-meta-125666' on GitHub by visiting:         ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull/new/L-meta-125666         ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a29a89c43a4a6ace8cb51f9cfda2b1cd662b17f6 -> L-meta-125666 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-125529 NO_VIVO_O_PR_EN_GAPS | vivo: no ## NO_VIVO_O_PR_EN_GAPS
+05:30:15 caliente: paquete 5448f2fe2b81 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+05:32:12 caliente: reparto 0/4
+05:32:13 nuevos 126045 126058 125936 125908 126030 125917 
+05:32:18 nuevos 126024 125955 125974 126066 126079 126070 
+05:32:24 nuevos 125922 125976 125934 126087 
+05:32:27 nuevos 125962 
+05:32:30 nuevos 125929 126013 126102 126005 125969 
+05:32:36 nuevos 126039 126085 126018 126053 126051 
+05:32:39 nuevos 125943 
+05:32:42 nuevos 126098 125957 126072 
+05:32:45 nuevos 125948 
+05:32:48 nuevos 126064 125789 125859 
+05:32:51 nuevos 125886 125838 
+05:32:56 nuevos 125796 
+06:13:50 nuevos 126175 126137 126123 126114 126149 126189 
+06:16:06 nuevos 126135 
+06:16:19 nuevos 126252 
+06:16:41 nuevos 126292 
+06:16:50 nuevos 126238 
+06:17:04 nuevos 126156 126227 
+06:17:07 nuevos 126231 
+06:17:10 nuevos 126212 126301 
+06:17:37 nuevos 126286 
+06:18:15 nuevos 126163 
+06:18:18 nuevos 126290 
+06:18:29 nuevos 126278 
+06:18:37 nuevos 126259 
+06:19:06 nuevos 126265 
+06:19:12 nuevos 126273 126140 
+06:19:27 nuevos 126284 
+06:19:39 nuevos 126246 
+06:19:46 nuevos 126196 
+06:19:49 nuevos 126109 126267 126210 
+06:19:52 nuevos 126250 126121 
+06:19:58 nuevos 126206 126244 
+06:20:04 nuevos 126154 
+06:20:10 nuevos 126116 
+06:20:13 nuevos 126142 
+06:20:16 nuevos 126128 
+06:20:20 nuevos 126204 
+06:20:23 nuevos 126271 126194 
+06:20:27 nuevos 126303 126233 
+06:20:31 nuevos 126180 
+06:20:37 nuevos 126299 
+06:20:43 nuevos 126219 
+06:20:52 nuevos 126177 
+06:20:58 nuevos 126168 
+06:21:08 nuevos 126182 
+06:21:14 nuevos 126161 
+06:21:28 nuevos 126225 
+06:25:51 nuevos 126485 126466 126498 126424 126381 126411 
+06:26:05 nuevos 126362 
+06:26:34 caliente: reparto 3/3
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-126137 FALLO_COLA |  ! [remote rejected]       cac8f040bb22da092614e2039e44daeb1289e8ad -> L-meta-126137 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## T push 06:15:19 ## pr_directo: http 201 139898 ## T pr_directo 06:15:22 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-126114 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126149 FALLO_COLA |  ! [remote rejected]       7622df959f1f19e0ff49b0b48b9ea91663decc81 -> L-meta-126149 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## T push 06:15:19 ## pr_directo: http 201 139899 ## T pr_directo 06:15:22 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-126290 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b97145ec2b72176ea20e71011f590209dc372e67 -> L-meta-126290 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126278 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       38e440bf77ad6b6d2c96149d9849164bee5575d1 -> L-meta-126278 (Internal Server Error) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+tiempos L-meta-126301 SUBIDO 06:18:36 84 | enunciado 06:17:10 gen 06:17:11 compilado 06:17:43 guard 06:17:43 push 06:18:33 fin 06:18:36 | T busca 06:17:13 ## T compilado 06:17:43 ## 'PEqualNP.Outside.V_meta_126301__k9' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:17:45 ## base: reuso 355e556141 ## T antes_push 06:17:46 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## remote:  ## remote: Create a pull request for 'L-meta-126301' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull
+tiempos L-meta-126156 SUBIDO 06:19:02 114 | enunciado 06:17:04 gen 06:17:08 compilado 06:17:37 guard 06:17:37 push 06:18:56 fin 06:19:02 | T busca 06:17:08 ## T compilado 06:17:37 ## 'PEqualNP.Outside.V_meta_126156__k8' depends on axioms: [propext, Clas ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:17:39 ## base: reuso 355e556141 ## T antes_push 06:17:39 ## remote:  ## remote: Create a pull request for 'L-meta-126156' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-126227 SUBIDO 06:19:11 126 | enunciado 06:17:04 gen 06:17:05 compilado 06:17:39 guard 06:17:40 push 06:19:00 fin 06:19:11 | T busca 06:17:07 ## T compilado 06:17:39 ## 'PEqualNP.Outside.V_meta_126227__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:17:40 ## base: reuso 355e556141 ## T antes_push 06:17:41 ## remote:  ## remote: Create a pull request for 'L-meta-126227' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-126259 SUBIDO 06:19:39 60 | enunciado 06:18:37 gen 06:18:39 compilado 06:18:59 guard 06:19:00 push 06:19:17 fin 06:19:39 | T busca 06:18:40 ## T compilado 06:18:59 ## 'PEqualNP.Outside.V_meta_126259__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:19:00 ## T antes_push 06:19:04 ## T push 06:19:17 ## pr_directo: http 201 140057 ## T pr_directo 06:19:19 ## ENCOLADO ## SUBIDO 06:19:39
+tiempos L-meta-126212 SUBIDO 06:20:18 186 | enunciado 06:17:10 gen 06:17:11 compilado 06:17:44 guard 06:17:45 push 06:19:29 fin 06:20:18 | T busca 06:17:13 ## T compilado 06:17:44 ## 'PEqualNP.Outside.V_meta_126212__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:17:45 ## base: reuso 355e556141 ## T antes_push 06:17:46 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## remote:  ## remote: Create a pull request for 'L-meta-126212' on GitHub by visitin
+tiempos L-meta-126303 SUBIDO 06:21:50 76 | enunciado 06:20:27 gen 06:20:34 compilado 06:20:49 guard 06:20:49 push 06:21:44 fin 06:21:50 | T busca 06:20:34 ## T compilado 06:20:49 ## 'PEqualNP.Outside.V_meta_126303__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:20:49 ## base: reuso 355e556141 ## T antes_push 06:20:50 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       51423754a243b32ec7173c88b659dc19d99f32e7 ->
+tiempos L-meta-126206 SUBIDO 06:22:34 154 | enunciado 06:19:58 gen 06:20:00 compilado 06:20:19 guard 06:20:20 push 06:22:05 fin 06:22:34 | T busca 06:20:01 ## T compilado 06:20:19 ## 'PEqualNP.Outside.V_meta_126206__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:20:20 ## base: reuso 355e556141 ## T antes_push 06:20:20 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       51ee33096f6b2933eb0617d48fc6c85052cc40c0 ->
+tiempos L-meta-126498 SUBIDO 06:27:01 68 | enunciado 06:25:51 gen 06:25:53 compilado 06:26:41 guard 06:26:41 push 06:26:49 fin 06:27:01 | T busca 06:25:54 ## T compilado 06:26:41 ## 'PEqualNP.Outside.V_meta_126498__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:26:42 ## base: reuso 355e556141 ## T antes_push 06:26:42 ## T push 06:26:49 ## pr_directo: http 201 140142 ## T pr_directo 06:26:51 ## ENCOLADO ## SUBIDO 06:27:01
+busca_err 05:32:51 busca error api 1 L-meta-125859
+busca_err 05:32:51 busca error api 1 L-meta-125789
+busca_err 05:32:54 busca error api 2 L-meta-125859
+busca_err 05:32:54 busca error api 2 L-meta-125789
+busca_err 05:34:37 busca por ficheros L-meta-125859: 0
+busca_err 05:34:54 busca por ficheros L-meta-125789: 0
+marcas L-meta-126180 PR_AJENO_ANTES_1 2 | visto 06:20:30 | busca: 1
+marcas L-meta-126299 PR_AJENO_ANTES_1 2 | visto 06:20:37 | busca: 1
+marcas L-meta-126290 PUSH_FALLO 152 | visto 06:18:18 | T busca 06:18:20 ; T compilado 06:18:39 ; T comprobado 06:18:40 ; T antes_push 06:18:49
+marcas L-meta-126177 PR_AJENO_ANTES_1 3 | visto 06:20:52 | busca: 1
+marcas L-meta-126168 PR_AJENO_ANTES_1 2 | visto 06:20:58 | busca: 1
+marcas L-meta-126182 PR_AJENO_ANTES_1 2 | visto 06:21:08 | busca: 1
+marcas L-meta-126278 PUSH_FALLO 173 | visto 06:18:29 | T busca 06:18:32 ; T compilado 06:18:51 ; T comprobado 06:18:51 ; T antes_push 06:18:53
+marcas L-meta-126225 PR_AJENO_ANTES_2 2 | visto 06:21:28 | busca: 2
+marcas L-meta-126303 SUBIDO 06:21:50 76 | visto 06:20:27 | T busca 06:20:34 ; T compilado 06:20:49 ; T comprobado 06:20:49 ; T antes_push 06:20:50 ; T push 06:21:44 ; pr_directo: http 201 140103 ; T pr_directo 06:21:47
+marcas L-meta-126210 PUSH_FALLO 143 | visto 06:19:49 | T busca 06:19:51 ; T compilado 06:20:10 ; T comprobado 06:20:12 ; T antes_push 06:20:12
+marcas L-meta-126206 SUBIDO 06:22:34 154 | visto 06:19:58 | T busca 06:20:01 ; T compilado 06:20:19 ; T comprobado 06:20:20 ; T antes_push 06:20:20 ; T push 06:22:05 ; pr_directo: http 201 140106 ; T pr_directo 06:22:08
+marcas L-meta-126219 PUSH_FALLO 139 | visto 06:20:43 | T busca 06:20:49 ; T compilado 06:21:05 ; T comprobado 06:21:06 ; T antes_push 06:21:06
+marcas L-meta-126485 NO_PASA_COMPROBACIONES 59 | visto 06:25:51 | T busca 06:26:04 ; T compilado 06:27:00
+marcas L-meta-126498 SUBIDO 06:27:01 68 | visto 06:25:51 | T busca 06:25:54 ; T compilado 06:26:41 ; T comprobado 06:26:42 ; T antes_push 06:26:42 ; T push 06:26:49 ; pr_directo: http 201 140142 ; T pr_directo 06:26:51
+prs_rec cache 368 PR; refrescada hace 32 s; cubre 2732 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+fallo L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126278 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       38e440bf77ad6b6d2c96149d9849164bee5575d1 -> L-meta-126278 (Internal Server Error) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126290 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b97145ec2b72176ea20e71011f590209dc372e67 -> L-meta-126290 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126149 FALLO_COLA |  ! [remote rejected]       7622df959f1f19e0ff49b0b48b9ea91663decc81 -> L-meta-126149 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## T push 06:15:19 ## pr_directo: http 201 139899 ## T pr_directo 06:15:22 ## FALLO_COLA ## FALLO_COLA
+06:27:35 caliente: paquete f94c74fdffec valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+06:28:33 caliente: reparto 0/4
+06:28:34 nuevos 126329 126397 126383 126472 126376 126357 
+06:28:41 nuevos 126493 
+06:28:45 nuevos 126430 
+06:29:23 nuevos 126369 126322 
+06:29:26 nuevos 126439 126464 126502 
+06:29:30 nuevos 126348 126407 
+06:29:34 nuevos 126491 126355 
+06:29:38 nuevos 126334 126453 
+06:29:48 nuevos 126470 
+06:30:04 nuevos 126341 
+06:30:07 nuevos 126426 
+06:30:10 nuevos 126317 
+06:30:16 nuevos 126445 
+06:30:23 nuevos 126308 
+06:30:29 nuevos 126405 
+06:30:37 nuevos 126479 
+06:30:46 nuevos 126458 
+06:30:49 nuevos 126451 126418 
+06:30:55 nuevos 126374 
+06:30:58 nuevos 126388 
+06:31:03 nuevos 126432 126320 126343 
+06:31:09 nuevos 126395 126360 
+06:31:12 nuevos 126336 
+06:31:16 nuevos 126413 
+06:31:33 nuevos 126447 
+06:31:37 nuevos 126487 126500 
+06:31:49 nuevos 126315 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-126290 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b97145ec2b72176ea20e71011f590209dc372e67 -> L-meta-126290 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126278 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       38e440bf77ad6b6d2c96149d9849164bee5575d1 -> L-meta-126278 (Internal Server Error) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-126466 FALLO_COLA | base: reuso 355e556141 ## T antes_push 06:26:42 ## T push 06:26:56 ## pr_directo: http 201 140165 ## T pr_directo 06:26:59 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-126472 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126426 FALLO_COLA | send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:27 ## pr_directo: http 201 140314 ## T pr_directo 06:31:29 ## FALLO_COLA ## FALLO_COLA
+tiempos L-meta-126362 SUBIDO 06:27:48 99 | enunciado 06:26:05 gen 06:26:08 compilado 06:26:48 guard 06:26:48 push 06:27:02 fin 06:27:48 | T busca 06:26:12 ## T compilado 06:26:48 ## 'PEqualNP.Outside.V_meta_126362__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:26:50 ## base: reuso 355e556141 ## T antes_push 06:26:50 ## T push 06:27:02 ## pr_directo: http 201 140173 ## T pr_directo 06:27:05 ## ENCOLADO ## SUBIDO 06:27:48
+tiempos L-meta-126430 SUBIDO 06:29:47 59 | enunciado 06:28:45 gen 06:28:48 compilado 06:29:31 guard 06:29:31 push 06:29:40 fin 06:29:47 | T busca 06:28:51 ## T compilado 06:29:31 ## 'PEqualNP.Outside.V_meta_126430__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:29:31 ## base: reuso 355e556141 ## T antes_push 06:29:33 ## T push 06:29:40 ## pr_directo: http 201 140272 ## T pr_directo 06:29:44 ## ENCOLADO ## SUBIDO 06:29:47
+tiempos L-meta-126453 SUBIDO 06:30:43 61 | enunciado 06:29:38 gen 06:29:42 compilado 06:30:06 guard 06:30:06 push 06:30:22 fin 06:30:43 | T busca 06:29:43 ## T compilado 06:30:06 ## 'PEqualNP.Outside.V_meta_126453__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:30:08 ## base: reuso 355e556141 ## T antes_push 06:30:09 ## T push 06:30:22 ## pr_directo: http 201 140286 ## T pr_directo 06:30:24 ## ENCOLADO ## SUBIDO 06:30:43
+tiempos L-meta-126464 SUBIDO 06:30:46 73 | enunciado 06:29:26 gen 06:29:33 compilado 06:30:01 guard 06:30:01 push 06:30:23 fin 06:30:46 | T busca 06:29:34 ## T compilado 06:30:00 ## 'PEqualNP.Outside.V_meta_126464__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:30:03 ## base: reuso 355e556141 ## T antes_push 06:30:04 ## T push 06:30:23 ## pr_directo: http 201 140287 ## T pr_directo 06:30:25 ## ENCOLADO ## SUBIDO 06:30:46
+tiempos L-meta-126493 SUBIDO 06:30:59 136 | enunciado 06:28:41 gen 06:28:43 compilado 06:29:26 guard 06:29:26 push 06:30:27 fin 06:30:59 | T busca 06:28:45 ## T compilado 06:29:26 ## 'PEqualNP.Outside.V_meta_126493__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:29:26 ## base: reuso 355e556141 ## T antes_push 06:29:28 ## remote:  ## remote: Create a pull request for 'L-meta-126493' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-126418 SUBIDO 06:32:55 125 | enunciado 06:30:49 gen 06:30:50 compilado 06:31:09 guard 06:31:09 push 06:31:43 fin 06:32:55 | T busca 06:30:52 ## T compilado 06:31:08 ## 'PEqualNP.Outside.V_meta_126418__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:10 ## base: reuso 355e556141 ## T antes_push 06:31:12 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-meta-126320 SUBIDO 06:32:58 114 | enunciado 06:31:03 gen 06:31:04 compilado 06:31:25 guard 06:31:26 push 06:31:41 fin 06:32:58 | T busca 06:31:06 ## T compilado 06:31:25 ## 'PEqualNP.Outside.V_meta_126320__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:27 ## base: reuso 355e556141 ## T antes_push 06:31:28 ## T push 06:31:41 ## pr_directo: http 201 140321 ## T pr_directo 06:31:44 ## ENCOLADO ## SUBIDO 06:32:58
+tiempos L-meta-126395 SUBIDO 06:33:00 109 | enunciado 06:31:09 gen 06:31:11 compilado 06:31:32 guard 06:31:32 push 06:31:53 fin 06:33:00 | T busca 06:31:12 ## T compilado 06:31:32 ## 'PEqualNP.Outside.V_meta_126395__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:34 ## base: reuso 355e556141 ## T antes_push 06:31:34 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:53 ## pr_directo: http 201 140328
+busca_err 05:32:51 busca error api 1 L-meta-125859
+busca_err 05:32:51 busca error api 1 L-meta-125789
+busca_err 05:32:54 busca error api 2 L-meta-125859
+busca_err 05:32:54 busca error api 2 L-meta-125789
+busca_err 05:34:37 busca por ficheros L-meta-125859: 0
+busca_err 05:34:54 busca por ficheros L-meta-125789: 0
+marcas L-meta-126493 SUBIDO 06:30:59 136 | visto 06:28:41 | T busca 06:28:45 ; T compilado 06:29:26 ; T comprobado 06:29:26 ; T antes_push 06:29:28 ; T push 06:30:27 ; pr_directo: http 201 140294 ; T pr_directo 06:30:29
+marcas L-meta-126388 PR_AJENO_ANTES_1 0 | visto 06:30:58 | busca: 1
+marcas L-meta-126343 PR_AJENO_ANTES_1 2 | visto 06:31:03 | busca: 1
+marcas L-meta-126432 PR_AJENO_ANTES_1 2 | visto 06:31:03 | busca: 1
+marcas L-meta-126360 PR_AJENO_ANTES_1 1 | visto 06:31:09 | busca: 1
+marcas L-meta-126336 PR_AJENO_ANTES_1 0 | visto 06:31:12 | busca: 1
+marcas L-meta-126413 PR_AJENO_ANTES_1 2 | visto 06:31:16 | busca: 1
+marcas L-meta-126447 PR_AJENO_ANTES_1 1 | visto 06:31:33 | busca: 1
+marcas L-meta-126472 PUSH_FALLO 175 | visto 06:28:34 | T busca 06:28:44 ; T compilado 06:29:26 ; T comprobado 06:29:26 ; T antes_push 06:29:28
+marcas L-meta-126315 PR_AJENO_ANTES_1 3 | visto 06:31:49 | busca: 1
+marcas L-meta-126426 FALLO_COLA 134 | visto 06:30:07 | T busca 06:30:09 ; T compilado 06:30:27 ; T comprobado 06:30:28 ; T antes_push 06:30:28 ; T push 06:31:27 ; pr_directo: http 201 140314 ; T pr_directo 06:31:29
+marcas L-meta-126418 SUBIDO 06:32:55 125 | visto 06:30:49 | T busca 06:30:52 ; T compilado 06:31:08 ; T comprobado 06:31:10 ; T antes_push 06:31:12 ; T push 06:31:43 ; pr_directo: no (lista directa: 1); decide cola.yml
+marcas L-meta-126320 SUBIDO 06:32:58 114 | visto 06:31:03 | T busca 06:31:06 ; T compilado 06:31:25 ; T comprobado 06:31:27 ; T antes_push 06:31:28 ; T push 06:31:41 ; pr_directo: http 201 140321 ; T pr_directo 06:31:44
+marcas L-meta-126395 SUBIDO 06:33:00 109 | visto 06:31:09 | T busca 06:31:12 ; T compilado 06:31:32 ; T comprobado 06:31:34 ; T antes_push 06:31:34 ; T push 06:31:53 ; pr_directo: http 201 140328 ; T pr_directo 06:31:56
+prs_rec cache 514 PR; refrescada hace 240 s; cubre 2940 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-126426 FALLO_COLA | send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:27 ## pr_directo: http 201 140314 ## T pr_directo 06:31:29 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-126472 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126466 FALLO_COLA | base: reuso 355e556141 ## T antes_push 06:26:42 ## T push 06:26:56 ## pr_directo: http 201 140165 ## T pr_directo 06:26:59 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+fallo L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+06:35:51 caliente: paquete 8fe28c5ff3a6 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-meta-126290 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       b97145ec2b72176ea20e71011f590209dc372e67 -> L-meta-126290 (failed) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126278 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       38e440bf77ad6b6d2c96149d9849164bee5575d1 -> L-meta-126278 (Internal Server Error) ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+diag L-meta-126466 FALLO_COLA | base: reuso 355e556141 ## T antes_push 06:26:42 ## T push 06:26:56 ## pr_directo: http 201 140165 ## T pr_directo 06:26:59 ## FALLO_COLA ## FALLO_COLA
+diag L-meta-126472 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+diag L-meta-126426 FALLO_COLA | send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:27 ## pr_directo: http 201 140314 ## T pr_directo 06:31:29 ## FALLO_COLA ## FALLO_COLA
+tiempos L-meta-126362 SUBIDO 06:27:48 99 | enunciado 06:26:05 gen 06:26:08 compilado 06:26:48 guard 06:26:48 push 06:27:02 fin 06:27:48 | T busca 06:26:12 ## T compilado 06:26:48 ## 'PEqualNP.Outside.V_meta_126362__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:26:50 ## base: reuso 355e556141 ## T antes_push 06:26:50 ## T push 06:27:02 ## pr_directo: http 201 140173 ## T pr_directo 06:27:05 ## ENCOLADO ## SUBIDO 06:27:48
+tiempos L-meta-126430 SUBIDO 06:29:47 59 | enunciado 06:28:45 gen 06:28:48 compilado 06:29:31 guard 06:29:31 push 06:29:40 fin 06:29:47 | T busca 06:28:51 ## T compilado 06:29:31 ## 'PEqualNP.Outside.V_meta_126430__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:29:31 ## base: reuso 355e556141 ## T antes_push 06:29:33 ## T push 06:29:40 ## pr_directo: http 201 140272 ## T pr_directo 06:29:44 ## ENCOLADO ## SUBIDO 06:29:47
+tiempos L-meta-126453 SUBIDO 06:30:43 61 | enunciado 06:29:38 gen 06:29:42 compilado 06:30:06 guard 06:30:06 push 06:30:22 fin 06:30:43 | T busca 06:29:43 ## T compilado 06:30:06 ## 'PEqualNP.Outside.V_meta_126453__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:30:08 ## base: reuso 355e556141 ## T antes_push 06:30:09 ## T push 06:30:22 ## pr_directo: http 201 140286 ## T pr_directo 06:30:24 ## ENCOLADO ## SUBIDO 06:30:43
+tiempos L-meta-126464 SUBIDO 06:30:46 73 | enunciado 06:29:26 gen 06:29:33 compilado 06:30:01 guard 06:30:01 push 06:30:23 fin 06:30:46 | T busca 06:29:34 ## T compilado 06:30:00 ## 'PEqualNP.Outside.V_meta_126464__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:30:03 ## base: reuso 355e556141 ## T antes_push 06:30:04 ## T push 06:30:23 ## pr_directo: http 201 140287 ## T pr_directo 06:30:25 ## ENCOLADO ## SUBIDO 06:30:46
+tiempos L-meta-126493 SUBIDO 06:30:59 136 | enunciado 06:28:41 gen 06:28:43 compilado 06:29:26 guard 06:29:26 push 06:30:27 fin 06:30:59 | T busca 06:28:45 ## T compilado 06:29:26 ## 'PEqualNP.Outside.V_meta_126493__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:29:26 ## base: reuso 355e556141 ## T antes_push 06:29:28 ## remote:  ## remote: Create a pull request for 'L-meta-126493' on GitHub by visitin ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote:  ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-126418 SUBIDO 06:32:55 125 | enunciado 06:30:49 gen 06:30:50 compilado 06:31:09 guard 06:31:09 push 06:31:43 fin 06:32:55 | T busca 06:30:52 ## T compilado 06:31:08 ## 'PEqualNP.Outside.V_meta_126418__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:10 ## base: reuso 355e556141 ## T antes_push 06:31:12 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet
+tiempos L-meta-126320 SUBIDO 06:32:58 114 | enunciado 06:31:03 gen 06:31:04 compilado 06:31:25 guard 06:31:26 push 06:31:41 fin 06:32:58 | T busca 06:31:06 ## T compilado 06:31:25 ## 'PEqualNP.Outside.V_meta_126320__k10' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:27 ## base: reuso 355e556141 ## T antes_push 06:31:28 ## T push 06:31:41 ## pr_directo: http 201 140321 ## T pr_directo 06:31:44 ## ENCOLADO ## SUBIDO 06:32:58
+tiempos L-meta-126395 SUBIDO 06:33:00 109 | enunciado 06:31:09 gen 06:31:11 compilado 06:31:32 guard 06:31:32 push 06:31:53 fin 06:33:00 | T busca 06:31:12 ## T compilado 06:31:32 ## 'PEqualNP.Outside.V_meta_126395__k11' depends on axioms: [propext, Cla ## rc 0 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': Tru ## T comprobado 06:31:34 ## base: reuso 355e556141 ## T antes_push 06:31:34 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:53 ## pr_directo: http 201 140328
+busca_err 05:32:51 busca error api 1 L-meta-125859
+busca_err 05:32:51 busca error api 1 L-meta-125789
+busca_err 05:32:54 busca error api 2 L-meta-125859
+busca_err 05:32:54 busca error api 2 L-meta-125789
+busca_err 05:34:37 busca por ficheros L-meta-125859: 0
+busca_err 05:34:54 busca por ficheros L-meta-125789: 0
+marcas L-meta-126493 SUBIDO 06:30:59 136 | visto 06:28:41 | T busca 06:28:45 ; T compilado 06:29:26 ; T comprobado 06:29:26 ; T antes_push 06:29:28 ; T push 06:30:27 ; pr_directo: http 201 140294 ; T pr_directo 06:30:29
+marcas L-meta-126388 PR_AJENO_ANTES_1 0 | visto 06:30:58 | busca: 1
+marcas L-meta-126343 PR_AJENO_ANTES_1 2 | visto 06:31:03 | busca: 1
+marcas L-meta-126432 PR_AJENO_ANTES_1 2 | visto 06:31:03 | busca: 1
+marcas L-meta-126360 PR_AJENO_ANTES_1 1 | visto 06:31:09 | busca: 1
+marcas L-meta-126336 PR_AJENO_ANTES_1 0 | visto 06:31:12 | busca: 1
+marcas L-meta-126413 PR_AJENO_ANTES_1 2 | visto 06:31:16 | busca: 1
+marcas L-meta-126447 PR_AJENO_ANTES_1 1 | visto 06:31:33 | busca: 1
+marcas L-meta-126472 PUSH_FALLO 175 | visto 06:28:34 | T busca 06:28:44 ; T compilado 06:29:26 ; T comprobado 06:29:26 ; T antes_push 06:29:28
+marcas L-meta-126315 PR_AJENO_ANTES_1 3 | visto 06:31:49 | busca: 1
+marcas L-meta-126426 FALLO_COLA 134 | visto 06:30:07 | T busca 06:30:09 ; T compilado 06:30:27 ; T comprobado 06:30:28 ; T antes_push 06:30:28 ; T push 06:31:27 ; pr_directo: http 201 140314 ; T pr_directo 06:31:29
+marcas L-meta-126418 SUBIDO 06:32:55 125 | visto 06:30:49 | T busca 06:30:52 ; T compilado 06:31:08 ; T comprobado 06:31:10 ; T antes_push 06:31:12 ; T push 06:31:43 ; pr_directo: no (lista directa: 1); decide cola.yml
+marcas L-meta-126320 SUBIDO 06:32:58 114 | visto 06:31:03 | T busca 06:31:06 ; T compilado 06:31:25 ; T comprobado 06:31:27 ; T antes_push 06:31:28 ; T push 06:31:41 ; pr_directo: http 201 140321 ; T pr_directo 06:31:44
+marcas L-meta-126395 SUBIDO 06:33:00 109 | visto 06:31:09 | T busca 06:31:12 ; T compilado 06:31:32 ; T comprobado 06:31:34 ; T antes_push 06:31:34 ; T push 06:31:53 ; pr_directo: http 201 140328 ; T pr_directo 06:31:56
+prs_rec cache 514 PR; refrescada hace 731 s; cubre 3431 s
+selecciona: reparto por hash ya estaba
+fallo L-meta-126426 FALLO_COLA | send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 06:31:27 ## pr_directo: http 201 140314 ## T pr_directo 06:31:29 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-126472 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126466 FALLO_COLA | base: reuso 355e556141 ## T antes_push 06:26:42 ## T push 06:26:56 ## pr_directo: http 201 140165 ## T pr_directo 06:26:59 ## FALLO_COLA ## FALLO_COLA
+fallo L-meta-126485 NO_PASA_COMPROBACIONES | T compilado 06:27:00 ## 'PEqualNP.Outside.V_meta_126485__k11' depends on axioms: [propext, Classical.choice, Quot.sound] ## error: DEMASIADA_MEMORIA RSS 6124 MB > 6000 MB ## rc 98 ## REGLAS_MESA OK ## {'kind_value': True, 'v_le_max': True, 'literal': True, 'imports': True, 'sin_sorry': True, 'sin_native': True, 'pr_open_0': True} ## NO_PASA_COMPROBACIONES
+fallo L-meta-126219 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+fallo L-meta-126210 PUSH_FALLO | error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## PUSH_FALLO
+06:44:02 caliente: paquete 22f42bc0093c valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+06:46:45 nuevos 991848 
+07:27:10 caliente: reparto 3/3
+07:29:03 parada por control
+fin 07:29:05;       9 FALLO_COLA       1 NO_APARECE_EN_LISTA       2 NO_PASA_COMPROBACIONES       1 NO_VIVO_O_PR_EN_GAPS     172 PR_AJENO_ANTES_1      33 PR_AJENO_ANTES_2       4 PR_AJENO_ANTES_3      18 PR_AJENO_TRAS_COMPILAR_1       8 PUSH_FALLO       1 SIMULACRO_OK      99 SUBIDO 
+
+== 07:29:05 RES
+      9 FALLO_COLA
+      1 NO_APARECE_EN_LISTA
+      2 NO_PASA_COMPROBACIONES
+      1 NO_VIVO_O_PR_EN_GAPS
+    172 PR_AJENO_ANTES_1
+     33 PR_AJENO_ANTES_2
+      4 PR_AJENO_ANTES_3
+     18 PR_AJENO_TRAS_COMPILAR_1
+      8 PUSH_FALLO
+      1 SIMULACRO_OK
+     99 SUBIDO
+L-meta-126493	SUBIDO 06:30:59	136
+L-meta-126388	PR_AJENO_ANTES_1	0
+L-meta-126343	PR_AJENO_ANTES_1	2
+L-meta-126432	PR_AJENO_ANTES_1	2
+L-meta-126360	PR_AJENO_ANTES_1	1
+L-meta-126336	PR_AJENO_ANTES_1	0
+L-meta-126413	PR_AJENO_ANTES_1	2
+L-meta-126447	PR_AJENO_ANTES_1	1
+L-meta-126472	PUSH_FALLO	175
+L-meta-126315	PR_AJENO_ANTES_1	3
+L-meta-126426	FALLO_COLA	134
+L-meta-126418	SUBIDO 06:32:55	125
+L-meta-126320	SUBIDO 06:32:58	114
+L-meta-126395	SUBIDO 06:33:00	109
+L-meta-991848	SIMULACRO_OK	10
+== PUSH_ERR
+06:31:14 L-meta-126418 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+06:31:21 L-meta-126418 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+06:31:36 L-meta-126395 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+     21 STATUS NO Ru
+      9 STATUS NO U=
+     87 STATUS NO V=
+      2 STATUS NO no
+      1 STATUS NO si
+     67 STATUS NO ub
+    347 STATUS OK V=
+      1 STATUS OK po
+06:31:34	126447	STATUS OK V=9 valor6g	1
+06:31:46	126487	STATUS NO RuntimeError: valor6g_plan NO: GAP_V10_LOW9 | v6rfz: sin salida valor6g	9
+06:31:46	126500	STATUS NO RuntimeError: valor6g_plan NO: GAP_V10_LOW9 | v6rfz: sin salida valor6g	9
+06:31:50	126315	STATUS OK V=10 valor6g	1
+06:46:47	991848	STATUS OK V=9 valor6g	2
