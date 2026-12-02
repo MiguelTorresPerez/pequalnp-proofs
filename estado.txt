@@ -1,0 +1,544 @@
+upstream a84344ceb6 L-lib-7327 (#137354); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 437 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 13:54:23
+02:14:27 nuevos 125044 125031 125046 125033 7007 6495 
+02:14:31 nuevos 7135 6959 
+02:14:35 nuevos 6881 6635 
+02:14:38 nuevos 7259 6829 
+02:14:42 nuevos 6927 6599 
+02:14:46 nuevos 6739 7303 
+02:14:50 nuevos 6933 6417 
+02:14:53 nuevos 6483 6965 
+02:14:55 nuevos 6801 6793 
+02:14:58 nuevos 7227 6815 
+02:15:03 nuevos 7109 6497 
+02:15:06 nuevos 7175 6897 
+02:15:09 nuevos 6429 7085 
+02:15:12 nuevos 6925 6841 
+02:15:14 nuevos 7317 6787 
+02:15:17 nuevos 6967 6469 
+02:15:20 nuevos 7005 6649 
+02:15:23 nuevos 7047 7091 
+02:15:28 nuevos 7301 6571 
+02:15:31 nuevos 6753 7011 
+02:15:33 nuevos 6785 7137 
+02:15:36 nuevos 6747 6663 
+02:15:39 nuevos 6565 6455 
+02:15:42 nuevos 6457 7267 
+02:15:45 nuevos 7039 7315 
+02:15:48 nuevos 6895 6919 
+02:15:50 nuevos 6803 6931 
+02:15:53 nuevos 6971 6857 
+02:15:56 nuevos 7189 7231 
+02:15:59 nuevos 7161 7045 
+02:16:03 nuevos 6779 7273 
+02:16:06 nuevos 7265 6567 7079 7225 
+02:16:09 nuevos 6883 6353 7093 6661 
+02:16:11 nuevos 6609 6443 6573 6637 
+02:16:14 nuevos 7163 7219 6999 7087 
+02:16:17 nuevos 7233 6751 6817 6869 6623 
+02:16:20 nuevos 7013 6441 7123 6843 7121 
+02:16:23 nuevos 6621 7271 6973 6415 7149 
+02:16:27 nuevos 6745 6791 7299 6481 7051 6855 
+02:16:30 nuevos 7053 7177 124987 125010 124991 125004 
+02:16:33 nuevos 125019 125006 
+02:18:11 nuevos 125027 
+02:18:55 nuevos 124993 
+02:18:58 nuevos 124979 
+02:19:09 nuevos 125012 
+02:19:11 nuevos 124998 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+02:33:46 caliente: paquete 2c8516048660 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:48:50 nuevos 125148 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+02:53:57 caliente: paquete f9c970628ac7 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:53:57 nuevos 7156 6944 6978 7168 6874 6888 
+02:54:24 nuevos 6862 
+02:54:30 nuevos 6488 
+02:54:33 nuevos 6836 
+02:54:35 nuevos 7156 
+02:56:06 nuevos 6668 
+02:56:09 nuevos 6990 
+02:56:30 nuevos 6992 
+02:56:45 nuevos 6952 
+02:56:47 nuevos 6984 
+02:56:53 nuevos 6758 
+02:56:58 nuevos 6460 
+02:57:11 nuevos 6906 
+02:57:17 nuevos 6848 
+02:57:26 nuevos 6912 
+02:57:35 nuevos 6628 
+02:57:38 nuevos 6766 6910 
+02:57:41 nuevos 6798 6904 6986 
+02:57:44 nuevos 6642 6876 7142 
+02:57:47 nuevos 6808 6822 6820 6950 
+02:57:49 nuevos 6938 6944 6614 6764 
+02:57:52 nuevos 6770 7140 6946 6656 
+02:57:55 nuevos 7154 6834 
+02:58:57 nuevos 6984 
+03:07:48 nuevos 7018 
+03:13:53 nuevos 125160 125251 125176 125230 125224 125169 
+03:13:56 nuevos 125245 125174 125197 125218 125232 125205 
+03:13:59 nuevos 125211 125239 125195 125247 125226 125207 
+03:14:05 nuevos 125162 125213 125157 125181 125183 125155 
+03:14:07 nuevos 125188 
+03:15:49 nuevos 125270 125314 125340 125309 125316 125279 
+03:15:52 nuevos 125298 125266 125337 125293 125287 125285 
+03:15:55 nuevos 125302 125321 125300 125258 125335 125342 
+03:15:58 nuevos 125328 125323 125291 125349 125272 125253 
+03:16:03 nuevos 125264 
+03:19:20 nuevos 7024 
+03:21:19 nuevos 7030 7032 7026 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+tiempos L-lib-6992 SUBIDO 02:57:09 39 | enunciado 02:56:30 gen 02:56:30 compilado 02:56:39 guard 02:56:39 push 02:57:06 fin 02:57:09 | T busca 02:56:35 ## T compilado 02:56:39 ## 'PEqualNP.Outside.L_lib_6992' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 02:56:57 ## T antes_push 02:57:02 ## T push 02:57:06 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 02:57:09
+tiempos L-lib-7168 SUBIDO 02:57:17 200 | enunciado 02:53:57 gen 02:53:57 compilado 02:56:45 guard 02:56:45 push 02:57:14 fin 02:57:17 | T busca 02:56:41 ## T compilado 02:56:45 ## 'PEqualNP.Outside.L_lib_7168' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 02:57:03 ## T antes_push 02:57:10 ## T push 02:57:14 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 02:57:17
+tiempos L-lib-6984 SUBIDO 02:57:34 46 | enunciado 02:58:57 gen 02:56:47 compilado 02:59:02 guard 02:56:52 push 02:57:31 fin 03:19:25 | T busca 02:56:48 ## T compilado 02:56:52 ## 'PEqualNP.Outside.L_lib_6984' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 02:57:09 ## base: reuso 298c680440 ## T antes_push 02:57:13 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-7018 SUBIDO 03:08:49 61 | enunciado 03:07:48 gen 03:07:48 compilado 03:07:54 guard 03:07:54 push 03:08:40 fin 03:08:49 | T busca 03:07:51 ## T compilado 03:07:54 ## 'PEqualNP.Outside.L_lib_7018' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:08:23 ## base: reuso 298c680440 ## T antes_push 03:08:29 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-7024 SUBIDO 03:20:21 60 | enunciado 03:19:20 gen 03:19:20 compilado 03:19:26 guard 03:19:26 push 03:20:17 fin 03:20:21 | T busca 03:19:23 ## T compilado 03:19:26 ## 'PEqualNP.Outside.L_lib_7024' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:20:06 ## base: reuso 298c680440 ## T antes_push 03:20:12 ## T push 03:20:17 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:20:21
+tiempos L-lib-7026 SUBIDO 03:21:56 37 | enunciado 03:21:19 gen 03:21:19 compilado 03:21:25 guard 03:21:25 push 03:21:52 fin 03:21:56 | T busca 03:21:21 ## T compilado 03:21:25 ## 'PEqualNP.Outside.L_lib_7026' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:21:43 ## base: reuso 298c680440 ## T antes_push 03:21:47 ## T push 03:21:52 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:21:56
+tiempos L-lib-7032 SUBIDO 03:22:13 54 | enunciado 03:21:19 gen 03:21:19 compilado 03:21:24 guard 03:21:25 push 03:22:03 fin 03:22:13 | T busca 03:21:21 ## T compilado 03:21:24 ## 'PEqualNP.Outside.L_lib_7032' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:21:47 ## base: reuso 298c680440 ## T antes_push 03:21:51 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-7030 SUBIDO 03:22:23 64 | enunciado 03:21:19 gen 03:21:19 compilado 03:21:24 guard 03:21:25 push 03:22:19 fin 03:22:23 | T busca 03:21:21 ## T compilado 03:21:24 ## 'PEqualNP.Outside.L_lib_7030' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:21:49 ## base: reuso 298c680440 ## T antes_push 03:21:54 ## remote:  ## remote: Create a pull request for 'L-lib-7030' on GitHub by visiting:  ## remote:      https://github.com/MiguelTorresPerez/pequalnp-proofs/pull ## remote: 
+busca_err 02:57:10 busca error api 2 L-lib-6758
+busca_err 02:57:14 busca error api 1 L-lib-6906
+busca_err 02:57:17 busca error api 2 L-lib-6906
+busca_err 02:57:19 busca error api 1 L-lib-6848
+busca_err 02:57:23 busca error api 2 L-lib-6848
+busca_err 02:57:24 busca por ficheros L-lib-6460: 5
+busca_err 02:57:28 busca error api 1 L-lib-6912
+busca_err 02:57:31 busca error api 2 L-lib-6912
+busca_err 02:57:37 busca por ficheros L-lib-6758: 3
+busca_err 02:57:39 busca por ficheros L-lib-6906: 1
+busca_err 02:57:45 busca por ficheros L-lib-6848: 3
+busca_err 02:57:54 busca por ficheros L-lib-6912: 2
+busca_err 02:57:54 busca error api 1 L-lib-7140
+busca_err 02:57:55 busca error api 1 L-lib-6770
+busca_err 02:57:56 busca error api 1 L-lib-6834
+busca_err 02:57:56 busca error api 1 L-lib-7154
+busca_err 02:57:58 busca error api 2 L-lib-7140
+busca_err 02:57:58 busca error api 2 L-lib-6770
+busca_err 02:57:59 busca error api 2 L-lib-6834
+busca_err 02:57:59 busca error api 2 L-lib-7154
+busca_err 02:58:30 busca por ficheros L-lib-6770: 4
+busca_err 02:58:32 busca por ficheros L-lib-7140: 3
+busca_err 02:58:35 busca por ficheros L-lib-6834: 1
+busca_err 02:58:37 busca por ficheros L-lib-7154: 2
+marcas L-lib-6946 PR_AJENO_ANTES_2 2 | visto 02:57:52 | busca: 2
+marcas L-lib-6770 PR_AJENO_ANTES_4 37 | visto 02:57:52 | busca: 4
+marcas L-lib-7140 PR_AJENO_ANTES_3 39 | visto 02:57:52 | busca: 3
+marcas L-lib-7156 PUSH_FALLO 238 | visto 02:54:35 | T busca 02:54:01 ; T compilado 02:54:28 ; T busca 02:54:38 ; T compilado 02:54:46 ; T comprobado 02:56:36 ; T antes_push 02:56:44
+marcas L-lib-6834 PR_AJENO_ANTES_1 40 | visto 02:57:55 | busca: 1
+marcas L-lib-7154 PR_AJENO_ANTES_2 42 | visto 02:57:55 | busca: 2
+marcas L-lib-7018 SUBIDO 03:08:49 61 | visto 03:07:48 | T busca 03:07:51 ; T compilado 03:07:54 ; T comprobado 03:08:23 ; T antes_push 03:08:29 ; T push 03:08:40 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-meta-6944 NO_APARECE_EN_LISTA 1251 | visto 02:57:49 | T busca 02:54:01 ; T compilado 02:54:23 ; busca: 1
+marcas L-meta-7156 NO_APARECE_EN_LISTA 1256 | visto 02:54:35 | T busca 02:54:01 ; T compilado 02:54:28 ; T busca 02:54:38 ; T compilado 02:54:46 ; T comprobado 02:56:36 ; T antes_push 02:56:44
+marcas L-meta-6984 NO_APARECE_EN_LISTA 1228 | visto 02:58:57 | T busca 02:56:48 ; T compilado 02:56:52 ; T comprobado 02:57:09 ; T antes_push 02:57:13 ; T push 02:57:31 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 02:58:59 ; T compilado 02:59:02
+marcas L-lib-7024 SUBIDO 03:20:21 60 | visto 03:19:20 | T busca 03:19:23 ; T compilado 03:19:26 ; T comprobado 03:20:06 ; T antes_push 03:20:12 ; T push 03:20:17 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7026 SUBIDO 03:21:56 37 | visto 03:21:19 | T busca 03:21:21 ; T compilado 03:21:25 ; T comprobado 03:21:43 ; T antes_push 03:21:47 ; T push 03:21:52 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7032 SUBIDO 03:22:13 54 | visto 03:21:19 | T busca 03:21:21 ; T compilado 03:21:24 ; T comprobado 03:21:47 ; T antes_push 03:21:51 ; T push 03:22:03 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7030 SUBIDO 03:22:23 64 | visto 03:21:19 | T busca 03:21:21 ; T compilado 03:21:24 ; T comprobado 03:21:49 ; T antes_push 03:21:54 ; T push 03:22:19 ; pr_directo: no (lista directa: no disponible); decide cola.y
+prs_rec cache 559 PR; refrescada hace 26 s; cubre 2726 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+03:22:45 caliente: paquete 1334c2152782 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+03:24:50 nuevos 7058 7066 7072 7064 7070 
+03:26:48 nuevos 7098 7100 7102 
+03:28:22 nuevos 7066 
+03:28:49 nuevos 7116 7114 
+03:30:19 nuevos 7128 
+03:34:20 nuevos 7180 7194 7182 7196 
+03:35:13 nuevos 7128 
+03:36:18 nuevos 7204 7210 7206 
+03:39:50 nuevos 7212 7244 7246 7238 
+03:41:51 nuevos 7250 7252 7278 7284 
+03:43:26 nuevos 7308 7286 7292 
+03:43:51 nuevos 991546 7290 
+03:44:15 nuevos 991834 991820 
+03:44:38 nuevos 991808 
+03:44:54 nuevos 991791 
+03:45:03 nuevos 991779 
+03:45:10 nuevos 991764 
+03:45:19 nuevos 991751 
+03:45:25 nuevos 991739 
+03:45:31 nuevos 991724 
+03:45:37 nuevos 991711 
+03:45:51 nuevos 991694 991680 
+03:46:06 nuevos 991668 991654 
+03:46:21 nuevos 991640 991628 
+03:46:24 nuevos 991614 991599 
+03:46:31 nuevos 991584 
+03:46:41 nuevos 991571 991559 
+03:46:50 nuevos 7286 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta tnr-0352 ['valor_activa'] pasos devueltos: 55
+diag L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+tiempos L-lib-7252 SUBIDO 03:43:00 69 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:42:56 fin 03:43:00 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7252' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:12 ## T antes_push 03:42:37 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       bdf68e373c30ac75f8fcc5d327a27141909eb053 ->
+tiempos L-lib-7250 SUBIDO 03:43:48 117 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:43:07 fin 03:43:48 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7250' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:21 ## T antes_push 03:43:03 ## T push 03:43:07 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:43:48
+tiempos L-lib-7278 SUBIDO 03:43:51 120 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:43:15 fin 03:43:51 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7278' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:30 ## T antes_push 03:43:05 ## T push 03:43:15 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:43:51
+tiempos L-lib-7284 SUBIDO 03:44:09 138 | enunciado 03:41:51 gen 03:41:51 compilado 03:42:05 guard 03:42:05 push 03:43:23 fin 03:44:09 | T busca 03:41:53 ## T compilado 03:42:05 ## 'PEqualNP.Outside.L_lib_7284' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:39 ## T antes_push 03:43:13 ## T push 03:43:23 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:44:09
+tiempos L-lib-7290 SUBIDO 03:45:36 105 | enunciado 03:43:51 gen 03:43:51 compilado 03:44:09 guard 03:44:09 push 03:45:33 fin 03:45:36 | T busca 03:43:57 ## T compilado 03:44:09 ## 'PEqualNP.Outside.L_lib_7290' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:44:54 ## base: reuso 43cfa2957f ## T antes_push 03:45:05 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer
+tiempos L-lib-7308 SUBIDO 03:45:49 142 | enunciado 03:43:26 gen 03:43:27 compilado 03:43:30 guard 03:43:31 push 03:45:35 fin 03:45:49 | T busca 03:43:27 ## T compilado 03:43:30 ## 'PEqualNP.Outside.L_lib_7308' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:03 ## base: reuso 43cfa2957f ## T antes_push 03:45:24 ## T push 03:45:35 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:45:49
+tiempos L-lib-7292 SUBIDO 03:46:08 161 | enunciado 03:43:26 gen 03:43:27 compilado 03:43:30 guard 03:43:31 push 03:46:00 fin 03:46:08 | T busca 03:43:27 ## T compilado 03:43:30 ## 'PEqualNP.Outside.L_lib_7292' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:13 ## base: reuso 43cfa2957f ## T antes_push 03:45:47 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-7286 SUBIDO 03:46:12 165 | enunciado 03:46:50 gen 03:43:27 compilado 03:47:00 guard 03:43:36 push 03:46:10 fin 03:47:00 | T busca 03:43:27 ## T compilado 03:43:36 ## 'PEqualNP.Outside.L_lib_7286' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:26 ## base: reuso 43cfa2957f ## T antes_push 03:45:52 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 03:46:10
+busca_err 03:27:00 busca error api 2 L-lib-7100
+busca_err 03:27:00 busca error api 2 L-lib-7098
+busca_err 03:27:52 busca por ficheros L-lib-7102: 0
+busca_err 03:27:55 busca por ficheros L-lib-7100: 0
+busca_err 03:28:00 busca por ficheros L-lib-7098: 0
+busca_err 03:28:56 busca error api 1 L-lib-7114
+busca_err 03:28:56 busca error api 1 L-lib-7116
+busca_err 03:29:00 busca error api 2 L-lib-7114
+busca_err 03:29:00 busca error api 2 L-lib-7116
+busca_err 03:29:34 busca por ficheros L-lib-7114: 0
+busca_err 03:29:49 busca por ficheros L-lib-7116: 0
+busca_err 03:30:30 busca error api 1 L-lib-7128
+busca_err 03:30:33 busca error api 2 L-lib-7128
+busca_err 03:31:16 busca por ficheros L-lib-7128: 0
+busca_err 03:43:32 busca error api 1 L-lib-7292
+busca_err 03:43:32 busca error api 1 L-lib-7308
+busca_err 03:43:36 busca error api 2 L-lib-7308
+busca_err 03:43:36 busca error api 2 L-lib-7292
+busca_err 03:43:38 busca error api 1 L-lib-7286
+busca_err 03:43:41 busca error api 2 L-lib-7286
+busca_err 03:43:54 busca error api 1 L-lib-7290
+busca_err 03:44:17 busca por ficheros L-lib-7308: 0
+busca_err 03:44:44 busca por ficheros L-lib-7292: 0
+busca_err 03:44:59 busca por ficheros L-lib-7286: 0
+marcas L-lib-7292 SUBIDO 03:46:08 161 | visto 03:43:26 | T busca 03:43:27 ; T compilado 03:43:30 ; T comprobado 03:45:13 ; T antes_push 03:45:47 ; T push 03:46:00 ; pr_directo: no (lista directa: no disponible); decide cola.y
+marcas L-lib-7286 SUBIDO 03:46:12 165 | visto 03:46:50 | T busca 03:43:27 ; T compilado 03:43:36 ; T comprobado 03:45:26 ; T antes_push 03:45:52 ; T push 03:46:10 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 03:46:52 ; T compilado 03:47:00
+marcas L-meta-991694 SIMULACRO_OK 27 | visto 03:45:51 | T busca 03:45:57 ; T compilado 03:46:22
+marcas L-meta-991654 SIMULACRO_OK 18 | visto 03:46:06 | T busca 03:46:08 ; T compilado 03:46:24
+marcas L-meta-991599 SIMULACRO_OK 7 | visto 03:46:24 | T busca 03:46:25 ; T compilado 03:46:30
+marcas L-meta-991640 SIMULACRO_OK 18 | visto 03:46:21 | T busca 03:46:23 ; T compilado 03:46:38
+marcas L-meta-991584 SIMULACRO_OK 9 | visto 03:46:31 | T busca 03:46:34 ; T compilado 03:46:40
+marcas L-meta-991680 SIMULACRO_OK 54 | visto 03:45:51 | T busca 03:45:55 ; T compilado 03:46:48
+marcas L-meta-991571 SIMULACRO_OK 6 | visto 03:46:41 | T busca 03:46:45 ; T compilado 03:46:49
+marcas L-meta-991559 SIMULACRO_OK 10 | visto 03:46:41 | T busca 03:46:45 ; T compilado 03:46:52
+marcas L-meta-991614 SIMULACRO_OK 28 | visto 03:46:24 | T busca 03:46:25 ; T compilado 03:46:53
+marcas L-meta-991668 SIMULACRO_OK 48 | visto 03:46:06 | T busca 03:46:08 ; T compilado 03:46:54
+marcas L-meta-991628 SIMULACRO_OK 47 | visto 03:46:21 | T busca 03:46:28 ; T compilado 03:47:13
+marcas L-meta-7066 NO_APARECE_EN_LISTA 1230 | visto 03:28:22 | T busca 03:26:16 ; T compilado 03:26:19 ; T comprobado 03:26:59 ; T antes_push 03:27:05 ; T push 03:27:09 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 03:28:23 ; T compilado 03:28:26
+prs_rec cache 527 PR; refrescada hace 408 s; cubre 3108 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+03:53:39 caliente: paquete be581e0e047a valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+03:53:39 nuevos 991834 991820 991808 991680 125245 125291 
+03:54:15 nuevos 125285 125340 125211 125266 
+03:54:25 nuevos 125224 
+03:54:28 nuevos 125174 
+03:54:34 nuevos 125328 
+03:54:40 nuevos 125218 125314 125207 
+03:54:43 nuevos 125300 
+03:54:50 nuevos 125270 125181 
+03:54:53 nuevos 125298 
+03:55:00 nuevos 125335 
+03:55:04 nuevos 125293 
+03:55:07 nuevos 125162 
+03:55:10 nuevos 125226 125321 
+03:55:13 nuevos 125247 
+03:55:17 nuevos 125302 
+03:55:20 nuevos 125349 125253 
+03:55:24 nuevos 125323 125309 
+03:55:30 nuevos 125279 
+03:55:33 nuevos 125169 
+03:55:42 nuevos 125272 125258 
+03:55:45 nuevos 125239 
+03:55:48 nuevos 125316 
+03:55:51 nuevos 125287 125251 125230 
+03:55:55 nuevos 125337 125264 
+03:55:58 nuevos 125176 
+03:56:02 nuevos 125099 125071 
+03:56:07 nuevos 125078 
+03:56:16 nuevos 125101 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+diag L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+tiempos L-lib-7252 SUBIDO 03:43:00 69 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:42:56 fin 03:43:00 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7252' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:12 ## T antes_push 03:42:37 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       bdf68e373c30ac75f8fcc5d327a27141909eb053 ->
+tiempos L-lib-7250 SUBIDO 03:43:48 117 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:43:07 fin 03:43:48 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7250' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:21 ## T antes_push 03:43:03 ## T push 03:43:07 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:43:48
+tiempos L-lib-7278 SUBIDO 03:43:51 120 | enunciado 03:41:51 gen 03:41:51 compilado 03:41:56 guard 03:41:57 push 03:43:15 fin 03:43:51 | T busca 03:41:53 ## T compilado 03:41:56 ## 'PEqualNP.Outside.L_lib_7278' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:30 ## T antes_push 03:43:05 ## T push 03:43:15 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:43:51
+tiempos L-lib-7284 SUBIDO 03:44:09 138 | enunciado 03:41:51 gen 03:41:51 compilado 03:42:05 guard 03:42:05 push 03:43:23 fin 03:44:09 | T busca 03:41:53 ## T compilado 03:42:05 ## 'PEqualNP.Outside.L_lib_7284' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:42:39 ## T antes_push 03:43:13 ## T push 03:43:23 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:44:09
+tiempos L-lib-7290 SUBIDO 03:45:36 105 | enunciado 03:43:51 gen 03:43:51 compilado 03:44:09 guard 03:44:09 push 03:45:33 fin 03:45:36 | T busca 03:43:57 ## T compilado 03:44:09 ## 'PEqualNP.Outside.L_lib_7290' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:44:54 ## base: reuso 43cfa2957f ## T antes_push 03:45:05 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## error: RPC failed; curl 55 Failed sending data to the peer
+tiempos L-lib-7308 SUBIDO 03:45:49 142 | enunciado 03:43:26 gen 03:43:27 compilado 03:43:30 guard 03:43:31 push 03:45:35 fin 03:45:49 | T busca 03:43:27 ## T compilado 03:43:30 ## 'PEqualNP.Outside.L_lib_7308' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:03 ## base: reuso 43cfa2957f ## T antes_push 03:45:24 ## T push 03:45:35 ## pr_directo: no (lista directa: no disponible); decide cola.yml ## ENCOLADO ## SUBIDO 03:45:49
+tiempos L-lib-7292 SUBIDO 03:46:08 161 | enunciado 03:43:26 gen 03:43:27 compilado 03:43:30 guard 03:43:31 push 03:46:00 fin 03:46:08 | T busca 03:43:27 ## T compilado 03:43:30 ## 'PEqualNP.Outside.L_lib_7292' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:13 ## base: reuso 43cfa2957f ## T antes_push 03:45:47 ## remote: error: unable to write file /data/repositories/b/nw/b6/f6/61/1 ## remote: fatal: unable to rename temporary '*.pack' file to '/data/repo ## error: remote unpack failed: index-pack failed ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-lib-7286 SUBIDO 03:46:12 165 | enunciado 03:46:50 gen 03:43:27 compilado 03:47:00 guard 03:43:36 push 03:46:10 fin 04:07:27 | T busca 03:43:27 ## T compilado 03:43:36 ## 'PEqualNP.Outside.L_lib_7286' depends on axioms: [propext, Classical.c ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 03:45:26 ## base: reuso 43cfa2957f ## T antes_push 03:45:52 ## error: RPC failed; curl 55 Failed sending data to the peer ## send-pack: unexpected disconnect while reading sideband packet ## fatal: the remote end hung up unexpectedly ## T push 03:46:10
+busca_err 03:27:00 busca error api 2 L-lib-7100
+busca_err 03:27:00 busca error api 2 L-lib-7098
+busca_err 03:27:52 busca por ficheros L-lib-7102: 0
+busca_err 03:27:55 busca por ficheros L-lib-7100: 0
+busca_err 03:28:00 busca por ficheros L-lib-7098: 0
+busca_err 03:28:56 busca error api 1 L-lib-7114
+busca_err 03:28:56 busca error api 1 L-lib-7116
+busca_err 03:29:00 busca error api 2 L-lib-7114
+busca_err 03:29:00 busca error api 2 L-lib-7116
+busca_err 03:29:34 busca por ficheros L-lib-7114: 0
+busca_err 03:29:49 busca por ficheros L-lib-7116: 0
+busca_err 03:30:30 busca error api 1 L-lib-7128
+busca_err 03:30:33 busca error api 2 L-lib-7128
+busca_err 03:31:16 busca por ficheros L-lib-7128: 0
+busca_err 03:43:32 busca error api 1 L-lib-7292
+busca_err 03:43:32 busca error api 1 L-lib-7308
+busca_err 03:43:36 busca error api 2 L-lib-7308
+busca_err 03:43:36 busca error api 2 L-lib-7292
+busca_err 03:43:38 busca error api 1 L-lib-7286
+busca_err 03:43:41 busca error api 2 L-lib-7286
+busca_err 03:43:54 busca error api 1 L-lib-7290
+busca_err 03:44:17 busca por ficheros L-lib-7308: 0
+busca_err 03:44:44 busca por ficheros L-lib-7292: 0
+busca_err 03:44:59 busca por ficheros L-lib-7286: 0
+marcas L-meta-991584 SIMULACRO_OK 9 | visto 03:46:31 | T busca 03:46:34 ; T compilado 03:46:40
+marcas L-meta-991680 SIMULACRO_OK 54 | visto 03:53:39 | T busca 03:45:55 ; T compilado 03:46:48 ; T busca 03:53:43 ; T compilado 03:54:48
+marcas L-meta-991571 SIMULACRO_OK 6 | visto 03:46:41 | T busca 03:46:45 ; T compilado 03:46:49
+marcas L-meta-991559 SIMULACRO_OK 10 | visto 03:46:41 | T busca 03:46:45 ; T compilado 03:46:52
+marcas L-meta-991614 SIMULACRO_OK 28 | visto 03:46:24 | T busca 03:46:25 ; T compilado 03:46:53
+marcas L-meta-991668 SIMULACRO_OK 48 | visto 03:46:06 | T busca 03:46:08 ; T compilado 03:46:54
+marcas L-meta-991628 SIMULACRO_OK 47 | visto 03:46:21 | T busca 03:46:28 ; T compilado 03:47:13
+marcas L-meta-7066 NO_APARECE_EN_LISTA 1230 | visto 03:28:22 | T busca 03:26:16 ; T compilado 03:26:19 ; T comprobado 03:26:59 ; T antes_push 03:27:05 ; T push 03:27:09 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 03:28:23 ; T compilado 03:28:26
+marcas L-meta-991820 SIMULACRO_OK 31 | visto 03:53:39 | T busca 03:44:18 ; T compilado 03:44:37 ; T busca 03:53:42 ; T compilado 03:54:13
+marcas L-meta-991808 SIMULACRO_OK 35 | visto 03:53:39 | T busca 03:44:38 ; T compilado 03:44:58 ; T busca 03:53:39 ; T compilado 03:54:13
+marcas L-meta-991834 SIMULACRO_OK 44 | visto 03:53:39 | T busca 03:44:19 ; T compilado 03:44:51 ; T busca 03:53:43 ; T compilado 03:54:27
+marcas L-meta-991680 SIMULACRO_OK 65 | visto 03:53:39 | T busca 03:45:55 ; T compilado 03:46:48 ; T busca 03:53:43 ; T compilado 03:54:48
+marcas L-meta-7128 NO_APARECE_EN_LISTA 1236 | visto 03:35:13 | T busca 03:30:21 ; T compilado 03:30:28 ; T comprobado 03:31:35 ; T antes_push 03:31:39 ; T push 03:31:49 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 03:35:14 ; T compilado 03:35:21
+marcas L-meta-7286 NO_APARECE_EN_LISTA 1237 | visto 03:46:50 | T busca 03:43:27 ; T compilado 03:43:36 ; T comprobado 03:45:26 ; T antes_push 03:45:52 ; T push 03:46:10 ; pr_directo: no (lista directa: no disponible); decide cola.y ; T busca 03:46:52 ; T compilado 03:47:00
+prs_rec cache 527 PR; refrescada hace 1274 s; cubre 3974 s
+selecciona: reparto por hash ya estaba
+fallo L-lib-7156 PUSH_FALLO | hint: Updates were rejected because the remote contains work that you do ## hint: not have locally. This is usually caused by another repository pushing ## hint: to the same ref. You may want to first integrate the remote changes ## hint: (e.g., 'git pull ...') before pushing again. ## hint: See the 'Note about fast-forwards' in 'git push --help' for details. ## PUSH_FALLO ## NO_APARECE_EN_LISTA
+04:08:04 caliente: paquete 534a4a749325 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+04:12:01 parada por control
+fin 04:12:03;       6 NO_APARECE_EN_LISTA      11 PR_AJENO_ANTES_1      17 PR_AJENO_ANTES_2       1 PR_AJENO_ANTES_20       4 PR_AJENO_ANTES_3       1 PR_AJENO_ANTES_4       1 PR_AJENO_ANTES_5       1 PR_AJENO_TRAS_COMPILAR_1       2 PR_AJENO_TRAS_COMPILAR_2       2 PR_AJENO_TRAS_COMPILAR_3       1 PUSH_FALLO      26 SIMULACRO_OK      35 SUBIDO 
+
+== 04:12:03 RES
+      6 NO_APARECE_EN_LISTA
+     11 PR_AJENO_ANTES_1
+     17 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_20
+      4 PR_AJENO_ANTES_3
+      1 PR_AJENO_ANTES_4
+      1 PR_AJENO_ANTES_5
+      1 PR_AJENO_TRAS_COMPILAR_1
+      2 PR_AJENO_TRAS_COMPILAR_2
+      2 PR_AJENO_TRAS_COMPILAR_3
+      1 PUSH_FALLO
+     26 SIMULACRO_OK
+     35 SUBIDO
+L-meta-991640	SIMULACRO_OK	18
+L-meta-991584	SIMULACRO_OK	9
+L-meta-991680	SIMULACRO_OK	54
+L-meta-991571	SIMULACRO_OK	6
+L-meta-991559	SIMULACRO_OK	10
+L-meta-991614	SIMULACRO_OK	28
+L-meta-991668	SIMULACRO_OK	48
+L-meta-991628	SIMULACRO_OK	47
+L-meta-7066	NO_APARECE_EN_LISTA	1230
+L-meta-991820	SIMULACRO_OK	31
+L-meta-991808	SIMULACRO_OK	35
+L-meta-991834	SIMULACRO_OK	44
+L-meta-991680	SIMULACRO_OK	65
+L-meta-7128	NO_APARECE_EN_LISTA	1236
+L-meta-7286	NO_APARECE_EN_LISTA	1237
+== PUSH_ERR
+03:45:12 L-lib-7290 intento 2:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+03:45:50 L-lib-7292 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       55071388f4666b1164667bab2f9add9debabac02 -> L-lib-7292 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+03:45:54 L-lib-7286 intento 1:
+error: RPC failed; curl 55 Failed sending data to the peer
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+== GEN
+      9 STATUS NO U=
+     21 STATUS NO V=
+     50 STATUS NO pl
+      7 STATUS NO si
+    101 STATUS NO so
+     22 STATUS NO ub
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK M=
+     14 STATUS OK V=
+      1 STATUS OK b=
+     83 STATUS OK id
+      1 STATUS OK m=
+      1 STATUS OK mo
+      2 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK si
+03:56:19	125337	STATUS NO V=14 K=13 fanin:FANIN CAP K=13 t0=-1(120000) 16060.4ms valor_tnr	24
+03:56:25	125099	STATUS NO V=12 K=11 twonot:TWONOT CAP K=11 t0=-1(120000) t1=-1(120000) t2=-1(120000) 9953.6ms valor_tnr	23
+03:56:28	125078	STATUS NO V=12 K=11 twonot:TWONOT CAP K=11 t0=-1(120000) t1=-1(120000) t2=0(22912) 7409.4ms valor_tnr	21
+03:56:30	125071	STATUS NO V=13 K=12 twonot:TWONOT CAP K=12 t0=-1(120000) t1=-1(120000) t2=-1(120000) 10654.6ms valor_tnr	28
+03:56:40	125101	STATUS NO V=13 K=12 twonot:TWONOT CAP K=12 t0=-1(120000) t1=-1(120000) t2=-1(120000) 10322.9ms valor_tnr	24
