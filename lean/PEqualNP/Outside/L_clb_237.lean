@@ -1529,5 +1529,5 @@ theorem PEqualNP.Outside.L_clb_237 :
           ∀ i j : Fin n, (i : ℕ) < (j : ℕ) →
             (List.ofFn x).getD ((j : ℕ) * ((j : ℕ) - 1) / 2 + (i : ℕ)) false = true → f i ≠ f j) →
         C.eval (List.ofFn x) = false) →
-      (n / (16 * k * l ^ 4 * (Nat.log 2 n + 1) ^ 2)) ^ l ≤ C.size := by
-  exact PEqualNP.Outside.L_clb_237.main
+      (n / (16 * k * l ^ 4 * (Nat.log 2 n + 1) ^ 2)) ^ l ≤ C.size :=
+  PEqualNP.Outside.L_clb_237.main
