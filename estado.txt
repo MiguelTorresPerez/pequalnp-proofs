@@ -1,0 +1,220 @@
+upstream 116a81bdbd L-meta-124806 (#136891); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 565 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 12:44:14
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+01:04:21 caliente: paquete f4ec4ea4538e valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+01:04:21 nuevos 7095 6921 7015 6397 6701 7041 
+01:04:24 nuevos 7003 6963 6299 6891 6879 7263 
+01:04:27 nuevos 7125 7221 6975 7165 7275 7311 
+01:04:29 nuevos 6381 6807 6447 6343 6521 6909 
+01:04:32 nuevos 6537 6949 6445 6355 6665 6549 
+01:04:35 nuevos 6485 6783 7167 6329 6479 7057 
+01:04:37 nuevos 6811 7313 6757 6847 6535 6741 
+01:04:40 nuevos 7029 6989 6407 6839 7223 6453 
+01:04:43 nuevos 6577 7133 7277 7081 6795 6935 
+01:04:46 nuevos 7199 6439 6491 7017 7069 6625 
+01:04:48 nuevos 6303 6755 6937 6851 6561 6813 
+01:04:51 nuevos 6575 6383 7171 6923 6977 6671 
+01:04:54 nuevos 7159 7131 6369 6411 7249 6395 
+01:04:56 nuevos 6627 6493 6703 7127 6413 6659 
+01:04:59 nuevos 6699 7261 6769 7237 7307 6729 
+01:05:04 nuevos 6631 6743 7001 7097 6357 6487 
+01:05:07 nuevos 6619 6405 6781 6451 6717 6301 
+01:05:09 nuevos 6715 7119 6961 6589 6845 6509 
+01:05:12 nuevos 6805 6853 6633 6893 7055 7209 
+01:05:15 nuevos 6317 7083 6667 6887 6341 6523 
+01:05:19 nuevos 7043 6673 7305 6797 6563 7235 
+01:05:22 nuevos 7173 6315 7289 6885 125014 124988 
+01:05:25 nuevos 125023 124997 125016 125028 
+01:07:15 nuevos 124995 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+01:07:25 caliente: paquete 3f687cfc5468 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+01:07:25 nuevos 125002 
+01:07:28 nuevos 125000 
+01:07:36 nuevos 124983 
+01:08:03 nuevos 124981 
+01:08:09 nuevos 125009 
+01:08:37 nuevos 125021 
+01:09:42 nuevos 124886 
+01:10:01 nuevos 124929 
+01:10:04 nuevos 124974 124908 
+01:10:07 nuevos 124901 
+01:11:15 nuevos 124948 
+01:11:38 nuevos 124934 
+01:11:41 nuevos 124943 
+01:11:55 nuevos 124884 
+01:11:57 nuevos 124941 
+01:12:17 nuevos 124890 
+01:12:48 nuevos 124955 
+01:13:02 nuevos 124957 
+01:13:05 nuevos 124922 
+01:13:08 nuevos 124969 
+01:14:16 nuevos 124962 
+01:14:29 nuevos 124903 
+01:14:40 nuevos 124960 
+01:14:55 nuevos 124920 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+01:47:48 caliente: paquete af571fa90387 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+01:55:50 nuevos 125035 125040 125042 125037 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+02:34:31 caliente: paquete 2c8516048660 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:36:02 parada por control
+fin 02:36:04; 
+
+== 02:36:04 RES
+== PUSH_ERR
+== GEN
+     25 STATUS NO U=
+     11 STATUS NO si
+    130 STATUS NO so
+01:16:55	124962	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	159
+01:57:23	125040	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	93
+01:57:51	125035	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	121
+01:57:56	125042	STATUS NO U=16: cota inferior 15 fuera de alcance (max 10) valor_activa	126
+01:58:01	125037	STATUS NO sin cota superior: STATUS NO not_found_15.0s valor_activa	131
