@@ -1,0 +1,238 @@
+upstream 68e8e058d0 L-meta-123961 (#137075); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 575 s
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+reintenta a6-2015 ['valor_activa'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+vigia hasta 13:03:29
+01:23:33 nuevos 7071 6913 6331 7211 7197 6945 
+01:23:36 nuevos 6477 6359 6585 6953 6991 6325 
+01:23:39 nuevos 6371 6367 7183 7031 7155 7195 
+01:23:41 nuevos 6939 6513 7027 6437 6505 6837 
+01:23:44 nuevos 7213 6643 6759 6545 6423 6657 
+01:23:47 nuevos 6681 6731 6547 6767 6799 7059 
+01:23:49 nuevos 6821 7141 6875 7143 6593 6629 
+01:23:52 nuevos 7025 6911 6507 6823 6877 6719 
+01:23:55 nuevos 7157 6697 6511 7073 6947 6669 
+01:23:58 nuevos 7207 7247 7033 7291 7287 7067 
+01:24:02 nuevos 6849 7205 6601 7309 6979 6333 
+01:24:05 nuevos 6461 6861 6641 6765 7019 6319 
+01:24:08 nuevos 6449 6655 7279 6579 6683 7117 
+01:24:11 nuevos 7285 6295 7101 6297 6489 7115 
+01:24:14 nuevos 6365 7253 6771 6603 7293 7065 
+01:24:16 nuevos 7251 6987 6539 6475 7129 6993 
+01:24:19 nuevos 6327 6951 6421 6863 6409 6695 
+01:24:22 nuevos 6905 6809 6889 6725 7169 6773 
+01:24:25 nuevos 6463 7181 6551 6733 6587 7245 
+01:24:27 nuevos 7099 6435 6373 6727 7239 6591 
+01:24:30 nuevos 6907 6615 6835 7103 6399 6617 
+01:24:34 nuevos 6985 6553 124990 125013 125005 125024 
+01:24:37 nuevos 125030 125007 
+01:26:35 nuevos 125026 
+01:26:38 nuevos 124992 
+01:27:08 nuevos 124986 
+01:27:21 nuevos 124999 
+01:27:24 nuevos 125011 
+01:27:27 nuevos 124978 
+01:27:52 nuevos 125018 
+01:28:52 nuevos 124984 
+01:29:09 nuevos 124931 
+01:29:14 nuevos 124967 
+01:29:53 nuevos 124897 
+01:30:02 nuevos 124883 
+01:30:08 nuevos 124881 
+01:31:11 nuevos 124927 
+01:31:16 nuevos 124971 
+01:31:26 nuevos 124912 
+01:32:17 nuevos 124973 
+01:32:25 nuevos 124906 
+01:32:39 nuevos 124946 
+01:33:25 nuevos 124888 
+01:33:47 nuevos 124919 
+01:33:53 nuevos 124925 
+01:34:07 nuevos 124965 
+01:34:28 nuevos 124910 
+01:35:02 nuevos 25467 
+01:35:36 nuevos 25157 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+01:47:47 caliente: paquete af571fa90387 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+01:55:51 nuevos 125032 125047 125045 125039 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+marcas L-meta-25157 NO_APARECE_EN_LISTA 1251 | visto 01:35:36 | T busca 01:35:41 ; T compilado 01:36:03
+prs_rec cache 58 PR; refrescada hace 3519 s; cubre 6219 s
+selecciona: reparto por hash ya estaba
+02:34:16 caliente: paquete 2c8516048660 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:48:50 nuevos 125149 
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+marcas L-meta-25157 NO_APARECE_EN_LISTA 1251 | visto 01:35:36 | T busca 01:35:41 ; T compilado 01:36:03
+prs_rec cache 58 PR; refrescada hace 4676 s; cubre 7376 s
+selecciona: reparto por hash ya estaba
+02:53:33 caliente: paquete f9c970628ac7 valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6
+02:53:33 nuevos 6964 6778 6880 6778 6882 6894 
+02:53:42 nuevos 6648 6930 6842 6814 6494 
+02:53:46 nuevos 6896 7148 6786 6440 6840 6828 
+02:53:49 nuevos 7160 6802 
+02:54:58 nuevos 6958 
+02:55:39 nuevos 6970 
+02:55:49 nuevos 7174 6972 
+02:55:52 nuevos 6856 
+02:55:55 nuevos 6868 6816 
+02:55:58 nuevos 6918 
+02:56:04 nuevos 6964 
+02:56:19 nuevos 6966 
+02:56:22 nuevos 7162 
+02:56:34 nuevos 6924 
+02:56:37 nuevos 7174 
+02:56:40 nuevos 6800 
+02:56:43 nuevos 6932 
+02:56:46 nuevos 6926 
+02:56:49 nuevos 6792 
+03:00:04 parada por control
+fin 03:00:06;       1 NO_APARECE_EN_LISTA      17 PR_AJENO_ANTES_1       1 PR_AJENO_ANTES_15      13 PR_AJENO_ANTES_2       1 PR_AJENO_ANTES_4       1 PR_AJENO_TRAS_COMPILAR_2       1 SUBIDO 
+
+== 03:00:06 RES
+      1 NO_APARECE_EN_LISTA
+     17 PR_AJENO_ANTES_1
+      1 PR_AJENO_ANTES_15
+     13 PR_AJENO_ANTES_2
+      1 PR_AJENO_ANTES_4
+      1 PR_AJENO_TRAS_COMPILAR_2
+      1 SUBIDO
+L-lib-6802	PR_AJENO_ANTES_1	132
+L-lib-7148	PR_AJENO_TRAS_COMPILAR_2	151
+L-lib-6958	PR_AJENO_ANTES_2	82
+L-lib-6816	PR_AJENO_ANTES_2	34
+L-lib-6924	PR_AJENO_ANTES_1	2
+L-lib-6868	PR_AJENO_ANTES_2	44
+L-lib-6800	PR_AJENO_ANTES_2	2
+L-lib-6932	PR_AJENO_ANTES_2	1
+L-lib-6918	PR_AJENO_ANTES_1	50
+L-lib-6926	PR_AJENO_ANTES_2	2
+L-lib-6792	PR_AJENO_ANTES_2	1
+L-lib-6964	PR_AJENO_ANTES_1	65
+L-lib-6966	PR_AJENO_ANTES_1	53
+L-lib-7162	PR_AJENO_ANTES_1	52
+L-lib-7174	SUBIDO 02:57:28	51
+== PUSH_ERR
+== GEN
+     20 STATUS NO U=
+      1 STATUS NO no
+     15 STATUS NO si
+    128 STATUS NO so
+     36 STATUS OK id
+      1 STATUS OK po
+02:56:37	7174	STATUS OK id=L-lib-7174 n=6 mode=lb val=13 prims=26 bytes=4844 t=0.00s file=/pq/trabajo/gen/L_lib_7174.lean subcubo	0
+02:56:40	6800	STATUS OK id=L-lib-6800 n=6 mode=lb val=14 prims=27 bytes=4849 t=0.01s file=/pq/trabajo/gen/L_lib_6800.lean subcubo	0
+02:56:43	6932	STATUS OK id=L-lib-6932 n=6 mode=lb val=14 prims=29 bytes=4835 t=0.00s file=/pq/trabajo/gen/L_lib_6932.lean subcubo	0
+02:56:46	6926	STATUS OK id=L-lib-6926 n=6 mode=lb val=15 prims=30 bytes=4861 t=0.00s file=/pq/trabajo/gen/L_lib_6926.lean subcubo	0
+02:56:49	6792	STATUS OK id=L-lib-6792 n=6 mode=lb val=13 prims=30 bytes=4845 t=0.00s file=/pq/trabajo/gen/L_lib_6792.lean subcubo	0
