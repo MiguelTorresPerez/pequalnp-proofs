@@ -1,0 +1,96 @@
+upstream 8a84c385e1 Land 44 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1374 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba s3
+18:09:25 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 1.1 s
+18:09:26 selecciona: reservadas primero instalado
+18:09:26 selecciona: aviso de fila reservada perdida instalado
+18:09:26 selecciona: solo filas libres instalado
+18:09:26 selecciona: reservadas se rehacen instalado
+18:09:27 selecciona: aviso de ola instalado
+18:09:27 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+18:09:27 funde_avisos: arrancado 1850
+18:09:27 selecciona: carriles sin reserva instalado
+vigia hasta 05:49:24
+18:09:30 caliente: reparto 3/5
+18:09:31 nuevos 25157 
+18:47:57 nuevos 21883 21886 21837 21983 21885 21979 
+18:48:46 nuevos 21833 21839 21830 21843 
+18:52:08 nuevos 21987 22397 
+18:55:49 caliente: reparto 4/4
+18:57:04 parada por control
+fin 18:57:06;       3 PR_AJENO_ANTES_1       4 PR_AJENO_JUSTO_ANTES       6 PR_AJENO_TRAS_COMPILAR_1 
+
+== 18:57:06 RES
+      3 PR_AJENO_ANTES_1
+      4 PR_AJENO_JUSTO_ANTES
+      6 PR_AJENO_TRAS_COMPILAR_1
+L-meta-25157	PR_AJENO_ANTES_1	24
+L-lib-21979	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21886	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21983	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21883	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21837	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21885	PR_AJENO_TRAS_COMPILAR_1	36
+L-lib-21830	PR_AJENO_ANTES_1	2
+L-lib-21833	PR_AJENO_ANTES_1	2
+L-lib-21843	PR_AJENO_JUSTO_ANTES	61
+L-lib-21839	PR_AJENO_JUSTO_ANTES	62
+L-lib-21987	PR_AJENO_JUSTO_ANTES	27
+L-lib-22397	PR_AJENO_JUSTO_ANTES	27
+== PUSH_ERR
+== GEN
+     12 STATUS OK li
+      1 STATUS OK po
+18:48:46	21839	STATUS OK listacol L-lib-21839 bytes=827 /pq/trabajo/gen/L_lib_21839.lean listacol	0
+18:48:46	21830	STATUS OK listacol L-lib-21830 bytes=845 /pq/trabajo/gen/L_lib_21830.lean listacol	0
+18:48:46	21833	STATUS OK listacol L-lib-21833 bytes=827 /pq/trabajo/gen/L_lib_21833.lean listacol	0
+18:52:08	21987	STATUS OK listacol L-lib-21987 bytes=827 /pq/trabajo/gen/L_lib_21987.lean listacol	0
+18:52:08	22397	STATUS OK listacol L-lib-22397 bytes=1532 /pq/trabajo/gen/L_lib_22397.lean listacol	0
