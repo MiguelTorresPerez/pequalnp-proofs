@@ -1,0 +1,1155 @@
+upstream 8467877b31 L-lib-24477 (#193282); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1053 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+07:43:00 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+07:43:01 selecciona: reservadas primero instalado
+07:43:01 selecciona: aviso de fila reservada perdida instalado
+07:43:01 selecciona: solo filas libres instalado
+07:43:01 selecciona: reservadas se rehacen instalado
+07:43:01 selecciona: aviso de ola instalado
+07:43:01 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+07:43:01 funde_avisos: arrancado 1733
+07:43:01 selecciona: carriles sin reserva instalado
+vigia hasta 09:33:00
+07:43:06 caliente: reparto 1/4
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+07:43:12 caliente: paquete caf53a0281d1 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+07:43:12 nuevos 149704 149158 149028 148981 148825 148819 
+07:49:36 nuevos 150803 151030 150952 151238 151182 151161 
+07:50:18 nuevos 151128 
+07:50:44 nuevos 151175 
+07:51:01 nuevos 151196 150946 
+07:51:05 nuevos 151024 
+07:51:40 nuevos 151079 
+07:51:53 nuevos 150817 
+07:51:56 nuevos 150862 
+07:52:22 nuevos 151734 
+07:52:33 nuevos 151686 
+07:52:36 nuevos 151561 
+07:52:43 nuevos 151582 
+07:54:07 nuevos 151638 
+07:54:11 nuevos 151665 
+07:54:32 nuevos 151671 
+07:54:36 nuevos 151596 
+07:55:07 nuevos 152092 
+07:55:20 nuevos 151362 
+07:56:29 nuevos 151961 
+07:56:43 nuevos 151870 
+07:58:05 nuevos 152328 
+07:58:11 nuevos 152471 
+07:59:01 nuevos 152375 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+diag L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+diag L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+tiempos L-meta-151161 SUBIDO 07:50:39 61 | enunciado 07:49:36 gen 07:49:38 compilado 07:50:12 guard 07:50:12 push 07:50:35 fin 07:50:39 | T busca 07:49:39 ## T compilado 07:50:12 ## 'PEqualNP.Outside.L_meta_151161' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:50:13 ## toma: SI a los 4.6 s ## T antes_push 07:50:25 ## T push 07:50:35 ## pr_directo: http 422 Validation Failed [None] ## T pr_directo 07:50:36 ## ENCOLADO
+tiempos L-meta-151079 SUBIDO 07:54:16 154 | enunciado 07:51:40 gen 07:51:42 compilado 07:51:46 guard 07:51:46 push 07:52:05 fin 07:54:16 | T busca 07:51:42 ## T compilado 07:51:46 ## 'PEqualNP.Outside.L_meta_151079' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:51:47 ## base: reuso 8ae56ca739 ## toma: SI a los 2.8 s ## T antes_push 07:51:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7797bffc17f0385780402f12f00b8f232cb6a3bc -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+marcas L-meta-150862 PR_AJENO_JUSTO_ANTES 92 | visto 07:51:56 | T busca 07:51:57 ; T compilado 07:52:02 ; T comprobado 07:52:02 ; toma: NO tablero: la tiene ControlNet a los 2.4 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 07:53:28
+marcas L-meta-151686 PR_AJENO_JUSTO_ANTES 92 | visto 07:52:33 | T busca 07:52:36 ; T compilado 07:52:40 ; T comprobado 07:52:40 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:54:07
+marcas L-meta-151079 SUBIDO 07:54:16 154 | visto 07:51:40 | T busca 07:51:42 ; T compilado 07:51:46 ; T comprobado 07:51:47 ; toma: SI a los 2.8 s ; T antes_push 07:51:51 ; T empuja 07:52:07 ; T push 07:54:10 ; pr_directo: http 201 197389 ; T pr_directo 07:54:12
+marcas L-meta-151734 PR_AJENO_JUSTO_ANTES 129 | visto 07:52:22 | T busca 07:52:24 ; T compilado 07:52:29 ; T comprobado 07:52:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 07:54:33
+marcas L-meta-151638 PR_AJENO_JUSTO_ANTES 47 | visto 07:54:07 | T busca 07:54:09 ; T compilado 07:54:13 ; T comprobado 07:54:15 ; toma: sin respuesta en 40 s ; T antes_push 07:54:56
+marcas L-meta-151671 PR_AJENO_JUSTO_ANTES 48 | visto 07:54:32 | T busca 07:54:33 ; T compilado 07:54:38 ; T comprobado 07:54:38 ; toma: sin respuesta en 40 s ; T antes_push 07:55:20
+marcas L-meta-152092 PR_AJENO_JUSTO_ANTES 23 | visto 07:55:07 | T busca 07:55:08 ; T compilado 07:55:12 ; T comprobado 07:55:13 ; toma: sin latido del contenedor (48 s), no espero ; toma: sin latido del contenedor (56 s), no espero ; toma: sin latido del contenedor (64 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151596 PR_AJENO_JUSTO_ANTES 55 | visto 07:54:36 | T busca 07:54:37 ; T compilado 07:54:41 ; T comprobado 07:54:42 ; toma: sin respuesta en 40 s ; toma: sin latido del contenedor (57 s), no espero ; toma: sin latido del contenedor (65 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151665 PR_AJENO_JUSTO_ANTES 97 | visto 07:54:11 | T busca 07:54:15 ; T compilado 07:54:19 ; T comprobado 07:54:19 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO tablero: la tiene zhaoshitian a los 6.4 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:55:50
+marcas L-meta-151582 PUSH_FALLO 222 | visto 07:52:43 | T busca 07:52:46 ; T compilado 07:52:50 ; T comprobado 07:52:51 ; toma: sin respuesta en 40 s ; toma: SI a los 4.6 s ; T antes_push 07:53:38 ; T empuja 07:53:48
+marcas L-meta-151961 PR_AJENO_JUSTO_ANTES 68 | visto 07:56:29 | T busca 07:56:30 ; T compilado 07:56:34 ; T comprobado 07:56:34 ; toma: sin respuesta en 40 s ; toma: NO the desk could not answer (it restarted while answe ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:57:37
+marcas L-meta-151362 SUBIDO 07:57:57 156 | visto 07:55:20 | T compilado 07:55:26 ; T comprobado 07:55:26 ; toma: sin latido del contenedor (61 s), no espero ; toma: sin latido del contenedor (70 s), no espero ; toma: SI a los 3.7 s ; T antes_push 07:55:50 ; T empuja 07:56:01 ; T push 07:56:28 ; pr_directo: http 201 197675 ; T pr_directo 07:56:35
+marcas L-meta-151561 SUBIDO 07:58:09 331 | visto 07:52:36 | T busca 07:52:38 ; T compilado 07:52:42 ; T comprobado 07:52:43 ; toma: sin respuesta en 40 s ; toma: SI a los 6.0 s ; T antes_push 07:53:30 ; T empuja 07:53:39 ; T push 07:56:50 ; pr_directo: http 201 197710 ; T pr_directo 07:56:53
+marcas L-meta-152328 PR_AJENO_JUSTO_ANTES 39 | visto 07:58:05 | T busca 07:58:09 ; T compilado 07:58:13 ; T comprobado 07:58:13 ; toma: NO tablero: la tiene grayboywilliams a los 18.5 s ; toma: NO tablero: la tiene grayboywilliams a los 5.6 s ; toma: NO tablero: la tiene grayboywilliams a los 6.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:58:46
+prs_rec cache 4762 PR; refrescada hace 61 s; cubre 18061 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+fallo L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+fallo L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+fallo L-meta-149158 RETIRADO | RETIRADO
+fallo L-meta-149028 RETIRADO | RETIRADO
+fallo L-meta-149704 RETIRADO | RETIRADO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.9 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:00:18 caliente: paquete 25583aa16ccf valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:04:10 nuevos 153350 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+diag L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+diag L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+tiempos L-meta-151161 SUBIDO 07:50:39 61 | enunciado 07:49:36 gen 07:49:38 compilado 07:50:12 guard 07:50:12 push 07:50:35 fin 07:50:39 | T busca 07:49:39 ## T compilado 07:50:12 ## 'PEqualNP.Outside.L_meta_151161' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:50:13 ## toma: SI a los 4.6 s ## T antes_push 07:50:25 ## T push 07:50:35 ## pr_directo: http 422 Validation Failed [None] ## T pr_directo 07:50:36 ## ENCOLADO
+tiempos L-meta-151079 SUBIDO 07:54:16 154 | enunciado 07:51:40 gen 07:51:42 compilado 07:51:46 guard 07:51:46 push 07:52:05 fin 07:54:16 | T busca 07:51:42 ## T compilado 07:51:46 ## 'PEqualNP.Outside.L_meta_151079' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:51:47 ## base: reuso 8ae56ca739 ## toma: SI a los 2.8 s ## T antes_push 07:51:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7797bffc17f0385780402f12f00b8f232cb6a3bc -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+marcas L-meta-150862 PR_AJENO_JUSTO_ANTES 92 | visto 07:51:56 | T busca 07:51:57 ; T compilado 07:52:02 ; T comprobado 07:52:02 ; toma: NO tablero: la tiene ControlNet a los 2.4 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 07:53:28
+marcas L-meta-151686 PR_AJENO_JUSTO_ANTES 92 | visto 07:52:33 | T busca 07:52:36 ; T compilado 07:52:40 ; T comprobado 07:52:40 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:54:07
+marcas L-meta-151079 SUBIDO 07:54:16 154 | visto 07:51:40 | T busca 07:51:42 ; T compilado 07:51:46 ; T comprobado 07:51:47 ; toma: SI a los 2.8 s ; T antes_push 07:51:51 ; T empuja 07:52:07 ; T push 07:54:10 ; pr_directo: http 201 197389 ; T pr_directo 07:54:12
+marcas L-meta-151734 PR_AJENO_JUSTO_ANTES 129 | visto 07:52:22 | T busca 07:52:24 ; T compilado 07:52:29 ; T comprobado 07:52:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 07:54:33
+marcas L-meta-151638 PR_AJENO_JUSTO_ANTES 47 | visto 07:54:07 | T busca 07:54:09 ; T compilado 07:54:13 ; T comprobado 07:54:15 ; toma: sin respuesta en 40 s ; T antes_push 07:54:56
+marcas L-meta-151671 PR_AJENO_JUSTO_ANTES 48 | visto 07:54:32 | T busca 07:54:33 ; T compilado 07:54:38 ; T comprobado 07:54:38 ; toma: sin respuesta en 40 s ; T antes_push 07:55:20
+marcas L-meta-152092 PR_AJENO_JUSTO_ANTES 23 | visto 07:55:07 | T busca 07:55:08 ; T compilado 07:55:12 ; T comprobado 07:55:13 ; toma: sin latido del contenedor (48 s), no espero ; toma: sin latido del contenedor (56 s), no espero ; toma: sin latido del contenedor (64 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151596 PR_AJENO_JUSTO_ANTES 55 | visto 07:54:36 | T busca 07:54:37 ; T compilado 07:54:41 ; T comprobado 07:54:42 ; toma: sin respuesta en 40 s ; toma: sin latido del contenedor (57 s), no espero ; toma: sin latido del contenedor (65 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151665 PR_AJENO_JUSTO_ANTES 97 | visto 07:54:11 | T busca 07:54:15 ; T compilado 07:54:19 ; T comprobado 07:54:19 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO tablero: la tiene zhaoshitian a los 6.4 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:55:50
+marcas L-meta-151582 PUSH_FALLO 222 | visto 07:52:43 | T busca 07:52:46 ; T compilado 07:52:50 ; T comprobado 07:52:51 ; toma: sin respuesta en 40 s ; toma: SI a los 4.6 s ; T antes_push 07:53:38 ; T empuja 07:53:48
+marcas L-meta-151961 PR_AJENO_JUSTO_ANTES 68 | visto 07:56:29 | T busca 07:56:30 ; T compilado 07:56:34 ; T comprobado 07:56:34 ; toma: sin respuesta en 40 s ; toma: NO the desk could not answer (it restarted while answe ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:57:37
+marcas L-meta-151362 SUBIDO 07:57:57 156 | visto 07:55:20 | T compilado 07:55:26 ; T comprobado 07:55:26 ; toma: sin latido del contenedor (61 s), no espero ; toma: sin latido del contenedor (70 s), no espero ; toma: SI a los 3.7 s ; T antes_push 07:55:50 ; T empuja 07:56:01 ; T push 07:56:28 ; pr_directo: http 201 197675 ; T pr_directo 07:56:35
+marcas L-meta-151561 SUBIDO 07:58:09 331 | visto 07:52:36 | T busca 07:52:38 ; T compilado 07:52:42 ; T comprobado 07:52:43 ; toma: sin respuesta en 40 s ; toma: SI a los 6.0 s ; T antes_push 07:53:30 ; T empuja 07:53:39 ; T push 07:56:50 ; pr_directo: http 201 197710 ; T pr_directo 07:56:53
+marcas L-meta-152328 PR_AJENO_JUSTO_ANTES 39 | visto 07:58:05 | T busca 07:58:09 ; T compilado 07:58:13 ; T comprobado 07:58:13 ; toma: NO tablero: la tiene grayboywilliams a los 18.5 s ; toma: NO tablero: la tiene grayboywilliams a los 5.6 s ; toma: NO tablero: la tiene grayboywilliams a los 6.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:58:46
+prs_rec cache 5421 PR; refrescada hace 37 s; cubre 18037 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+fallo L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+fallo L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+fallo L-meta-149158 RETIRADO | RETIRADO
+fallo L-meta-149028 RETIRADO | RETIRADO
+fallo L-meta-149704 RETIRADO | RETIRADO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:05:09 caliente: paquete 234ea2280d1c valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+diag L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+diag L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+diag L-meta-152375 PUSH_FALLO | T antes_push 07:59:15 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       da26ce41c9e9244240597f25db12892ce954d2da -> L-meta-152375 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:59:24 ## PUSH_FALLO
+tiempos L-meta-151161 SUBIDO 07:50:39 61 | enunciado 07:49:36 gen 07:49:38 compilado 07:50:12 guard 07:50:12 push 07:50:35 fin 07:50:39 | T busca 07:49:39 ## T compilado 07:50:12 ## 'PEqualNP.Outside.L_meta_151161' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:50:13 ## toma: SI a los 4.6 s ## T antes_push 07:50:25 ## T push 07:50:35 ## pr_directo: http 422 Validation Failed [None] ## T pr_directo 07:50:36 ## ENCOLADO
+tiempos L-meta-151079 SUBIDO 07:54:16 154 | enunciado 07:51:40 gen 07:51:42 compilado 07:51:46 guard 07:51:46 push 07:52:05 fin 07:54:16 | T busca 07:51:42 ## T compilado 07:51:46 ## 'PEqualNP.Outside.L_meta_151079' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:51:47 ## base: reuso 8ae56ca739 ## toma: SI a los 2.8 s ## T antes_push 07:51:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7797bffc17f0385780402f12f00b8f232cb6a3bc -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+marcas L-meta-151686 PR_AJENO_JUSTO_ANTES 92 | visto 07:52:33 | T busca 07:52:36 ; T compilado 07:52:40 ; T comprobado 07:52:40 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:54:07
+marcas L-meta-151079 SUBIDO 07:54:16 154 | visto 07:51:40 | T busca 07:51:42 ; T compilado 07:51:46 ; T comprobado 07:51:47 ; toma: SI a los 2.8 s ; T antes_push 07:51:51 ; T empuja 07:52:07 ; T push 07:54:10 ; pr_directo: http 201 197389 ; T pr_directo 07:54:12
+marcas L-meta-151734 PR_AJENO_JUSTO_ANTES 129 | visto 07:52:22 | T busca 07:52:24 ; T compilado 07:52:29 ; T comprobado 07:52:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 07:54:33
+marcas L-meta-151638 PR_AJENO_JUSTO_ANTES 47 | visto 07:54:07 | T busca 07:54:09 ; T compilado 07:54:13 ; T comprobado 07:54:15 ; toma: sin respuesta en 40 s ; T antes_push 07:54:56
+marcas L-meta-151671 PR_AJENO_JUSTO_ANTES 48 | visto 07:54:32 | T busca 07:54:33 ; T compilado 07:54:38 ; T comprobado 07:54:38 ; toma: sin respuesta en 40 s ; T antes_push 07:55:20
+marcas L-meta-152092 PR_AJENO_JUSTO_ANTES 23 | visto 07:55:07 | T busca 07:55:08 ; T compilado 07:55:12 ; T comprobado 07:55:13 ; toma: sin latido del contenedor (48 s), no espero ; toma: sin latido del contenedor (56 s), no espero ; toma: sin latido del contenedor (64 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151596 PR_AJENO_JUSTO_ANTES 55 | visto 07:54:36 | T busca 07:54:37 ; T compilado 07:54:41 ; T comprobado 07:54:42 ; toma: sin respuesta en 40 s ; toma: sin latido del contenedor (57 s), no espero ; toma: sin latido del contenedor (65 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 07:55:31
+marcas L-meta-151665 PR_AJENO_JUSTO_ANTES 97 | visto 07:54:11 | T busca 07:54:15 ; T compilado 07:54:19 ; T comprobado 07:54:19 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO tablero: la tiene zhaoshitian a los 6.4 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:55:50
+marcas L-meta-151582 PUSH_FALLO 222 | visto 07:52:43 | T busca 07:52:46 ; T compilado 07:52:50 ; T comprobado 07:52:51 ; toma: sin respuesta en 40 s ; toma: SI a los 4.6 s ; T antes_push 07:53:38 ; T empuja 07:53:48
+marcas L-meta-151961 PR_AJENO_JUSTO_ANTES 68 | visto 07:56:29 | T busca 07:56:30 ; T compilado 07:56:34 ; T comprobado 07:56:34 ; toma: sin respuesta en 40 s ; toma: NO the desk could not answer (it restarted while answe ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 07:57:37
+marcas L-meta-151362 SUBIDO 07:57:57 156 | visto 07:55:20 | T compilado 07:55:26 ; T comprobado 07:55:26 ; toma: sin latido del contenedor (61 s), no espero ; toma: sin latido del contenedor (70 s), no espero ; toma: SI a los 3.7 s ; T antes_push 07:55:50 ; T empuja 07:56:01 ; T push 07:56:28 ; pr_directo: http 201 197675 ; T pr_directo 07:56:35
+marcas L-meta-151561 SUBIDO 07:58:09 331 | visto 07:52:36 | T busca 07:52:38 ; T compilado 07:52:42 ; T comprobado 07:52:43 ; toma: sin respuesta en 40 s ; toma: SI a los 6.0 s ; T antes_push 07:53:30 ; T empuja 07:53:39 ; T push 07:56:50 ; pr_directo: http 201 197710 ; T pr_directo 07:56:53
+marcas L-meta-152328 PR_AJENO_JUSTO_ANTES 39 | visto 07:58:05 | T busca 07:58:09 ; T compilado 07:58:13 ; T comprobado 07:58:13 ; toma: NO tablero: la tiene grayboywilliams a los 18.5 s ; toma: NO tablero: la tiene grayboywilliams a los 5.6 s ; toma: NO tablero: la tiene grayboywilliams a los 6.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 07:58:46
+marcas L-meta-152375 PUSH_FALLO 604 | visto 07:59:01 | T busca 07:59:03 ; T compilado 07:59:07 ; T comprobado 07:59:08 ; toma: SI a los 5.1 s ; T antes_push 07:59:15 ; T empuja 07:59:24
+prs_rec cache 5421 PR; refrescada hace 279 s; cubre 18279 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-152375 PUSH_FALLO | T antes_push 07:59:15 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       da26ce41c9e9244240597f25db12892ce954d2da -> L-meta-152375 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:59:24 ## PUSH_FALLO
+fallo L-meta-151582 PUSH_FALLO | T antes_push 07:53:38 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       24d7b777501a239d03377a13985c768547ba591a -> L-meta-151582 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:53:48 ## PUSH_FALLO
+fallo L-meta-151128 PUSH_FALLO | T antes_push 07:50:32 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ee3a37ddd5fdcb4ed8644584d0d203ff39a8e18c -> L-meta-151128 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:50:47 ## PUSH_FALLO
+fallo L-meta-151030 DIFF_RARO | 'PEqualNP.Outside.L_meta_151030' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 07:50:13 ## DIFF_RARO
+fallo L-meta-149158 RETIRADO | RETIRADO
+fallo L-meta-149028 RETIRADO | RETIRADO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 3.4 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:09:13 caliente: paquete b21477d688e9 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:09:13 nuevos 154321 154714 
+08:12:08 nuevos 154010 
+08:14:08 nuevos 154605 153809 152605 
+08:17:51 nuevos 154446 
+08:20:05 nuevos 154349 154410 154141 
+08:20:10 nuevos 154810 154804 
+08:20:13 nuevos 154796 
+08:21:22 nuevos 154782 154789 154794 
+08:22:07 nuevos 154806 154108 154155 154059 154368 
+08:22:10 nuevos 153932 154197 153998 154078 
+08:22:13 nuevos 154205 154101 154340 
+08:22:18 nuevos 154207 154117 154389 
+08:22:23 nuevos 154027 154176 154188 
+08:23:03 nuevos 153842 153752 152534 153276 
+08:23:07 nuevos 153695 153676 153423 152541 
+08:23:10 nuevos 153733 153089 
+08:23:13 nuevos 152459 
+08:23:17 nuevos 152908 
+08:23:20 nuevos 153185 
+08:23:25 nuevos 153636 153063 
+08:23:28 nuevos 153367 
+08:23:32 nuevos 153463 
+08:23:49 nuevos 155676 155591 
+08:23:52 nuevos 155572 155823 
+08:25:17 caliente: reparto 1/5
+08:25:18 nuevos 155791 155595 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-151870 PUSH_FALLO | T antes_push 07:56:57 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7bb6647de56ec99f8d9560c8592f97a0b972fa21 -> L-meta-151870 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 07:57:12 ## PUSH_FALLO
+diag L-meta-154010 PUSH_FALLO | T antes_push 08:12:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       372b76ce48974e2fe27ccc64c54eeae8056ade9c -> L-meta-154010 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:12:45 ## PUSH_FALLO
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+tiempos L-meta-151161 SUBIDO 07:50:39 61 | enunciado 07:49:36 gen 07:49:38 compilado 07:50:12 guard 07:50:12 push 07:50:35 fin 07:50:39 | T busca 07:49:39 ## T compilado 07:50:12 ## 'PEqualNP.Outside.L_meta_151161' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:50:13 ## toma: SI a los 4.6 s ## T antes_push 07:50:25 ## T push 07:50:35 ## pr_directo: http 422 Validation Failed [None] ## T pr_directo 07:50:36 ## ENCOLADO
+tiempos L-meta-151079 SUBIDO 07:54:16 154 | enunciado 07:51:40 gen 07:51:42 compilado 07:51:46 guard 07:51:46 push 07:52:05 fin 07:54:16 | T busca 07:51:42 ## T compilado 07:51:46 ## 'PEqualNP.Outside.L_meta_151079' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:51:47 ## base: reuso 8ae56ca739 ## toma: SI a los 2.8 s ## T antes_push 07:51:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7797bffc17f0385780402f12f00b8f232cb6a3bc -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+marcas L-meta-153089 PR_AJENO_ANTES_1 1 | visto 08:23:10 | busca: 1
+marcas L-meta-152459 PR_AJENO_ANTES_1 1 | visto 08:23:12 | busca: 1
+marcas L-meta-152908 PR_AJENO_ANTES_1 1 | visto 08:23:17 | busca: 1
+marcas L-meta-153733 PR_AJENO_JUSTO_ANTES 11 | visto 08:23:10 | T busca 08:23:10 ; T compilado 08:23:15 ; T comprobado 08:23:15 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 08:23:21
+marcas L-meta-153185 PR_AJENO_ANTES_1 0 | visto 08:23:20 | busca: 1
+marcas L-meta-153063 PR_AJENO_ANTES_1 0 | visto 08:23:25 | busca: 1
+marcas L-meta-153367 PR_AJENO_ANTES_1 1 | visto 08:23:28 | busca: 1
+marcas L-meta-153695 PR_AJENO_JUSTO_ANTES 40 | visto 08:23:06 | T busca 08:23:09 ; T compilado 08:23:13 ; T comprobado 08:23:13 ; toma: NO tablero: la tiene grayboywilliams a los 13.6 s ; toma: NO tablero: la tiene grayboywilliams a los 4.7 s ; toma: NO tablero: la tiene grayboywilliams a los 12.8 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 08:23:48
+marcas L-meta-153676 PR_AJENO_JUSTO_ANTES 41 | visto 08:23:06 | T busca 08:23:07 ; T compilado 08:23:11 ; T comprobado 08:23:13 ; toma: NO tablero: la tiene SecretMNC a los 15.9 s ; toma: NO tablero: la tiene SecretMNC a los 3.3 s ; toma: NO tablero: la tiene SecretMNC a los 13.7 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 08:23:48
+marcas L-meta-154446 PUSH_FALLO 359 | visto 08:17:51 | T busca 08:17:57 ; T compilado 08:18:01 ; T comprobado 08:18:02 ; toma: SI a los 3.8 s ; T antes_push 08:18:07 ; T empuja 08:18:23
+marcas L-meta-154806 SUBIDO 08:23:51 103 | visto 08:22:07 | T busca 08:22:08 ; T compilado 08:22:13 ; T comprobado 08:22:13 ; toma: SI a los 3.4 s ; T antes_push 08:22:19 ; T empuja 08:22:28 ; T push 08:23:39 ; pr_directo: http 201 200946 ; T pr_directo 08:23:42
+marcas L-meta-153463 PR_AJENO_JUSTO_ANTES 51 | visto 08:23:32 | T busca 08:23:35 ; T compilado 08:23:39 ; T comprobado 08:23:39 ; toma: NO tablero: la tiene grayboywilliams a los 0.6 s ; toma: sin respuesta en 40 s ; toma: NO tablero: la tiene grayboywilliams a los 2.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 08:24:25
+marcas L-meta-153636 PR_AJENO_JUSTO_ANTES 67 | visto 08:23:25 | T busca 08:23:25 ; T compilado 08:23:30 ; T comprobado 08:23:30 ; toma: NO tablero: la tiene grayboywilliams a los 1.0 s ; toma: NO tablero: la tiene grayboywilliams a los 17.7 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:24:32
+marcas L-meta-155591 SUBIDO 08:28:10 259 | visto 08:23:49 | T busca 08:23:51 ; T compilado 08:23:56 ; T comprobado 08:23:57 ; toma: sin respuesta en 40 s ; toma: SI a los 10.8 s ; T antes_push 08:24:51 ; T empuja 08:25:01 ; T push 08:27:04 ; pr_directo: http 201 201263 ; T pr_directo 08:27:10
+prs_rec cache 8056 PR; refrescada hace 8 s; cubre 18008 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+fallo L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 7.2 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:28:18 caliente: paquete 932e5b43da11 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:31:22 nuevos 156089 156333 
+08:32:16 nuevos 156189 
+08:32:19 nuevos 156389 
+08:32:24 nuevos 156037 156137 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-154010 PUSH_FALLO | T antes_push 08:12:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       372b76ce48974e2fe27ccc64c54eeae8056ade9c -> L-meta-154010 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:12:45 ## PUSH_FALLO
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+diag L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+tiempos L-meta-155572 SUBIDO 08:29:59 366 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:31 fin 08:29:59 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155572' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 11.4 s ## T antes_push 08:24:16 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5baa32309a0bdafc85ae60c8bcefd82ede2f2872 ->
+tiempos L-meta-155823 SUBIDO 08:32:14 501 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:17 fin 08:32:14 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155823' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 7.3 s ## T antes_push 08:24:09 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       95a0dfd4358b8d0cb90327e821bc5e076cc52c2f ->
+tiempos L-meta-155791 SUBIDO 08:32:19 419 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:41 fin 08:32:19 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155791' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 3.2 s ## T antes_push 08:25:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       acf2b087bef27b63105b6400ee16098cb41929b1 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155595 SUBIDO 08:32:24 424 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:48 fin 08:32:24 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155595' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 12.6 s ## T antes_push 08:25:40 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+marcas L-meta-153676 PR_AJENO_JUSTO_ANTES 41 | visto 08:23:06 | T busca 08:23:07 ; T compilado 08:23:11 ; T comprobado 08:23:13 ; toma: NO tablero: la tiene SecretMNC a los 15.9 s ; toma: NO tablero: la tiene SecretMNC a los 3.3 s ; toma: NO tablero: la tiene SecretMNC a los 13.7 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 08:23:48
+marcas L-meta-154446 PUSH_FALLO 359 | visto 08:17:51 | T busca 08:17:57 ; T compilado 08:18:01 ; T comprobado 08:18:02 ; toma: SI a los 3.8 s ; T antes_push 08:18:07 ; T empuja 08:18:23
+marcas L-meta-154806 SUBIDO 08:23:51 103 | visto 08:22:07 | T busca 08:22:08 ; T compilado 08:22:13 ; T comprobado 08:22:13 ; toma: SI a los 3.4 s ; T antes_push 08:22:19 ; T empuja 08:22:28 ; T push 08:23:39 ; pr_directo: http 201 200946 ; T pr_directo 08:23:42
+marcas L-meta-153463 PR_AJENO_JUSTO_ANTES 51 | visto 08:23:32 | T busca 08:23:35 ; T compilado 08:23:39 ; T comprobado 08:23:39 ; toma: NO tablero: la tiene grayboywilliams a los 0.6 s ; toma: sin respuesta en 40 s ; toma: NO tablero: la tiene grayboywilliams a los 2.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 08:24:25
+marcas L-meta-153636 PR_AJENO_JUSTO_ANTES 67 | visto 08:23:25 | T busca 08:23:25 ; T compilado 08:23:30 ; T comprobado 08:23:30 ; toma: NO tablero: la tiene grayboywilliams a los 1.0 s ; toma: NO tablero: la tiene grayboywilliams a los 17.7 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:24:32
+marcas L-meta-155591 SUBIDO 08:28:10 259 | visto 08:23:49 | T busca 08:23:51 ; T compilado 08:23:56 ; T comprobado 08:23:57 ; toma: sin respuesta en 40 s ; toma: SI a los 10.8 s ; T antes_push 08:24:51 ; T empuja 08:25:01 ; T push 08:27:04 ; pr_directo: http 201 201263 ; T pr_directo 08:27:10
+marcas L-meta-155572 SUBIDO 08:29:59 366 | visto 08:23:52 | T busca 08:23:53 ; T compilado 08:23:57 ; T comprobado 08:23:58 ; toma: NO the desk could not answer (it restarted while answe ; toma: SI a los 11.4 s ; T antes_push 08:24:16 ; T empuja 08:24:32 ; T push 08:28:03 ; pr_directo: http 201 201354 ; T pr_directo 08:28:13
+marcas L-meta-155823 SUBIDO 08:32:14 501 | visto 08:23:52 | T busca 08:23:53 ; T compilado 08:23:57 ; T comprobado 08:23:58 ; toma: NO the desk could not answer (it restarted while answe ; toma: SI a los 7.3 s ; T antes_push 08:24:09 ; T empuja 08:24:19 ; T push 08:28:44 ; pr_directo: http 201 201427 ; T pr_directo 08:28:48
+marcas L-meta-155791 SUBIDO 08:32:19 419 | visto 08:25:18 | T busca 08:25:21 ; T compilado 08:25:25 ; T comprobado 08:25:26 ; toma: SI a los 3.2 s ; T antes_push 08:25:31 ; T empuja 08:25:43 ; T push 08:29:06 ; pr_directo: http 429 Too many pull requests are being create ; T pr_directo 08:29:08
+marcas L-meta-156389 PR_AJENO_ANTES_1 0 | visto 08:32:19 | busca: 1
+marcas L-meta-155595 SUBIDO 08:32:24 424 | visto 08:25:18 | T busca 08:25:21 ; T compilado 08:25:25 ; T comprobado 08:25:26 ; toma: SI a los 12.6 s ; T antes_push 08:25:40 ; T empuja 08:25:50 ; T push 08:30:01 ; pr_directo: no (lista directa: 1); decide cola.yml
+marcas L-meta-156089 PR_AJENO_JUSTO_ANTES 133 | visto 08:31:22 | T busca 08:31:26 ; T compilado 08:31:30 ; T comprobado 08:31:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:33:36
+marcas L-meta-156333 PR_AJENO_JUSTO_ANTES 133 | visto 08:31:22 | T busca 08:31:26 ; T compilado 08:31:30 ; T comprobado 08:31:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:33:36
+marcas L-meta-155676 PUSH_FALLO 621 | visto 08:23:49 | T busca 08:23:50 ; T compilado 08:23:54 ; T comprobado 08:23:55 ; toma: sin respuesta en 40 s ; toma: SI a los 17.0 s ; T antes_push 08:24:55 ; T empuja 08:25:18
+prs_rec cache 8753 PR; refrescada hace 22 s; cubre 18022 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 5.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:34:22 caliente: paquete 3bd272d0048f valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:34:22 nuevos 155941 
+08:34:39 nuevos 157904 158087 
+08:37:05 nuevos 158339 158835 
+08:38:43 nuevos 158387 158464 158168 
+08:38:52 nuevos 158531 
+08:38:55 nuevos 158839 
+08:39:07 nuevos 158668 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+diag L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+diag L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+tiempos L-meta-155572 SUBIDO 08:29:59 366 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:31 fin 08:29:59 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155572' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 11.4 s ## T antes_push 08:24:16 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5baa32309a0bdafc85ae60c8bcefd82ede2f2872 ->
+tiempos L-meta-155823 SUBIDO 08:32:14 501 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:17 fin 08:32:14 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155823' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 7.3 s ## T antes_push 08:24:09 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       95a0dfd4358b8d0cb90327e821bc5e076cc52c2f ->
+tiempos L-meta-155791 SUBIDO 08:32:19 419 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:41 fin 08:32:19 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155791' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 3.2 s ## T antes_push 08:25:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       acf2b087bef27b63105b6400ee16098cb41929b1 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155595 SUBIDO 08:32:24 424 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:48 fin 08:32:24 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155595' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 12.6 s ## T antes_push 08:25:40 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+marcas L-meta-155791 SUBIDO 08:32:19 419 | visto 08:25:18 | T busca 08:25:21 ; T compilado 08:25:25 ; T comprobado 08:25:26 ; toma: SI a los 3.2 s ; T antes_push 08:25:31 ; T empuja 08:25:43 ; T push 08:29:06 ; pr_directo: http 429 Too many pull requests are being create ; T pr_directo 08:29:08
+marcas L-meta-156389 PR_AJENO_ANTES_1 0 | visto 08:32:19 | busca: 1
+marcas L-meta-155595 SUBIDO 08:32:24 424 | visto 08:25:18 | T busca 08:25:21 ; T compilado 08:25:25 ; T comprobado 08:25:26 ; toma: SI a los 12.6 s ; T antes_push 08:25:40 ; T empuja 08:25:50 ; T push 08:30:01 ; pr_directo: no (lista directa: 1); decide cola.yml
+marcas L-meta-156089 PR_AJENO_JUSTO_ANTES 133 | visto 08:31:22 | T busca 08:31:26 ; T compilado 08:31:30 ; T comprobado 08:31:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:33:36
+marcas L-meta-156333 PR_AJENO_JUSTO_ANTES 133 | visto 08:31:22 | T busca 08:31:26 ; T compilado 08:31:30 ; T comprobado 08:31:30 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:33:36
+marcas L-meta-155676 PUSH_FALLO 621 | visto 08:23:49 | T busca 08:23:50 ; T compilado 08:23:54 ; T comprobado 08:23:55 ; toma: sin respuesta en 40 s ; toma: SI a los 17.0 s ; T antes_push 08:24:55 ; T empuja 08:25:18
+marcas L-meta-156189 PR_AJENO_JUSTO_ANTES 128 | visto 08:32:16 | T busca 08:32:17 ; T compilado 08:32:21 ; T comprobado 08:32:22 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: TARDE a los 37.1 s ; toma: no subo (sin reserva de la mesa: TARDE a los 37.1 s) ; T antes_push 08:34:24
+marcas L-meta-156137 PR_AJENO_JUSTO_ANTES 131 | visto 08:32:24 | T busca 08:32:25 ; T compilado 08:32:30 ; T comprobado 08:32:31 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:34:36
+marcas L-meta-156037 PR_AJENO_JUSTO_ANTES 130 | visto 08:32:24 | T busca 08:32:26 ; T compilado 08:32:31 ; T comprobado 08:32:31 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:34:36
+marcas L-meta-158087 PR_AJENO_JUSTO_ANTES 131 | visto 08:34:39 | T busca 08:34:40 ; T compilado 08:34:44 ; T comprobado 08:34:45 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 08:36:51
+marcas L-meta-157904 PR_AJENO_JUSTO_ANTES 131 | visto 08:34:39 | T busca 08:34:40 ; T compilado 08:34:44 ; T comprobado 08:34:45 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:36:51
+marcas L-meta-158339 PR_AJENO_JUSTO_ANTES 102 | visto 08:37:05 | T busca 08:37:08 ; T compilado 08:37:12 ; T comprobado 08:37:13 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:38:49
+marcas L-meta-158835 PR_AJENO_JUSTO_ANTES 105 | visto 08:37:05 | T busca 08:37:08 ; T compilado 08:37:12 ; T comprobado 08:37:13 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:38:52
+marcas L-meta-155941 PUSH_FALLO 281 | visto 08:34:22 | T busca 08:34:24 ; T compilado 08:34:28 ; T comprobado 08:34:29 ; toma: sin respuesta en 40 s ; toma: SI a los 8.2 s ; T antes_push 08:35:20 ; T empuja 08:35:44
+prs_rec cache 9223 PR; refrescada hace 6 s; cubre 18006 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+fallo L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.4 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:39:28 caliente: paquete 22ca12d375d7 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:40:11 nuevos 158635 
+08:40:17 nuevos 158421 
+08:40:27 nuevos 158393 
+08:40:36 nuevos 158793 
+08:41:07 nuevos 158774 158529 
+08:41:10 nuevos 158370 
+08:42:08 nuevos 160377 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+diag L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+diag L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+tiempos L-meta-155572 SUBIDO 08:29:59 366 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:31 fin 08:29:59 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155572' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 11.4 s ## T antes_push 08:24:16 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5baa32309a0bdafc85ae60c8bcefd82ede2f2872 ->
+tiempos L-meta-155823 SUBIDO 08:32:14 501 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:17 fin 08:32:14 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155823' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 7.3 s ## T antes_push 08:24:09 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       95a0dfd4358b8d0cb90327e821bc5e076cc52c2f ->
+tiempos L-meta-155791 SUBIDO 08:32:19 419 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:41 fin 08:32:19 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155791' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 3.2 s ## T antes_push 08:25:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       acf2b087bef27b63105b6400ee16098cb41929b1 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155595 SUBIDO 08:32:24 424 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:48 fin 08:32:24 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155595' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 12.6 s ## T antes_push 08:25:40 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+marcas L-meta-156037 PR_AJENO_JUSTO_ANTES 130 | visto 08:32:24 | T busca 08:32:26 ; T compilado 08:32:31 ; T comprobado 08:32:31 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:34:36
+marcas L-meta-158087 PR_AJENO_JUSTO_ANTES 131 | visto 08:34:39 | T busca 08:34:40 ; T compilado 08:34:44 ; T comprobado 08:34:45 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 08:36:51
+marcas L-meta-157904 PR_AJENO_JUSTO_ANTES 131 | visto 08:34:39 | T busca 08:34:40 ; T compilado 08:34:44 ; T comprobado 08:34:45 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:36:51
+marcas L-meta-158339 PR_AJENO_JUSTO_ANTES 102 | visto 08:37:05 | T busca 08:37:08 ; T compilado 08:37:12 ; T comprobado 08:37:13 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:38:49
+marcas L-meta-158835 PR_AJENO_JUSTO_ANTES 105 | visto 08:37:05 | T busca 08:37:08 ; T compilado 08:37:12 ; T comprobado 08:37:13 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:38:52
+marcas L-meta-155941 PUSH_FALLO 281 | visto 08:34:22 | T busca 08:34:24 ; T compilado 08:34:28 ; T comprobado 08:34:29 ; toma: sin respuesta en 40 s ; toma: SI a los 8.2 s ; T antes_push 08:35:20 ; T empuja 08:35:44
+marcas L-meta-158668 PR_AJENO_JUSTO_ANTES 61 | visto 08:39:07 | T busca 08:39:09 ; T compilado 08:39:13 ; T comprobado 08:39:14 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:40:09
+marcas L-meta-158387 PR_AJENO_JUSTO_ANTES 92 | visto 08:38:43 | T busca 08:38:44 ; T compilado 08:38:48 ; T comprobado 08:38:49 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:40:15
+marcas L-meta-158531 PR_AJENO_JUSTO_ANTES 93 | visto 08:38:52 | T busca 08:38:52 ; T compilado 08:38:57 ; T comprobado 08:38:58 ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:40:25
+marcas L-meta-158839 PR_AJENO_JUSTO_ANTES 97 | visto 08:38:55 | T busca 08:38:58 ; T compilado 08:39:02 ; T comprobado 08:39:03 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:40:34
+marcas L-meta-158464 PR_AJENO_JUSTO_ANTES 132 | visto 08:38:43 | T busca 08:38:44 ; T compilado 08:38:48 ; T comprobado 08:38:49 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:40:55
+marcas L-meta-158168 PR_AJENO_JUSTO_ANTES 132 | visto 08:38:43 | T busca 08:38:44 ; T compilado 08:38:48 ; T comprobado 08:38:49 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:40:55
+marcas L-meta-158635 PR_AJENO_JUSTO_ANTES 57 | visto 08:40:11 | T busca 08:40:14 ; T compilado 08:40:18 ; T comprobado 08:40:18 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:41:10
+marcas L-meta-158529 PR_AJENO_JUSTO_ANTES 58 | visto 08:41:07 | T busca 08:41:08 ; T compilado 08:41:12 ; T comprobado 08:41:13 ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:42:06
+prs_rec cache 9320 PR; refrescada hace 8 s; cubre 18008 s
+tok_app si, le quedan 2825 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+fallo L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.4 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:42:39 caliente: paquete 52e0b64b87ed valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:42:40 nuevos 160090 160473 
+08:43:07 nuevos 160077 
+08:43:11 nuevos 159602 159857 
+08:43:20 nuevos 160194 
+08:43:31 nuevos 160477 
+08:43:57 nuevos 160273 
+08:44:12 nuevos 159102 
+08:44:44 nuevos 159753 
+08:45:15 nuevos 158887 
+08:45:21 nuevos 160498 
+08:45:32 nuevos 160222 
+08:45:56 nuevos 160122 
+08:46:14 nuevos 158883 
+08:46:51 nuevos 161048 161011 
+08:46:59 nuevos 161819 
+08:47:32 nuevos 161311 
+08:47:44 nuevos 161715 
+08:47:53 nuevos 161044 
+08:47:59 nuevos 162005 161811 
+08:48:10 nuevos 160877 161644 
+08:48:24 nuevos 160990 161948 
+08:48:27 nuevos 161544 161409 
+08:48:37 nuevos 161250 
+08:48:40 nuevos 160867 
+08:48:52 nuevos 161858 161554 
+08:48:59 nuevos 161005 161809 
+08:49:06 nuevos 161909 161758 
+08:49:59 nuevos 161558 161854 161697 161821 
+08:50:30 nuevos 161670 160943 161193 161629 
+08:50:40 nuevos 161097 161978 
+08:51:06 nuevos 162650 
+08:51:35 nuevos 162154 
+08:51:58 nuevos 163136 
+08:52:07 nuevos 162209 
+08:52:12 nuevos 162858 162454 162754 
+08:52:18 nuevos 162654 162501 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+diag L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+diag L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+tiempos L-meta-155572 SUBIDO 08:29:59 366 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:31 fin 08:29:59 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155572' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 11.4 s ## T antes_push 08:24:16 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5baa32309a0bdafc85ae60c8bcefd82ede2f2872 ->
+tiempos L-meta-155823 SUBIDO 08:32:14 501 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:17 fin 08:32:14 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155823' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 7.3 s ## T antes_push 08:24:09 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       95a0dfd4358b8d0cb90327e821bc5e076cc52c2f ->
+tiempos L-meta-155791 SUBIDO 08:32:19 419 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:41 fin 08:32:19 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155791' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 3.2 s ## T antes_push 08:25:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       acf2b087bef27b63105b6400ee16098cb41929b1 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155595 SUBIDO 08:32:24 424 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:48 fin 08:32:24 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155595' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 12.6 s ## T antes_push 08:25:40 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+marcas L-meta-161697 PR_AJENO_JUSTO_ANTES 27 | visto 08:49:59 | T busca 08:50:00 ; T compilado 08:50:04 ; T comprobado 08:50:06 ; toma: sin latido del contenedor (57 s), no espero ; toma: sin latido del contenedor (65 s), no espero ; toma: sin latido del contenedor (75 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 08:50:27
+marcas L-meta-161821 PR_AJENO_JUSTO_ANTES 26 | visto 08:49:59 | T busca 08:50:02 ; T compilado 08:50:06 ; T comprobado 08:50:06 ; toma: sin latido del contenedor (57 s), no espero ; toma: sin latido del contenedor (66 s), no espero ; toma: sin latido del contenedor (75 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 08:50:27
+marcas L-meta-161909 PR_AJENO_JUSTO_ANTES 89 | visto 08:49:06 | T busca 08:49:09 ; T compilado 08:49:13 ; T comprobado 08:49:13 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin latido del contenedor (85 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 08:50:37
+marcas L-meta-161758 PR_AJENO_JUSTO_ANTES 90 | visto 08:49:06 | T busca 08:49:07 ; T compilado 08:49:11 ; T comprobado 08:49:12 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin latido del contenedor (86 s), no espero ; toma: no subo (sin reserva de la mesa: sin latido del conten ; T antes_push 08:50:37
+marcas L-meta-161978 PR_AJENO_JUSTO_ANTES 22 | visto 08:50:40 | T busca 08:50:41 ; T compilado 08:50:45 ; T comprobado 08:50:46 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:51:02
+marcas L-meta-160943 PR_AJENO_JUSTO_ANTES 64 | visto 08:50:30 | T busca 08:50:32 ; T compilado 08:50:36 ; T comprobado 08:50:37 ; toma: sin latido del contenedor (89 s), no espero ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:51:35
+marcas L-meta-162154 PR_AJENO_JUSTO_ANTES 21 | visto 08:51:35 | T busca 08:51:36 ; T compilado 08:51:40 ; T comprobado 08:51:41 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:51:57
+marcas L-meta-162650 PR_AJENO_JUSTO_ANTES 59 | visto 08:51:06 | T busca 08:51:07 ; T compilado 08:51:11 ; T comprobado 08:51:13 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:52:05
+marcas L-meta-161629 PR_AJENO_JUSTO_ANTES 100 | visto 08:50:30 | T busca 08:50:31 ; T compilado 08:50:35 ; T comprobado 08:50:37 ; toma: sin latido del contenedor (88 s), no espero ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:52:10
+marcas L-meta-161193 PR_AJENO_JUSTO_ANTES 100 | visto 08:50:30 | T busca 08:50:31 ; T compilado 08:50:36 ; T comprobado 08:50:37 ; toma: sin latido del contenedor (90 s), no espero ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:52:10
+marcas L-meta-161670 PR_AJENO_JUSTO_ANTES 100 | visto 08:50:30 | T busca 08:50:31 ; T compilado 08:50:36 ; T comprobado 08:50:37 ; toma: sin latido del contenedor (90 s), no espero ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 08:52:10
+marcas L-meta-161097 PR_AJENO_JUSTO_ANTES 93 | visto 08:50:40 | T busca 08:50:42 ; T compilado 08:50:46 ; T comprobado 08:50:47 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:52:15
+marcas L-meta-163136 PR_AJENO_JUSTO_ANTES 18 | visto 08:51:58 | T busca 08:51:59 ; T compilado 08:52:03 ; T comprobado 08:52:04 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:52:17
+marcas L-meta-162654 PR_AJENO_JUSTO_ANTES 21 | visto 08:52:18 | T busca 08:52:20 ; T compilado 08:52:24 ; T comprobado 08:52:24 ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: NO Not offered for a minute: the desk is reading a jus ; toma: no subo (sin reserva de la mesa: NO Not offered for a  ; T antes_push 08:52:40
+prs_rec cache 9472 PR; refrescada hace 4 s; cubre 18004 s
+tok_app si, le quedan 2219 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+fallo L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.4 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+08:52:46 caliente: paquete 86c4103680fd valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:52:46 nuevos 163067 162058 
+08:53:38 nuevos 162850 
+08:53:43 nuevos 162854 
+08:53:48 nuevos 162505 
+08:53:51 nuevos 163567 
+08:54:18 nuevos 162909 
+08:54:25 nuevos 162015 
+08:54:31 nuevos 163594 
+08:54:58 nuevos 163573 163390 
+08:55:18 nuevos 164131 
+08:55:21 nuevos 164531 
+08:55:26 nuevos 163867 
+08:55:51 nuevos 163988 
+08:57:16 nuevos 164539 164664 
+08:57:26 nuevos 164939 
+08:57:32 nuevos 164883 165302 
+08:57:41 nuevos 164439 
+08:57:44 nuevos 164483 163832 
+08:57:55 nuevos 164060 
+08:58:01 nuevos 164160 163932 
+08:58:09 nuevos 163836 
+08:58:12 nuevos 164487 164064 
+08:58:25 nuevos 164264 
+08:58:31 nuevos 164687 165306 
+08:59:19 nuevos 164787 164925 165312 
+09:00:04 nuevos 163998 
+09:00:45 nuevos 165453 166143 
+09:00:55 nuevos 165502 
+09:01:34 nuevos 164774 164574 
+09:02:17 nuevos 166053 
+09:02:55 nuevos 164878 
+09:03:00 nuevos 166153 164470 
+09:03:36 nuevos 164570 
+09:03:49 nuevos 164329 164597 
+09:03:52 nuevos 165316 
+09:04:35 nuevos 164770 
+09:04:39 nuevos 164670 
+09:04:59 nuevos 164029 
+09:05:09 nuevos 164121 
+09:05:52 nuevos 166102 164829 
+09:06:03 nuevos 164425 164725 
+09:06:39 nuevos 164993 
+09:06:42 nuevos 164078 
+09:06:45 nuevos 165443 
+09:08:06 nuevos 166006 165132 
+09:08:18 nuevos 166073 
+09:08:56 nuevos 165867 165188 
+09:09:01 nuevos 165863 
+09:09:40 nuevos 165236 
+09:10:20 nuevos 163906 
+09:10:30 nuevos 165284 
+09:10:33 nuevos 165836 165680 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-154321 PUSH_FALLO | T antes_push 08:10:04 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       61709657aefeb355d680cc11bdb4917c96c79761 -> L-meta-154321 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:10:13 ## PUSH_FALLO
+diag L-meta-153350 PUSH_FALLO | T antes_push 08:04:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       7de7bde8ea32f65278a165da827ae5c4594f1633 -> L-meta-153350 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:04:46 ## PUSH_FALLO
+diag L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+diag L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+diag L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+diag L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+diag L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+tiempos L-meta-151362 SUBIDO 07:57:57 156 | enunciado 07:55:20 gen 07:55:21 compilado 07:55:26 guard 07:55:26 push 07:55:59 fin 07:57:57 | T busca 07:55:22 ## T compilado 07:55:26 ## 'PEqualNP.Outside.L_meta_151362' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:55:26 ## base: reuso 8ae56ca739 ## toma: sin latido del contenedor (61 s), no espero ## toma: sin latido del contenedor (70 s), no espero ## toma: SI a los 3.7 s ## T antes_push 07:55:50 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+tiempos L-meta-151561 SUBIDO 07:58:09 331 | enunciado 07:52:36 gen 07:52:38 compilado 07:52:42 guard 07:52:42 push 07:53:37 fin 07:58:09 | T busca 07:52:38 ## T compilado 07:52:42 ## 'PEqualNP.Outside.L_meta_151561' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 07:52:43 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 6.0 s ## T antes_push 07:53:30 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       ec8dd1f3b03bd0e1522488a76fd91b555510e5f2 ->
+tiempos L-meta-154806 SUBIDO 08:23:51 103 | enunciado 08:22:07 gen 08:22:08 compilado 08:22:13 guard 08:22:13 push 08:22:26 fin 08:23:51 | T busca 08:22:08 ## T compilado 08:22:13 ## 'PEqualNP.Outside.L_meta_154806' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:22:13 ## base: reuso 8ae56ca739 ## toma: SI a los 3.4 s ## T antes_push 08:22:19 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a2808b4fc3bc71d46e61962336467385f1126268 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155591 SUBIDO 08:28:10 259 | enunciado 08:23:49 gen 08:23:51 compilado 08:23:56 guard 08:23:56 push 08:24:59 fin 08:28:10 | T busca 08:23:51 ## T compilado 08:23:56 ## 'PEqualNP.Outside.L_meta_155591' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:57 ## base: reuso 8ae56ca739 ## toma: sin respuesta en 40 s ## toma: SI a los 10.8 s ## T antes_push 08:24:51 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       3959b7a3b8f95f736e7ec48e1b4ad1241ce7a7f4 ->
+tiempos L-meta-155572 SUBIDO 08:29:59 366 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:31 fin 08:29:59 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155572' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 11.4 s ## T antes_push 08:24:16 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5baa32309a0bdafc85ae60c8bcefd82ede2f2872 ->
+tiempos L-meta-155823 SUBIDO 08:32:14 501 | enunciado 08:23:52 gen 08:23:53 compilado 08:23:57 guard 08:23:57 push 08:24:17 fin 08:32:14 | T busca 08:23:53 ## T compilado 08:23:57 ## 'PEqualNP.Outside.L_meta_155823' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:23:58 ## base: reuso 8ae56ca739 ## toma: NO the desk could not answer (it restarted while answering). Ask ## toma: SI a los 7.3 s ## T antes_push 08:24:09 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       95a0dfd4358b8d0cb90327e821bc5e076cc52c2f ->
+tiempos L-meta-155791 SUBIDO 08:32:19 419 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:41 fin 08:32:19 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155791' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 3.2 s ## T antes_push 08:25:31 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       acf2b087bef27b63105b6400ee16098cb41929b1 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+tiempos L-meta-155595 SUBIDO 08:32:24 424 | enunciado 08:25:18 gen 08:25:20 compilado 08:25:25 guard 08:25:26 push 08:25:48 fin 08:32:24 | T busca 08:25:21 ## T compilado 08:25:25 ## 'PEqualNP.Outside.L_meta_155595' depends on axioms: [propext, Classica ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': Tr ## formato [True, True, True, True, True, True, True, True, True, True, T ## REGLAS_MESA OK ## T comprobado 08:25:26 ## base: reuso 8ae56ca739 ## toma: SI a los 12.6 s ## T antes_push 08:25:40 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> ## error: failed to push some refs to 'https://github.com/MiguelTorresPer
+marcas L-meta-164725 PR_AJENO_JUSTO_ANTES 32 | visto 09:06:03 | T busca 09:06:05 ; T compilado 09:06:09 ; T comprobado 09:06:10 ; toma: NO sin respuesta a los 8.2 s ; toma: NO the desk could not answer (it restarted while answe ; toma: NO the desk could not answer (it restarted while answe ; toma: no subo (sin reserva de la mesa: NO the desk could not ; T antes_push 09:06:36
+marcas L-meta-164029 PR_AJENO_JUSTO_ANTES 98 | visto 09:04:59 | T busca 09:05:01 ; T compilado 09:05:06 ; T comprobado 09:05:08 ; toma: NO sin respuesta a los 7.3 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:06:39
+marcas L-meta-164121 PR_AJENO_JUSTO_ANTES 94 | visto 09:05:09 | T busca 09:05:10 ; T compilado 09:05:14 ; T comprobado 09:05:16 ; toma: NO the desk could not answer (it restarted while answe ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:06:44
+marcas L-meta-166102 PR_AJENO_JUSTO_ANTES 133 | visto 09:05:51 | T busca 09:05:53 ; T compilado 09:05:57 ; T comprobado 09:05:58 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:05
+marcas L-meta-164829 PR_AJENO_JUSTO_ANTES 133 | visto 09:05:51 | T busca 09:05:53 ; T compilado 09:05:57 ; T comprobado 09:05:58 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:05
+marcas L-meta-164425 PR_AJENO_JUSTO_ANTES 131 | visto 09:06:03 | T busca 09:06:06 ; T compilado 09:06:10 ; T comprobado 09:06:12 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:17
+marcas L-meta-164993 PR_AJENO_JUSTO_ANTES 133 | visto 09:06:39 | T busca 09:06:42 ; T compilado 09:06:46 ; T comprobado 09:06:47 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:53
+marcas L-meta-164078 PR_AJENO_JUSTO_ANTES 130 | visto 09:06:42 | T busca 09:06:44 ; T compilado 09:06:49 ; T comprobado 09:06:49 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:54
+marcas L-meta-165443 PR_AJENO_JUSTO_ANTES 133 | visto 09:06:45 | T busca 09:06:46 ; T compilado 09:06:50 ; T comprobado 09:06:52 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:08:59
+marcas L-meta-165132 PR_AJENO_JUSTO_ANTES 90 | visto 09:08:06 | T busca 09:08:07 ; T compilado 09:08:11 ; T comprobado 09:08:12 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO the desk could not answer (it restarted while answe ; toma: no subo (sin reserva de la mesa: NO the desk could not ; T antes_push 09:09:37
+marcas L-meta-166006 PR_AJENO_JUSTO_ANTES 131 | visto 09:08:06 | T busca 09:08:07 ; T compilado 09:08:11 ; T comprobado 09:08:12 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:10:18
+marcas L-meta-165867 PR_AJENO_JUSTO_ANTES 91 | visto 09:08:56 | T busca 09:08:57 ; T compilado 09:09:01 ; T comprobado 09:09:02 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 09:10:27
+marcas L-meta-165863 PR_AJENO_JUSTO_ANTES 91 | visto 09:09:01 | T busca 09:09:02 ; T compilado 09:09:06 ; T comprobado 09:09:08 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 09:10:32
+marcas L-meta-166073 PR_AJENO_JUSTO_ANTES 132 | visto 09:08:18 | T busca 09:08:21 ; T compilado 09:08:25 ; T comprobado 09:08:27 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: no subo (sin reserva de la mesa: sin respuesta en 40 s ; T antes_push 09:10:32
+prs_rec cache 9930 PR; refrescada hace 24 s; cubre 18024 s
+tok_app si, le quedan 1117 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-155941 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:35:44 ## PUSH_FALLO
+fallo L-meta-155676 PUSH_FALLO | error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       48a4e3bc6e63328f300dd4cfe642caf8dd7a94bc -> L-meta-155676 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:25:18 ## PUSH_FALLO
+fallo L-meta-154446 PUSH_FALLO | T antes_push 08:18:07 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       297f56e2c8653334f036bcb7bf99a203449b2884 -> L-meta-154446 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:18:23 ## PUSH_FALLO
+fallo L-meta-153809 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       a9816017b7c440bbc7a24d184a0fef0ae24eb502 -> L-meta-153809 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+fallo L-meta-154605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       cbfc6c10533990cda226d82af01a53a673cdc43d -> L-meta-154605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:45 ## PUSH_FALLO
+fallo L-meta-152605 PUSH_FALLO | T antes_push 08:14:29 ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       0db34d175d4d57c423046295712e6a6e8d1c0781 -> L-meta-152605 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## empuja: bundle en el bucket, espero la rama ## T empuja 08:14:44 ## PUSH_FALLO
+toma: envoltorio ya estaba
+toma prueba: sin respuesta en 12 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1733
+selecciona: carriles sin reserva ya estaba
+09:11:18 caliente: paquete 3099927bef00 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+09:11:18 nuevos 165667 
+09:11:54 nuevos 164854 
+09:12:34 nuevos 166163 
+09:12:37 nuevos 166150 
+09:12:40 nuevos 166142 
+09:12:43 nuevos 166132 166126 
+09:12:48 nuevos 166123 166114 166103 166101 
+09:12:51 nuevos 166087 166079 166078 166074 
+09:12:54 nuevos 166072 166064 166061 166059 
+09:12:57 nuevos 166039 166014 166011 166009 
+09:13:01 nuevos 166001 165999 165998 165997 
+09:13:07 nuevos 165993 165972 165951 165942 
+09:13:11 nuevos 165941 165937 165932 165924 
+09:13:14 nuevos 165920 165914 165911 165908 
+09:13:18 nuevos 165907 165879 165869 165866 
+09:13:20 nuevos 165859 165852 165844 165830 
+09:13:24 nuevos 165813 165808 165807 165803 
+09:13:28 nuevos 165795 165793 165787 165782 
+09:13:31 nuevos 165775 165772 165764 165756 165746 
+09:13:34 nuevos 165733 165731 165730 165725 165723 165707 
+09:13:37 nuevos 165704 165698 165689 165676 165673 165671 
+09:13:40 nuevos 165669 165668 165661 165655 165652 165650 
+09:13:43 nuevos 165384 165567 164809 164658 164501 165563 
+09:14:39 nuevos 164205 
+09:14:55 nuevos 164850 
+09:15:26 nuevos 165394 164844 
+09:16:03 nuevos 164515 164919 
+09:16:26 nuevos 990755 
+09:17:08 nuevos 991139 
+09:17:11 nuevos 991098 991085 
+09:17:36 nuevos 991052 
+09:17:42 nuevos 991035 991019 
+09:17:49 nuevos 991007 
+09:18:02 nuevos 990975 990937 990915 990901 
+09:18:09 nuevos 990889 
+09:18:13 nuevos 990858 
+09:18:19 nuevos 990835 990811 990798 
+09:18:40 nuevos 990742 
+09:18:49 nuevos 990724 990693 990660 
+09:19:09 nuevos 990629 990600 
+
+== 09:19:10 RES
+      1 DIFF_RARO
+     34 PR_AJENO_ANTES_1
+    194 PR_AJENO_JUSTO_ANTES
+     14 PUSH_FALLO
+     82 RETIRADO
+     16 SIMULACRO_OK
+     10 SUBIDO
+L-meta-991007	SIMULACRO_OK	7
+L-meta-991052	SIMULACRO_OK	24
+L-meta-991035	SIMULACRO_OK	18
+L-meta-991019	SIMULACRO_OK	16
+L-meta-990901	SIMULACRO_OK	6
+L-meta-990975	SIMULACRO_OK	7
+L-meta-990937	SIMULACRO_OK	11
+L-meta-164515	PR_AJENO_JUSTO_ANTES	131
+L-meta-164919	PR_AJENO_JUSTO_ANTES	131
+L-meta-990811	SIMULACRO_OK	14
+L-meta-990858	SIMULACRO_OK	34
+L-meta-990889	SIMULACRO_OK	38
+L-meta-990835	SIMULACRO_OK	30
+L-meta-990693	SIMULACRO_OK	17
+L-meta-990798	SIMULACRO_OK	38
+== PUSH_ERR
+08:25:48 L-meta-155595 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       32914850767cc7a407649335b90ad2ea2b61dc13 -> L-meta-155595 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+08:35:31 L-meta-155941 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+08:35:42 L-meta-155941 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       5cef870d8ece1291711454f19195f4f09449a6f7 -> L-meta-155941 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      1 STATUS NO un
+      1 STATUS OK 99
+      1 STATUS OK L_
+      1 STATUS OK M=
+      9 STATUS OK V=
+      1 STATUS OK id
+      1 STATUS OK m=
+      1 STATUS OK mi
+      1 STATUS OK mo
+      2 STATUS OK n=
+      1 STATUS OK pr
+      1 STATUS OK su
+    336 STATUS OK te
+      1 STATUS OK un
+09:18:49	990693	STATUS OK V=7 mono8	0
+09:18:50	990724	STATUS OK V=8 mono9	1
+09:18:59	990660	STATUS OK V=11 mono7nn	10
+09:19:09	990600	STATUS OK mis8lb2 L-meta-990600 N=3 mis=10 modo=pig bytes=10562 /pq/trabajo/gen/L_meta_990600.lean mis8b2	0
+09:19:09	990629	STATUS OK L_meta_990629 POS S=3<=3 bytes=9063 mis_andcount	0
