@@ -1,0 +1,406 @@
+upstream 89f016f7aa L-meta-123973 (#192228); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1015 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+05:26:33 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+05:26:33 selecciona: reservadas primero instalado
+05:26:33 selecciona: aviso de fila reservada perdida instalado
+05:26:33 selecciona: solo filas libres instalado
+05:26:33 selecciona: reservadas se rehacen instalado
+05:26:33 selecciona: aviso de ola instalado
+05:26:34 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+05:26:34 funde_avisos: arrancado 12006
+05:26:34 selecciona: carriles sin reserva instalado
+vigia hasta 07:16:32
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12006
+selecciona: carriles sin reserva ya estaba
+05:26:42 caliente: paquete 3f2dd80b3228 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:28:38 nuevos 148211 148219 148201 148258 148221 148178 
+05:29:17 nuevos 148231 
+05:29:20 nuevos 148260 
+05:29:26 nuevos 148261 
+05:29:29 nuevos 148196 
+05:29:38 nuevos 148204 
+05:29:42 nuevos 148218 
+05:29:45 nuevos 148245 
+05:29:48 nuevos 148247 
+05:29:51 nuevos 148212 
+05:29:53 nuevos 148216 
+05:30:02 nuevos 148180 148198 148194 148177 
+05:30:05 nuevos 148203 
+05:34:36 nuevos 993660 
+05:34:47 nuevos 994031 994014 993986 993949 993932 993905 
+05:35:02 nuevos 994437 
+05:35:14 nuevos 994525 
+05:35:17 nuevos 994484 
+05:35:20 nuevos 994461 
+05:35:37 nuevos 994420 
+05:35:47 nuevos 994386 
+05:35:53 nuevos 994366 
+05:35:59 nuevos 994337 
+05:36:02 nuevos 994286 994235 
+05:36:06 nuevos 994204 994176 994161 
+05:36:09 nuevos 994138 
+05:36:16 nuevos 994102 
+05:36:20 nuevos 994059 
+05:36:35 nuevos 993879 
+05:36:46 nuevos 993862 993842 993810 
+05:36:49 nuevos 993792 993754 
+05:36:58 nuevos 993739 993723 
+05:37:01 nuevos 993709 
+05:37:05 nuevos 993685 
+05:41:49 nuevos 148301 148331 148268 148269 148330 148286 
+05:42:44 nuevos 148279 148320 
+05:42:49 nuevos 148349 
+05:43:08 nuevos 148267 
+05:43:11 nuevos 148336 
+05:43:15 nuevos 148298 148326 
+05:43:18 nuevos 148273 148272 
+05:43:23 nuevos 148362 148285 148289 
+05:43:26 nuevos 148313 148307 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-148178 DIFF_RARO | 'PEqualNP.Outside.L_meta_148178' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 05:29:15 ## DIFF_RARO
+diag L-meta-148216 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+marcas L-meta-148349 PR_AJENO_JUSTO_ANTES 18 | visto 05:42:49 | T busca 05:42:50 ; T compilado 05:42:54 ; T comprobado 05:42:55 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:07
+marcas L-meta-148267 PR_AJENO_ANTES_1 1 | visto 05:43:08 | busca: 1
+marcas L-meta-148336 PR_AJENO_ANTES_1 0 | visto 05:43:11 | busca: 1
+marcas L-meta-148279 PR_AJENO_JUSTO_ANTES 28 | visto 05:42:44 | T busca 05:42:45 ; T compilado 05:42:49 ; T comprobado 05:42:50 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:13
+marcas L-meta-148298 PR_AJENO_ANTES_1 1 | visto 05:43:15 | busca: 1
+marcas L-meta-148326 PR_AJENO_ANTES_1 0 | visto 05:43:15 | busca: 1
+marcas L-meta-148330 PR_AJENO_JUSTO_ANTES 93 | visto 05:41:49 | T busca 05:41:51 ; T compilado 05:41:56 ; T comprobado 05:41:57 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 05:43:22
+marcas L-meta-148273 PR_AJENO_TRAS_COMPILAR_1 5 | visto 05:43:18 | T busca 05:43:18 ; T compilado 05:43:23 ; busca2: 1
+marcas L-meta-148272 PR_AJENO_TRAS_COMPILAR_1 5 | visto 05:43:18 | T busca 05:43:18 ; T compilado 05:43:23 ; busca2: 1
+marcas L-meta-148362 PR_AJENO_ANTES_1 0 | visto 05:43:23 | busca: 1
+marcas L-meta-148285 PR_AJENO_ANTES_1 0 | visto 05:43:23 | busca: 1
+marcas L-meta-148307 PR_AJENO_ANTES_1 1 | visto 05:43:26 | busca: 1
+marcas L-meta-148313 PR_AJENO_ANTES_1 1 | visto 05:43:26 | busca: 1
+marcas L-meta-148289 PR_AJENO_JUSTO_ANTES 10 | visto 05:43:23 | T busca 05:43:25 ; T compilado 05:43:30 ; T comprobado 05:43:31 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:35
+prs_rec cache 1751 PR; refrescada hace 22 s; cubre 18022 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-148216 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-148178 DIFF_RARO | 'PEqualNP.Outside.L_meta_148178' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 05:29:15 ## DIFF_RARO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12006
+selecciona: carriles sin reserva ya estaba
+05:43:53 caliente: paquete 82151f34efe3 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-148178 DIFF_RARO | 'PEqualNP.Outside.L_meta_148178' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 05:29:15 ## DIFF_RARO
+diag L-meta-148216 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout;  ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+marcas L-meta-148349 PR_AJENO_JUSTO_ANTES 18 | visto 05:42:49 | T busca 05:42:50 ; T compilado 05:42:54 ; T comprobado 05:42:55 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:07
+marcas L-meta-148267 PR_AJENO_ANTES_1 1 | visto 05:43:08 | busca: 1
+marcas L-meta-148336 PR_AJENO_ANTES_1 0 | visto 05:43:11 | busca: 1
+marcas L-meta-148279 PR_AJENO_JUSTO_ANTES 28 | visto 05:42:44 | T busca 05:42:45 ; T compilado 05:42:49 ; T comprobado 05:42:50 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:13
+marcas L-meta-148298 PR_AJENO_ANTES_1 1 | visto 05:43:15 | busca: 1
+marcas L-meta-148326 PR_AJENO_ANTES_1 0 | visto 05:43:15 | busca: 1
+marcas L-meta-148330 PR_AJENO_JUSTO_ANTES 93 | visto 05:41:49 | T busca 05:41:51 ; T compilado 05:41:56 ; T comprobado 05:41:57 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; T antes_push 05:43:22
+marcas L-meta-148273 PR_AJENO_TRAS_COMPILAR_1 5 | visto 05:43:18 | T busca 05:43:18 ; T compilado 05:43:23 ; busca2: 1
+marcas L-meta-148272 PR_AJENO_TRAS_COMPILAR_1 5 | visto 05:43:18 | T busca 05:43:18 ; T compilado 05:43:23 ; busca2: 1
+marcas L-meta-148362 PR_AJENO_ANTES_1 0 | visto 05:43:23 | busca: 1
+marcas L-meta-148285 PR_AJENO_ANTES_1 0 | visto 05:43:23 | busca: 1
+marcas L-meta-148307 PR_AJENO_ANTES_1 1 | visto 05:43:26 | busca: 1
+marcas L-meta-148313 PR_AJENO_ANTES_1 1 | visto 05:43:26 | busca: 1
+marcas L-meta-148289 PR_AJENO_JUSTO_ANTES 10 | visto 05:43:23 | T busca 05:43:25 ; T compilado 05:43:30 ; T comprobado 05:43:31 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:35
+prs_rec cache 1751 PR; refrescada hace 145 s; cubre 18145 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+fallo L-meta-148216 PUSH_FALLO | To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## To https://github.com/MiguelTorresPerez/pequalnp-proofs.git ##  ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to ## error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git' ## PUSH_FALLO
+fallo L-meta-148178 DIFF_RARO | 'PEqualNP.Outside.L_meta_148178' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 05:29:15 ## DIFF_RARO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12006
+selecciona: carriles sin reserva ya estaba
+05:45:57 caliente: paquete 0dd748273514 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:48:18 nuevos 994721 994702 994680 994656 994644 994617 
+05:48:21 nuevos 994600 
+05:48:29 nuevos 994980 994955 994936 
+05:48:32 nuevos 994924 
+05:48:42 nuevos 994892 
+05:48:48 nuevos 994878 
+05:49:03 nuevos 994851 994844 
+05:49:06 nuevos 994814 
+05:49:12 nuevos 994792 
+05:49:23 nuevos 994767 994741 
+05:49:26 nuevos 994560 
+05:49:29 nuevos 994546 
+05:49:32 nuevos 990418 
+05:49:37 nuevos 990397 990378 
+05:49:39 nuevos 990339 
+05:49:45 nuevos 990311 
+05:50:06 nuevos 990276 
+05:50:14 nuevos 990262 
+05:50:17 nuevos 990236 990205 
+05:50:23 nuevos 990169 
+05:50:26 nuevos 990149 990114 
+05:58:07 caliente: reparto 1/4
+05:58:08 nuevos 994943 994901 994890 994873 994846 994831 
+05:58:20 nuevos 994819 
+05:58:35 nuevos 994804 
+05:58:41 nuevos 994768 
+05:58:44 nuevos 994687 
+05:58:49 nuevos 994666 
+05:58:52 nuevos 994658 
+05:58:55 nuevos 994651 
+05:59:03 nuevos 994618 
+05:59:12 nuevos 994611 
+05:59:15 nuevos 994607 
+05:59:20 nuevos 994597 994588 
+05:59:22 nuevos 994557 994555 994541 
+05:59:25 nuevos 990420 
+05:59:29 nuevos 990393 990387 
+05:59:34 nuevos 990372 
+05:59:37 nuevos 990351 
+05:59:41 nuevos 990186 
+05:59:44 nuevos 990152 
+
+== 06:17:21 RES
+      1 DIFF_RARO
+     19 PR_AJENO_ANTES_1
+     17 PR_AJENO_JUSTO_ANTES
+      3 PR_AJENO_TRAS_COMPILAR_1
+      1 PUSH_FALLO
+     89 SIMULACRO_OK
+L-meta-994901	SIMULACRO_OK	68
+L-meta-994890	SIMULACRO_OK	69
+L-meta-994607	SIMULACRO_OK	5
+L-meta-994819	SIMULACRO_OK	51
+L-meta-994597	SIMULACRO_OK	5
+L-meta-994588	SIMULACRO_OK	12
+L-meta-994557	SIMULACRO_OK	10
+L-meta-994541	SIMULACRO_OK	17
+L-meta-994555	SIMULACRO_OK	18
+L-meta-990152	SIMULACRO_OK	14
+L-meta-990387	SIMULACRO_OK	36
+L-meta-990393	SIMULACRO_OK	35
+L-meta-990372	SIMULACRO_OK	35
+L-meta-990351	SIMULACRO_OK	37
+L-meta-990186	SIMULACRO_OK	91
+== PUSH_ERR
+05:31:08 L-meta-148216 intento 4:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+05:31:26 L-meta-148216 intento 5:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+05:31:49 L-meta-148216 intento 6:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       8f1480e52a729692a7a494f54a278a16848b383b -> L-meta-148216 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      2 STATUS NO id
+      3 STATUS NO un
+      7 STATUS OK 19
+      2 STATUS OK 99
+      3 STATUS OK K=
+      3 STATUS OK L_
+      2 STATUS OK M=
+     32 STATUS OK V=
+      4 STATUS OK b=
+      4 STATUS OK do
+      3 STATUS OK id
+      2 STATUS OK m=
+      5 STATUS OK mi
+      2 STATUS OK mo
+      4 STATUS OK n=
+      2 STATUS OK ne
+      3 STATUS OK pr
+      4 STATUS OK si
+      3 STATUS OK su
+     43 STATUS OK te
+      2 STATUS OK un
+05:59:33	990393	STATUS OK V=11 bytes=169631 valor_activa	4
+05:59:37	990372	STATUS OK V=11 bytes=169631 valor_activa	4
+05:59:39	990351	STATUS OK V=8 bytes=193712 valor_activa	2
+05:59:45	990152	STATUS OK id=L-meta-990152 n=6 mode=ub val=12 prims=20 bytes=8352 t=0.04s file=/pq/trabajo/gen/L_meta_990152.lean subcubo	1
+05:59:50	990186	STATUS OK suelo36 L-meta-990186 K=11 bytes=377981 (md=2 st=400) /pq/trabajo/gen/L_meta_990186.lean suelo36	9
