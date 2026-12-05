@@ -1,0 +1,159 @@
+upstream 8467877b31 L-lib-24477 (#193282); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1160 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x0
+07:42:34 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+07:42:35 selecciona: reservadas primero instalado
+07:42:35 selecciona: aviso de fila reservada perdida instalado
+07:42:35 selecciona: solo filas libres instalado
+07:42:35 selecciona: reservadas se rehacen instalado
+07:42:35 selecciona: aviso de ola instalado
+07:42:35 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+07:42:35 funde_avisos: arrancado 1791
+07:42:35 selecciona: carriles sin reserva instalado
+vigia hasta 09:32:34
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba x0
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1791
+selecciona: carriles sin reserva ya estaba
+07:42:43 caliente: paquete caf53a0281d1 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+07:42:44 nuevos 149886 150652 150542 150537 150466 150491 
+07:43:14 nuevos 149691 149685 149672 149613 149607 148993 
+07:43:17 nuevos 148939 148821 148816 148792 149245 
+07:49:35 nuevos 151034 151069 150807 151138 151165 151186 
+07:50:33 nuevos 150956 
+07:51:02 parada por control
+fin 07:51:04;       6 PR_AJENO_ANTES_1       1 PR_AJENO_JUSTO_ANTES       1 PR_AJENO_TRAS_COMPILAR_1      10 RETIRADO 
+
+== 07:51:04 RES
+      6 PR_AJENO_ANTES_1
+      1 PR_AJENO_JUSTO_ANTES
+      1 PR_AJENO_TRAS_COMPILAR_1
+     10 RETIRADO
+L-meta-150542	PR_AJENO_ANTES_1	28
+L-meta-150491	PR_AJENO_ANTES_1	28
+L-meta-150537	PR_AJENO_ANTES_1	26
+L-meta-149613	RETIRADO	1
+L-meta-148993	RETIRADO	1
+L-meta-149607	RETIRADO	1
+L-meta-149672	RETIRADO	0
+L-meta-149685	RETIRADO	0
+L-meta-149691	RETIRADO	0
+L-meta-148821	RETIRADO	0
+L-meta-148939	RETIRADO	0
+L-meta-148816	RETIRADO	0
+L-meta-148792	RETIRADO	0
+L-meta-149245	PR_AJENO_TRAS_COMPILAR_1	23
+L-meta-150807	PR_AJENO_JUSTO_ANTES	53
+== PUSH_ERR
+07:50:02 L-meta-151165 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       cf56a15a59a08e3b87c4209dc49c0844150b9c8e -> L-meta-151165 (failed)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+07:50:17 L-meta-151165 intento 2:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       cf56a15a59a08e3b87c4209dc49c0844150b9c8e -> L-meta-151165 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+     24 STATUS OK te
+07:49:36	151069	STATUS OK testigo6 L-meta-151069 K=7 puertas=5 bytes=10188 /pq/trabajo/gen/L_meta_151069.lean testigo6	1
+07:49:36	151034	STATUS OK testigo6 L-meta-151034 K=7 puertas=5 bytes=10189 /pq/trabajo/gen/L_meta_151034.lean testigo6	1
+07:49:36	151165	STATUS OK testigo6 L-meta-151165 K=6 puertas=5 bytes=10192 /pq/trabajo/gen/L_meta_151165.lean testigo6	1
+07:49:37	150807	STATUS OK testigo6 L-meta-150807 K=6 puertas=6 bytes=10206 /pq/trabajo/gen/L_meta_150807.lean testigo6	2
+07:50:35	150956	STATUS OK testigo6 L-meta-150956 K=7 puertas=6 bytes=10206 /pq/trabajo/gen/L_meta_150956.lean testigo6	2
