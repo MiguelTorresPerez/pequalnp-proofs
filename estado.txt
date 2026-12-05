@@ -1,0 +1,127 @@
+upstream 678c9ac25f L-meta-125482 (#214692); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 911 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s2
+20:16:28 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 1.1 s
+20:16:29 selecciona: reservadas primero instalado
+20:16:29 selecciona: aviso de fila reservada perdida instalado
+20:16:29 selecciona: solo filas libres instalado
+20:16:29 selecciona: reservadas se rehacen instalado
+20:16:29 selecciona: aviso de ola instalado
+20:16:29 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+20:16:29 funde_avisos: arrancado 1682
+20:16:29 selecciona: carriles sin reserva instalado
+20:16:29 via_r: arrancado 1687
+vigia hasta 07:56:27
+20:24:41 caliente: reparto 2/5
+20:24:42 nuevos 161983 161975 161974 161968 161967 161966 
+20:25:18 nuevos 161987 161965 161952 161950 161947 
+20:25:55 nuevos 161990 
+20:27:59 nuevos 161998 
+20:28:23 nuevos 162000 
+20:28:50 nuevos 162001 
+20:30:35 nuevos 162008 162007 
+20:31:26 nuevos 162010 
+20:45:23 nuevos 162064 162063 162062 162060 162054 162052 
+20:45:34 nuevos 162050 162048 162043 162041 162037 
+20:46:08 nuevos 162066 
+20:48:11 nuevos 162036 
+20:48:35 nuevos 162035 
+20:49:05 nuevos 162034 
+20:50:48 nuevos 162081 162080 
+20:53:49 nuevos 162091 
+21:05:37 nuevos 162132 162130 162129 162119 
+21:05:40 nuevos 162106 162105 
+21:05:48 nuevos 162098 162095 162094 162093 
+21:06:19 nuevos 162135 
+21:12:36 nuevos 162155 
+21:12:56 nuevos 162157 
+21:13:54 nuevos 162161 
+21:14:53 nuevos 162163 
+21:15:25 nuevos 162165 
+21:16:56 nuevos 162168 
+21:19:25 nuevos 162174 
+21:25:52 nuevos 162193 162186 162184 162183 162176 
+21:27:16 nuevos 162199 
+21:28:38 nuevos 162203 
+21:30:46 nuevos 162212 
+21:32:41 nuevos 162221 
+21:33:53 nuevos 162227 
+21:35:04 nuevos 162232 
+21:35:27 nuevos 162234 
+21:36:35 nuevos 162241 
+
+== 21:36:58 RES
+     52 NO_APARECE_EN_LISTA
+L-meta-162129	NO_APARECE_EN_LISTA	1213
+L-meta-162132	NO_APARECE_EN_LISTA	1214
+L-meta-162119	NO_APARECE_EN_LISTA	1212
+L-meta-162105	NO_APARECE_EN_LISTA	1212
+L-meta-162106	NO_APARECE_EN_LISTA	1211
+L-meta-162094	NO_APARECE_EN_LISTA	1211
+L-meta-162095	NO_APARECE_EN_LISTA	1211
+L-meta-162098	NO_APARECE_EN_LISTA	1211
+L-meta-162093	NO_APARECE_EN_LISTA	1212
+L-meta-162135	NO_APARECE_EN_LISTA	1211
+L-meta-162155	NO_APARECE_EN_LISTA	1212
+L-meta-162157	NO_APARECE_EN_LISTA	1211
+L-meta-162161	NO_APARECE_EN_LISTA	1212
+L-meta-162163	NO_APARECE_EN_LISTA	1211
+L-meta-162165	NO_APARECE_EN_LISTA	1212
+== PUSH_ERR
+== GEN
+     67 STATUS OK te
+21:32:41	162221	STATUS OK testigo6 L-meta-162221 K=7 puertas=5 bytes=10190 /pq/trabajo/gen/L_meta_162221.lean testigo6	0
+21:33:54	162227	STATUS OK testigo6 L-meta-162227 K=7 puertas=5 bytes=10189 /pq/trabajo/gen/L_meta_162227.lean testigo6	1
+21:35:06	162232	STATUS OK testigo6 L-meta-162232 K=8 puertas=7 bytes=10229 /pq/trabajo/gen/L_meta_162232.lean testigo6	2
+21:35:27	162234	STATUS OK testigo6 L-meta-162234 K=5 puertas=5 bytes=10189 /pq/trabajo/gen/L_meta_162234.lean testigo6	0
+21:36:36	162241	STATUS OK testigo6 L-meta-162241 K=5 puertas=5 bytes=10166 /pq/trabajo/gen/L_meta_162241.lean testigo6	1
