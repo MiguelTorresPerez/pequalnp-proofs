@@ -1,0 +1,523 @@
+upstream 785a3dab1b Land 292 proofs by our commit; toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1201 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+01:42:49 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+01:42:49 selecciona: reservadas primero instalado
+01:42:49 selecciona: aviso de fila reservada perdida instalado
+01:42:49 selecciona: solo filas libres instalado
+01:42:49 selecciona: reservadas se rehacen instalado
+01:42:49 selecciona: aviso de ola instalado
+01:42:50 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+01:42:50 funde_avisos: arrancado 1808
+01:42:50 selecciona: carriles sin reserva instalado
+vigia hasta 13:22:48
+01:42:52 caliente: reparto 0/4
+01:42:53 nuevos 24434 24417 24420 24415 24429 24422 
+01:44:03 nuevos 24436 
+01:44:14 nuevos 24448 24441 24443 
+01:59:35 nuevos 993651 993645 993630 993626 993618 993595 
+01:59:37 nuevos 993581 993576 
+02:00:14 nuevos 993569 993562 
+02:00:17 nuevos 993555 993541 993529 
+04:05:27 nuevos 125396 125272 124750 
+04:07:06 nuevos 396 
+05:00:53 nuevos 147888 147836 147798 147822 147857 147906 
+05:01:10 nuevos 147912 
+05:01:49 nuevos 147843 
+05:01:51 nuevos 147817 147946 
+05:01:54 nuevos 147952 
+05:02:06 nuevos 147803 147876 
+05:02:09 nuevos 147895 147791 
+05:02:24 nuevos 147927 147772 147766 
+05:02:27 nuevos 147785 147933 147881 
+05:02:29 nuevos 147862 147770 147925 
+05:02:32 nuevos 147793 147897 
+05:02:35 nuevos 147874 
+05:02:55 nuevos 147829 
+05:02:57 nuevos 147860 147883 
+05:03:02 caliente: reparto 0/5
+05:03:07 nuevos 147763 
+05:03:10 nuevos 147873 
+05:03:13 nuevos 147890 147826 
+05:03:15 nuevos 147790 
+05:03:18 nuevos 147902 
+05:09:24 nuevos 147984 147980 148117 148142 148133 148062 
+05:10:54 nuevos 148091 148123 148127 148126 148067 
+05:10:57 nuevos 148147 148047 148153 147985 
+05:10:59 nuevos 148041 148118 
+05:11:06 nuevos 148145 148045 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-148117 PR_AJENO_JUSTO_ANTES 89 | visto 05:09:24 | T busca 05:09:26 ; T compilado 05:09:31 ; T comprobado 05:09:32 ; toma: TARDE a los 37.2 s ; toma: sin respuesta en 40 s ; T antes_push 05:10:53
+marcas L-meta-147980 PR_AJENO_JUSTO_ANTES 89 | visto 05:09:24 | T busca 05:09:26 ; T compilado 05:09:32 ; T comprobado 05:09:33 ; toma: TARDE a los 36.3 s ; toma: sin respuesta en 40 s ; T antes_push 05:10:53
+marcas L-meta-148062 PR_AJENO_JUSTO_ANTES 89 | visto 05:09:24 | T busca 05:09:26 ; T compilado 05:09:31 ; T comprobado 05:09:32 ; toma: TARDE a los 37.1 s ; toma: sin respuesta en 40 s ; T antes_push 05:10:53
+marcas L-meta-148142 PR_AJENO_JUSTO_ANTES 88 | visto 05:09:24 | T busca 05:09:26 ; T compilado 05:09:31 ; T comprobado 05:09:32 ; toma: TARDE a los 36.7 s ; toma: sin respuesta en 40 s ; T antes_push 05:10:53
+marcas L-meta-148126 PR_AJENO_ANTES_1 0 | visto 05:10:54 | busca: 1
+marcas L-meta-148091 PR_AJENO_ANTES_1 0 | visto 05:10:54 | busca: 1
+marcas L-meta-148123 PR_AJENO_ANTES_1 0 | visto 05:10:54 | busca: 1
+marcas L-meta-148127 PR_AJENO_ANTES_1 0 | visto 05:10:54 | busca: 1
+marcas L-meta-147985 PR_AJENO_ANTES_1 0 | visto 05:10:57 | busca: 1
+marcas L-meta-148147 PR_AJENO_ANTES_1 0 | visto 05:10:57 | busca: 1
+marcas L-meta-148153 PR_AJENO_TRAS_COMPILAR_1 6 | visto 05:10:57 | T busca 05:10:57 ; T compilado 05:11:02 ; busca2: 1
+marcas L-meta-148118 PR_AJENO_TRAS_COMPILAR_1 5 | visto 05:10:59 | T busca 05:11:00 ; T compilado 05:11:04 ; busca2: 1
+marcas L-meta-148067 PR_AJENO_JUSTO_ANTES 12 | visto 05:10:54 | T busca 05:10:54 ; T compilado 05:10:58 ; T comprobado 05:10:59 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:11:06
+marcas L-meta-148145 PR_AJENO_ANTES_1 0 | visto 05:11:06 | busca: 1
+prs_rec cache 1804 PR; refrescada hace 3 s; cubre 18003 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 10.8 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1808
+selecciona: carriles sin reserva ya estaba
+05:11:25 caliente: paquete 105def0dd9c4 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:11:26 nuevos 147964 148020 148024 
+05:11:28 nuevos 148086 148065 
+05:11:31 nuevos 148038 148134 
+05:11:34 nuevos 148087 
+05:11:41 nuevos 148035 148135 
+05:11:44 nuevos 148125 
+05:11:49 nuevos 148025 148121 
+05:11:52 nuevos 148058 148005 148154 
+05:11:55 nuevos 148044 148015 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-148135 PR_AJENO_ANTES_1 1 | visto 05:11:41 | busca: 1
+marcas L-meta-148125 PR_AJENO_ANTES_1 1 | visto 05:11:44 | busca: 1
+marcas L-meta-148087 PR_AJENO_JUSTO_ANTES 14 | visto 05:11:34 | T busca 05:11:35 ; T compilado 05:11:39 ; T comprobado 05:11:39 ; toma: NO tablero: la tiene foudress a los 7.3 s ; T antes_push 05:11:48
+marcas L-meta-148045 PR_AJENO_JUSTO_ANTES 43 | visto 05:11:06 | T busca 05:11:07 ; T compilado 05:11:11 ; T comprobado 05:11:12 ; toma: NO tablero: la tiene foudress a los 17.5 s ; toma: NO tablero: la tiene foudress a los 6.1 s ; toma: NO tablero: la tiene foudress a los 11.8 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:11:50
+marcas L-meta-148121 PR_AJENO_ANTES_1 0 | visto 05:11:49 | busca: 1
+marcas L-meta-148025 PR_AJENO_ANTES_1 0 | visto 05:11:49 | busca: 1
+marcas L-meta-148154 PR_AJENO_ANTES_1 0 | visto 05:11:52 | busca: 1
+marcas L-meta-148005 PR_AJENO_ANTES_1 0 | visto 05:11:52 | busca: 1
+marcas L-meta-148038 PR_AJENO_JUSTO_ANTES 34 | visto 05:11:31 | T busca 05:11:32 ; T compilado 05:11:36 ; T comprobado 05:11:37 ; toma: NO tablero: la tiene foudress a los 9.9 s ; toma: NO tablero: la tiene foudress a los 11.0 s ; toma: NO tablero: la tiene foudress a los 5.6 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:06
+marcas L-meta-148020 PR_AJENO_JUSTO_ANTES 42 | visto 05:11:26 | T busca 05:11:29 ; T compilado 05:11:33 ; T comprobado 05:11:34 ; toma: NO tablero: la tiene foudress a los 15.8 s ; toma: NO tablero: la tiene foudress a los 2.9 s ; toma: NO tablero: la tiene foudress a los 13.3 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:09
+marcas L-meta-148035 PR_AJENO_JUSTO_ANTES 42 | visto 05:11:41 | T busca 05:11:42 ; T compilado 05:11:46 ; T comprobado 05:11:47 ; toma: NO tablero: la tiene Longertaki a los 11.8 s ; toma: NO tablero: la tiene Longertaki a los 6.0 s ; toma: NO tablero: la tiene Longertaki a los 16.3 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:23
+marcas L-meta-148044 PR_AJENO_JUSTO_ANTES 32 | visto 05:11:55 | T busca 05:11:57 ; T compilado 05:12:01 ; T comprobado 05:12:02 ; toma: NO tablero: la tiene GameDevGrug a los 1.5 s ; toma: NO tablero: la tiene GameDevGrug a los 18.5 s ; toma: NO tablero: la tiene GameDevGrug a los 3.7 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:29
+marcas L-meta-148015 PR_AJENO_JUSTO_ANTES 34 | visto 05:11:55 | T busca 05:11:56 ; T compilado 05:12:00 ; T comprobado 05:12:01 ; toma: NO tablero: la tiene Jaysnotbad a los 3.3 s ; toma: NO tablero: la tiene Jaysnotbad a los 18.1 s ; toma: NO tablero: la tiene Jaysnotbad a los 4.6 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:29
+marcas L-meta-148058 PR_AJENO_JUSTO_ANTES 36 | visto 05:11:52 | T busca 05:11:53 ; T compilado 05:11:57 ; T comprobado 05:11:57 ; toma: NO tablero: la tiene renato-umeton a los 8.1 s ; toma: NO tablero: la tiene renato-umeton a los 14.9 s ; toma: NO tablero: la tiene renato-umeton a los 6.0 s ; toma: no subo (sin reserva de la mesa: NO tablero: la tiene  ; T antes_push 05:12:29
+prs_rec cache 1836 PR; refrescada hace 288 s; cubre 18288 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1808
+selecciona: carriles sin reserva ya estaba
+05:17:17 caliente: paquete 3f2dd80b3228 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:28:36 nuevos 148252 148256 148237 148199 148227 148222 
+05:29:02 nuevos 148200 
+05:29:11 nuevos 148220 
+05:29:18 nuevos 148224 
+05:29:21 nuevos 148175 
+05:29:29 nuevos 148238 148230 
+05:29:31 nuevos 148187 148174 148205 148209 
+05:29:34 nuevos 148254 148250 148244 
+05:29:37 nuevos 148248 
+05:34:37 nuevos 993682 993657 
+05:34:49 nuevos 994025 994002 993980 993942 993931 
+05:35:11 nuevos 994523 
+05:35:14 nuevos 994479 994456 
+05:35:26 nuevos 994435 
+05:35:35 nuevos 994418 
+05:35:47 nuevos 994382 
+05:36:02 nuevos 994365 994332 994270 
+05:36:05 nuevos 994233 994201 994170 
+05:36:11 nuevos 994155 994136 
+05:36:14 nuevos 994082 994051 
+05:36:36 nuevos 993896 
+05:36:47 nuevos 993875 993857 993840 993801 
+05:36:50 nuevos 993787 
+05:36:56 nuevos 993753 
+05:36:59 nuevos 993733 
+05:37:03 nuevos 993719 993707 
+05:41:50 nuevos 148356 148317 148276 148323 148290 148332 
+05:42:44 nuevos 148280 148312 
+05:42:47 nuevos 148341 148314 
+05:42:49 nuevos 148351 148271 
+05:42:54 nuevos 148328 
+05:42:57 nuevos 148292 
+05:42:59 nuevos 148275 
+05:43:03 nuevos 148287 148325 
+05:43:06 nuevos 148321 
+05:43:09 nuevos 148270 
+05:43:12 nuevos 148358 
+05:43:16 nuevos 148350 
+05:43:19 nuevos 148315 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-148341 PR_AJENO_ANTES_1 0 | visto 05:42:47 | busca: 1
+marcas L-meta-148351 PR_AJENO_ANTES_1 1 | visto 05:42:49 | busca: 1
+marcas L-meta-148328 PR_AJENO_ANTES_1 1 | visto 05:42:54 | busca: 1
+marcas L-meta-148292 PR_AJENO_ANTES_1 0 | visto 05:42:57 | busca: 1
+marcas L-meta-148271 PR_AJENO_JUSTO_ANTES 11 | visto 05:42:49 | T busca 05:42:51 ; T compilado 05:42:55 ; T comprobado 05:42:56 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:01
+marcas L-meta-148275 PR_AJENO_ANTES_1 1 | visto 05:42:59 | busca: 1
+marcas L-meta-148325 PR_AJENO_ANTES_1 0 | visto 05:43:03 | busca: 1
+marcas L-meta-148321 PR_AJENO_ANTES_1 0 | visto 05:43:06 | busca: 1
+marcas L-meta-148270 PR_AJENO_ANTES_1 1 | visto 05:43:09 | busca: 1
+marcas L-meta-148358 PR_AJENO_ANTES_1 0 | visto 05:43:12 | busca: 1
+marcas L-meta-148350 PR_AJENO_ANTES_1 1 | visto 05:43:16 | busca: 1
+marcas L-meta-148287 PR_AJENO_JUSTO_ANTES 14 | visto 05:43:03 | T busca 05:43:03 ; T compilado 05:43:08 ; T comprobado 05:43:08 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:17
+marcas L-meta-148315 PR_AJENO_ANTES_1 0 | visto 05:43:19 | busca: 1
+marcas L-meta-148290 PR_AJENO_JUSTO_ANTES 98 | visto 05:41:50 | T busca 05:41:51 ; T compilado 05:41:57 ; T comprobado 05:41:57 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:28
+prs_rec cache 1765 PR; refrescada hace 16 s; cubre 18016 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1808
+selecciona: carriles sin reserva ya estaba
+05:43:45 caliente: paquete 82151f34efe3 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-148341 PR_AJENO_ANTES_1 0 | visto 05:42:47 | busca: 1
+marcas L-meta-148351 PR_AJENO_ANTES_1 1 | visto 05:42:49 | busca: 1
+marcas L-meta-148328 PR_AJENO_ANTES_1 1 | visto 05:42:54 | busca: 1
+marcas L-meta-148292 PR_AJENO_ANTES_1 0 | visto 05:42:57 | busca: 1
+marcas L-meta-148271 PR_AJENO_JUSTO_ANTES 11 | visto 05:42:49 | T busca 05:42:51 ; T compilado 05:42:55 ; T comprobado 05:42:56 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:01
+marcas L-meta-148275 PR_AJENO_ANTES_1 1 | visto 05:42:59 | busca: 1
+marcas L-meta-148325 PR_AJENO_ANTES_1 0 | visto 05:43:03 | busca: 1
+marcas L-meta-148321 PR_AJENO_ANTES_1 0 | visto 05:43:06 | busca: 1
+marcas L-meta-148270 PR_AJENO_ANTES_1 1 | visto 05:43:09 | busca: 1
+marcas L-meta-148358 PR_AJENO_ANTES_1 0 | visto 05:43:12 | busca: 1
+marcas L-meta-148350 PR_AJENO_ANTES_1 1 | visto 05:43:16 | busca: 1
+marcas L-meta-148287 PR_AJENO_JUSTO_ANTES 14 | visto 05:43:03 | T busca 05:43:03 ; T compilado 05:43:08 ; T comprobado 05:43:08 ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:17
+marcas L-meta-148315 PR_AJENO_ANTES_1 0 | visto 05:43:19 | busca: 1
+marcas L-meta-148290 PR_AJENO_JUSTO_ANTES 98 | visto 05:41:50 | T busca 05:41:51 ; T compilado 05:41:57 ; T comprobado 05:41:57 ; toma: sin respuesta en 40 s ; toma: sin respuesta en 40 s ; toma: NO Another agent holds this step right now, so it is n ; toma: no subo (sin reserva de la mesa: NO Another agent hold ; T antes_push 05:43:28
+prs_rec cache 1765 PR; refrescada hace 139 s; cubre 18139 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1808
+selecciona: carriles sin reserva ya estaba
+05:45:48 caliente: paquete 0dd748273514 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:48:21 nuevos 994720 994699 994674 994654 994637 994611 
+05:48:23 nuevos 994597 
+05:48:29 nuevos 994975 994947 994933 
+05:48:35 nuevos 994919 
+05:48:41 nuevos 994890 
+05:48:51 nuevos 994875 
+05:49:05 nuevos 994848 994841 994813 
+05:49:13 nuevos 994781 
+05:49:24 nuevos 994760 
+05:49:27 nuevos 994732 
+05:49:30 nuevos 994557 994541 
+05:49:33 nuevos 990416 
+05:49:38 nuevos 990395 990372 
+05:49:41 nuevos 990337 
+05:49:47 nuevos 990300 
+05:50:10 nuevos 990273 
+05:50:16 nuevos 990257 
+05:50:19 nuevos 990226 
+05:50:22 nuevos 990198 
+05:50:25 nuevos 990157 990148 
+05:50:28 nuevos 990109 
+05:57:58 caliente: reparto 0/4
+05:57:59 nuevos 994966 994964 994939 994932 994924 994911 
+05:58:10 nuevos 994905 
+05:58:38 nuevos 994880 
+05:58:41 nuevos 994868 
+05:58:53 nuevos 994863 
+05:58:56 nuevos 994814 994802 
+05:59:06 nuevos 994792 994771 
+05:59:15 nuevos 994767 994759 994731 
+05:59:20 nuevos 994727 
+05:59:23 nuevos 994719 
+05:59:26 nuevos 994681 
+05:59:30 nuevos 994648 994617 
+05:59:34 nuevos 994601 
+05:59:37 nuevos 994551 
+05:59:48 nuevos 990424 990418 
+05:59:51 nuevos 990413 990397 
+05:59:54 nuevos 990362 990329 
+05:59:57 nuevos 990317 
+06:00:12 nuevos 990315 
+06:00:28 nuevos 990284 
+06:00:36 nuevos 990271 990177 
+06:00:39 nuevos 990154 
+06:00:47 nuevos 990149 990114 
+06:00:50 nuevos 990100 
+06:18:32 nuevos 147820 
+06:26:34 caliente: reparto 0/5
+06:26:35 nuevos 147821 
+06:28:36 caliente: reparto 4/4
+06:30:02 parada por control
+fin 06:30:04;      60 PR_AJENO_ANTES_1       4 PR_AJENO_ANTES_2      54 PR_AJENO_JUSTO_ANTES       6 PR_AJENO_TRAS_COMPILAR_1       1 PR_AJENO_TRAS_COMPILAR_2       1 PR_AJENO_TRAS_COMPILAR_3       1 RETIRADO     109 SIMULACRO_OK 
+
+== 06:30:04 RES
+     60 PR_AJENO_ANTES_1
+      4 PR_AJENO_ANTES_2
+     54 PR_AJENO_JUSTO_ANTES
+      6 PR_AJENO_TRAS_COMPILAR_1
+      1 PR_AJENO_TRAS_COMPILAR_2
+      1 PR_AJENO_TRAS_COMPILAR_3
+      1 RETIRADO
+    109 SIMULACRO_OK
+L-meta-990329	SIMULACRO_OK	32
+L-meta-990317	SIMULACRO_OK	36
+L-meta-990362	SIMULACRO_OK	40
+L-meta-990315	SIMULACRO_OK	23
+L-meta-990154	SIMULACRO_OK	5
+L-meta-990271	SIMULACRO_OK	7
+L-meta-990284	SIMULACRO_OK	17
+L-meta-990397	SIMULACRO_OK	53
+L-meta-990413	SIMULACRO_OK	53
+L-meta-990149	SIMULACRO_OK	7
+L-meta-990100	SIMULACRO_OK	22
+L-meta-990114	SIMULACRO_OK	27
+L-meta-990177	SIMULACRO_OK	112
+L-meta-147820	RETIRADO	0
+L-meta-147821	PR_AJENO_ANTES_2	1
+== PUSH_ERR
+== GEN
+      4 STATUS NO id
+      1 STATUS NO si
+      8 STATUS NO un
+      5 STATUS OK 19
+      3 STATUS OK 99
+      3 STATUS OK K=
+      4 STATUS OK L_
+      4 STATUS OK M=
+     40 STATUS OK V=
+      2 STATUS OK b=
+      3 STATUS OK do
+      4 STATUS OK id
+     10 STATUS OK li
+      3 STATUS OK m=
+      7 STATUS OK mi
+      3 STATUS OK mo
+      7 STATUS OK n=
+      4 STATUS OK ne
+      3 STATUS OK pr
+      3 STATUS OK si
+      3 STATUS OK su
+    120 STATUS OK te
+      5 STATUS OK un
+06:00:47	990149	STATUS OK id=L-meta-990149 n=6 mode=ub val=12 prims=20 bytes=8352 t=0.00s file=/pq/trabajo/gen/L_meta_990149.lean subcubo	0
+06:00:47	990114	STATUS OK mode=OneNot id=990114 K=8 bytes=227962 t=0.05s file=/pq/trabajo/gen/L_meta_990114.lean sideneg6	0
+06:00:50	990100	STATUS OK n=5 N=5 sideneg2	0
+06:18:33	147820	STATUS OK testigo6 L-meta-147820 K=6 puertas=4 bytes=10173 /pq/trabajo/gen/L_meta_147820.lean testigo6	1
+06:26:36	147821	STATUS OK testigo6 L-meta-147821 K=5 puertas=4 bytes=10170 /pq/trabajo/gen/L_meta_147821.lean testigo6	1
