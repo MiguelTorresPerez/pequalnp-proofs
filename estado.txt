@@ -1,0 +1,316 @@
+upstream e1715605f8 L-lib-23247 (#191040); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1305 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+selecciona: reparto por hash ya estaba
+rol: ya estaba x3
+10:17:06 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 6.5 s
+10:17:13 selecciona: reservadas primero instalado
+10:17:13 selecciona: aviso de fila reservada perdida instalado
+10:17:13 selecciona: solo filas libres instalado
+10:17:13 selecciona: reservadas se rehacen instalado
+10:17:13 selecciona: aviso de ola instalado
+10:17:13 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+10:17:13 funde_avisos: arrancado 12115
+10:17:13 selecciona: carriles sin reserva instalado
+vigia hasta 12:07:06
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+selecciona: reparto por hash ya estaba
+rol: ya estaba x3
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 5.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12115
+selecciona: carriles sin reserva ya estaba
+10:17:25 caliente: paquete df2ec7bf18ca valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+10:17:26 nuevos 171287 171260 170906 171231 171278 171125 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-170906 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171278 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171231 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171287 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171260 PR_AJENO_ANTES_1 58 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171125 PR_AJENO_ANTES_1 58 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+prs_rec cache 6947 PR; refrescada hace 369 s; cubre 3796 s
+tok_app si, le quedan 3129 s
+selecciona: reparto por hash ya estaba
+rol: ya estaba x3
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 12.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12115
+selecciona: carriles sin reserva ya estaba
+10:23:29 caliente: paquete e816b985d402 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+10:23:29 nuevos 171255 171194 171187 171368 171229 171201 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171187 DIFF_RARO | 'PEqualNP.Outside.L_meta_171187' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 10:24:12 ## DIFF_RARO
+marcas L-meta-170906 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171278 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171231 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171287 PR_AJENO_ANTES_1 60 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171260 PR_AJENO_ANTES_1 58 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171125 PR_AJENO_ANTES_1 58 | visto 10:17:26 | toma: no subo (GitHub no responde: lista de PR sin refrescar ; busca: 1
+marcas L-meta-171201 PR_AJENO_ANTES_1 7 | visto 10:23:29 | busca: 1
+marcas L-meta-171368 PR_AJENO_TRAS_COMPILAR_1 41 | visto 10:23:29 | T busca 10:23:38 ; T compilado 10:24:10 ; busca2: 1
+marcas L-meta-171187 DIFF_RARO 45 | visto 10:23:29 | T busca 10:23:38 ; T compilado 10:24:10 ; T comprobado 10:24:12
+prs_rec cache 7762 PR; refrescada hace 23 s; cubre 3918 s
+tok_app si, le quedan 3007 s
+pr_abiertas: lee con la App instalado
+selecciona: reparto por hash ya estaba
+rol: ya estaba x3
+fallo L-meta-171187 DIFF_RARO | 'PEqualNP.Outside.L_meta_171187' depends on axioms: [propext, Classical.choice, Quot.sound] ## rc 0 ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## T comprobado 10:24:12 ## DIFF_RARO
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.4 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 12115
+selecciona: carriles sin reserva ya estaba
+10:25:20 caliente: paquete f11bdd9bdca5 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+10:29:17 nuevos 170563 170517 25157 171116 171027 
+10:34:25 nuevos 165984 165977 165973 165981 165952 165978 
+10:34:32 nuevos 157533 165987 165969 
+10:34:35 nuevos 165961 
+10:34:38 nuevos 165975 
+10:34:41 nuevos 158071 
+10:40:42 nuevos 157697 165457 165806 165657 165902 165106 
+10:40:45 nuevos 165402 
+10:42:06 nuevos 165716 165112 165747 165347 165812 165247 
+10:42:08 nuevos 165147 165388 165232 165880 165884 165784 
+10:42:11 nuevos 165267 165663 165926 165294 
+10:47:16 nuevos 165053 164839 164535 164631 164987 165057 
+10:50:33 nuevos 165002 
+10:50:39 nuevos 164660 
+10:50:42 nuevos 164674 
+10:50:45 nuevos 164729 
+10:50:49 nuevos 165012 
+10:50:52 nuevos 164474 
+10:50:55 nuevos 164921 
+10:51:05 nuevos 164821 164778 
+10:51:13 nuevos 164625 
+10:51:42 nuevos 164970 
+10:51:58 nuevos 164897 164621 164870 
+10:52:04 nuevos 164709 164554 
+10:52:07 nuevos 164654 165088 
+10:52:10 nuevos 164805 
+10:52:14 nuevos 164458 164505 
+10:52:18 nuevos 164758 164701 
+
+== 11:03:56 RES
+      1 DIFF_RARO
+      1 NO_APARECE_EN_LISTA
+     49 PR_AJENO_ANTES_1
+     24 PR_AJENO_JUSTO_ANTES
+      2 PR_AJENO_TRAS_COMPILAR_1
+      2 PUSH_FALLO
+      2 RETIRADO
+L-meta-164897	PR_AJENO_ANTES_1	0
+L-meta-164621	PR_AJENO_ANTES_1	1
+L-meta-164554	PR_AJENO_ANTES_1	2
+L-meta-164709	PR_AJENO_ANTES_1	2
+L-meta-164870	PR_AJENO_JUSTO_ANTES	11
+L-meta-164654	PR_AJENO_ANTES_1	1
+L-meta-164805	PR_AJENO_ANTES_1	0
+L-meta-164458	PR_AJENO_ANTES_1	1
+L-meta-164505	PR_AJENO_ANTES_1	1
+L-meta-165088	PR_AJENO_JUSTO_ANTES	10
+L-meta-164758	PR_AJENO_ANTES_1	1
+L-meta-164701	PR_AJENO_ANTES_1	1
+L-meta-164778	PR_AJENO_ANTES_1	94
+L-meta-164625	PR_AJENO_ANTES_1	99
+L-meta-164821	PR_AJENO_TRAS_COMPILAR_1	118
+== PUSH_ERR
+10:29:48 L-meta-170563 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       0a505c9645104477a6828dce81da411ba3c66bfc -> L-meta-170563 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+10:29:49 L-meta-170517 intento 1:
+To https://github.com/MiguelTorresPerez/pequalnp-proofs.git
+ ! [remote rejected]       9547116ee0469a4fef02cc47a9ddd2a5e7288035 -> L-meta-170517 (Unable to determine if workflow can be created or updated due to timeout; `workflows` scope may be required.)
+error: failed to push some refs to 'https://github.com/MiguelTorresPerez/pequalnp-proofs.git'
+== GEN
+      1 STATUS OK po
+     80 STATUS OK te
+10:52:11	164805	STATUS OK testigo6 L-meta-164805 K=6 puertas=5 bytes=10186 /pq/trabajo/gen/L_meta_164805.lean testigo6	1
+10:52:15	164458	STATUS OK testigo6 L-meta-164458 K=7 puertas=5 bytes=10194 /pq/trabajo/gen/L_meta_164458.lean testigo6	1
+10:52:16	164505	STATUS OK testigo6 L-meta-164505 K=6 puertas=6 bytes=10197 /pq/trabajo/gen/L_meta_164505.lean testigo6	2
+10:52:19	164758	STATUS OK testigo6 L-meta-164758 K=5 puertas=5 bytes=10168 /pq/trabajo/gen/L_meta_164758.lean testigo6	1
+10:52:19	164701	STATUS OK testigo6 L-meta-164701 K=6 puertas=5 bytes=10189 /pq/trabajo/gen/L_meta_164701.lean testigo6	1
