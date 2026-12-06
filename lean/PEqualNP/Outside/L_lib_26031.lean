@@ -1,200 +1,202 @@
 import PEqualNP.Defs
-import PEqualNP.Library.LRAT.Checker
 
 namespace PEqualNP.Outside.L_lib_26031
 
-open PEqualNP.Library.LRAT
+def lt (a : Nat → Bool) (l : Nat) : Bool := a (l / 2) == (l % 2 == 0)
 
-def keyList (q : Nat) : List Nat → List Nat
-      | [] => []
-      | g :: gs => List.replicate g 0 ++ q :: keyList (q + 1) gs
+def negl (l : Nat) : Nat := if l % 2 = 0 then l + 1 else l - 1
 
-    noncomputable def lgp (B P : Nat) : Nat :=
-      Nat.rec (motive := fun _ => Nat → Nat → Nat) (fun lo _ => lo)
-        (fun _ ih lo hi =>
-          Bool.rec (motive := fun _ => Nat) (ih (Nat.div (Nat.add lo hi) (nat_lit 2)) hi)
-            (ih lo (Nat.div (Nat.add lo hi) (nat_lit 2)))
-            (Nat.beq (Nat.shiftRight P (Nat.div (Nat.add lo hi) (nat_lit 2))) (nat_lit 0)))
-        B (nat_lit 0) (Nat.shiftLeft (nat_lit 1) B)
+theorem lt_negl (a : Nat → Bool) (l : Nat) : lt a (negl l) = !lt a l := by
+  unfold lt negl
+  rcases Nat.mod_two_eq_zero_or_one l with h | h
+  · have h1 : (l + 1) / 2 = l / 2 := by omega
+    have h2 : (l + 1) % 2 = 1 := by omega
+    rw [if_pos h, h1, h2, h]
+    cases a (l / 2) <;> rfl
+  · have h0 : ¬ l % 2 = 0 := by omega
+    have h1 : (l - 1) / 2 = l / 2 := by omega
+    have h2 : (l - 1) % 2 = 0 := by omega
+    rw [if_neg h0, h1, h2, h]
+    cases a (l / 2) <;> rfl
 
-    noncomputable def fR (W M : Nat) (ih : Nat → Cont) (w : Nat) : Cont :=
-      fun db id mode C F P => tokenStep (ih (Nat.shiftRight w W)) (Nat.land w M) db id mode C F P
+def prop (S : List (List Nat)) : List Nat → List Nat → Bool
+  | _, [] => false
+  | fs, h :: hs =>
+    match S[h]? with
+    | none => false
+    | some D =>
+      match D.filter (fun l => !(fs.contains l)) with
+      | [] => true
+      | [u] => prop S (negl u :: fs) hs
+      | _ :: _ :: _ => false
 
-    noncomputable def fU (B : Nat) (ih : Nat → Cont) (w : Nat) : Cont :=
-      fun db id mode C F P => tokenStep (ih w) (lgp B P) db id mode C F P
+theorem prop_sound (a : Nat → Bool) (S : List (List Nat)) (hS : ∀ D ∈ S, ∃ l ∈ D, lt a l = true) :
+    ∀ (hs fs : List Nat), (∀ l ∈ fs, lt a l = false) → prop S fs hs = true → False := by
+  intro hs
+  induction hs with
+  | nil => intro fs _ h; simp [prop] at h
+  | cons h hs ih =>
+    intro fs hfs hp
+    unfold prop at hp
+    cases hg : S[h]? with
+    | none => simp [hg] at hp
+    | some D =>
+      simp only [hg] at hp
+      have hD : D ∈ S := List.mem_of_getElem? hg
+      obtain ⟨l, hl, hlt⟩ := hS D hD
+      have hlr : l ∈ D.filter (fun l => !(fs.contains l)) := by
+        rw [List.mem_filter]
+        refine ⟨hl, ?_⟩
+        cases hc : fs.contains l
+        · rfl
+        · exfalso
+          have h3 := hfs l (by simpa using hc)
+          rw [h3] at hlt
+          cases hlt
+      split at hp
+      · rename_i heq
+        rw [heq] at hlr
+        cases hlr
+      · rename_i u heq
+        rw [heq] at hlr
+        have hu : l = u := by simpa using hlr
+        subst hu
+        apply ih (negl l :: fs) _ hp
+        intro x hx
+        rcases List.mem_cons.mp hx with hx | hx
+        · rw [hx, lt_negl, hlt]
+          rfl
+        · exact hfs x hx
+      · simp at hp
 
-    noncomputable def fM (W1 M1 W2 M2 : Nat) (ih : Nat → Cont) (w : Nat) : Cont :=
-      fun db id mode C F P =>
-        Bool.rec (motive := fun _ => Bool) (fR W1 M1 ih w db id mode C F P)
-          (fR W2 M2 ih w db id mode C F P) mode
+def run (S : List (List Nat)) : List (List Nat × List Nat) → Bool
+  | [] => false
+  | (C, hs) :: rest => prop S C hs && (C.isEmpty || run (C :: S) rest)
 
-    noncomputable def fN (W1 M1 W2 M2 : Nat) (k : Cont) (ih : Nat → Cont) (w : Nat) : Cont :=
-      fun db id mode C F P =>
-        Bool.rec (motive := fun _ => Bool) (fM W1 M1 W2 M2 ih w db id mode C F P)
-          (k db id mode C F P) (Nat.beq w (nat_lit 1))
+theorem run_sound (a : Nat → Bool) : ∀ (steps : List (List Nat × List Nat)) (S : List (List Nat)),
+    (∀ D ∈ S, ∃ l ∈ D, lt a l = true) → run S steps = true → False := by
+  intro steps
+  induction steps with
+  | nil => intro S _ h; simp [run] at h
+  | cons st rest ih =>
+    obtain ⟨C, hs⟩ := st
+    intro S hS h
+    simp only [run, Bool.and_eq_true, Bool.or_eq_true] at h
+    obtain ⟨hp, hr⟩ := h
+    have hC : ∃ l ∈ C, lt a l = true := by
+      apply Classical.byContradiction
+      intro hn
+      apply prop_sound a S hS hs C _ hp
+      intro l hl
+      cases hx : lt a l
+      · rfl
+      · exact absurd ⟨l, hl, hx⟩ hn
+    rcases hr with he | hr
+    · obtain ⟨l, hl, _⟩ := hC
+      cases C with
+      | nil => cases hl
+      | cons _ _ => simp at he
+    · apply ih (C :: S) _ hr
+      intro D hD
+      rcases List.mem_cons.mp hD with hD | hD
+      · rw [hD]
+        exact hC
+      · exact hS D hD
 
-    noncomputable def feedW (B W1 M1 W2 M2 : Nat) (k : Cont) (fuel : Nat) : Nat → Cont :=
-      Nat.rec (motive := fun _ => Nat → Cont) (fun _ => k)
-        (fun _ ih w db id mode C F P =>
-          Bool.rec (motive := fun _ => Bool) (fN W1 M1 W2 M2 k ih w db id mode C F P)
-            (Bool.rec (motive := fun _ => Bool) (fU B ih w db id mode C F P)
-              (fN W1 M1 W2 M2 k ih w db id mode C F P) (Nat.beq P (nat_lit 0))) mode)
-        fuel
+def naeF (Cl : List (List Nat)) : List (List Nat) := Cl ++ Cl.map (List.map negl)
 
-    noncomputable def feedL (B W1 W2 fu : Nat) (e : Cont) (words : List Nat) : Cont :=
-      List.rec (motive := fun _ => Cont) e
-        (fun w _ k => feedW B W1 (Nat.sub (Nat.shiftLeft (nat_lit 1) W1) (nat_lit 1))
-          W2 (Nat.sub (Nat.shiftLeft (nat_lit 1) W2) (nat_lit 1)) k fu w) words
-
-    theorem feedW_good (a : Nat → Bool) {Q : Prop} (B W1 M1 W2 M2 : Nat) {k : Cont}
-        (hk : Good a Q k) : ∀ fuel w, Good a Q (feedW B W1 M1 W2 M2 k fuel w)
-      | 0, _ => hk
-      | fuel + 1, w => by
-        intro db id mode C F P hdb hinv h
-        have ih := feedW_good a B W1 M1 W2 M2 hk fuel
-        have hR : ∀ W M : Nat, fR W M (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P = true → Q :=
-          fun W M h' => tokenStep_good a (ih _) _ db id mode C F P hdb hinv h'
-        have hU : fU B (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P = true → Q :=
-          fun h' => tokenStep_good a (ih _) _ db id mode C F P hdb hinv h'
-        have hN : fN W1 M1 W2 M2 k (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P = true → Q := by
-          intro h'
-          change Bool.rec (motive := fun _ => Bool)
-            (fM W1 M1 W2 M2 (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P)
-            (k db id mode C F P) (Nat.beq w 1) = true at h'
-          revert h'
-          cases (Nat.beq w 1)
-          · intro h'
-            change Bool.rec (motive := fun _ => Bool)
-              (fR W1 M1 (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P)
-              (fR W2 M2 (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P) mode = true at h'
-            revert h'
-            cases mode
-            · exact hR W1 M1
-            · exact hR W2 M2
-          · exact hk db id mode C F P hdb hinv
-        change Bool.rec (motive := fun _ => Bool)
-          (fN W1 M1 W2 M2 k (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P)
-          (Bool.rec (motive := fun _ => Bool) (fU B (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P)
-            (fN W1 M1 W2 M2 k (feedW B W1 M1 W2 M2 k fuel) w db id mode C F P) (Nat.beq P 0))
-          mode = true at h
-        revert h
-        cases mode
-        · exact hN
-        · cases (Nat.beq P 0)
-          · exact hU
-          · exact hN
-
-    theorem feedL_good (a : Nat → Bool) {Q : Prop} (B W1 W2 fu : Nat) {e : Cont}
-        (he : Good a Q e) : ∀ words, Good a Q (feedL B W1 W2 fu e words)
-      | [] => he
-      | w :: ws => feedW_good a B W1 _ W2 _ (feedL_good a B W1 W2 fu he ws) fu w
-
-    theorem sound2 (F : List (List Nat)) (fk : List Nat) (B W1 W2 fu : Nat) (words : List Nat)
-        (h : feedL B W1 W2 fu stop words (loadF F fk .nil) 0 false 0 0 0 = true) :
-        ¬ FormulaSat F := by
-      rintro ⟨a, ha⟩
-      exact feedL_good a B W1 W2 fu (stop_good a False) words _ _ false 0 0 0
-        (loadF_all a F fk (t := .nil) trivial ha) (by simp) h
-    
-set_option maxRecDepth 100000 in
-def gapW0 : List Nat := [0x400000000000000]
-
-def gapW : List Nat := gapW0
-
-def negL (l : Nat) : Nat := if l % 2 = 0 then l + 1 else l - 1
-
-def naeF (Cl : List (List Nat)) : List (List Nat) :=
-  Cl.map (List.map (· + 2)) ++ Cl.map (List.map (fun x => negL x + 2))
-
-theorem val_eq (A : Nat → Bool) (x : Nat) :
-    litVal (fun v => A (v - 1)) (x + 2) = (A (x / 2) != (x % 2 == 1)) := by
-  have h1 : (x + 2) / 2 - 1 = x / 2 := by omega
-  have h2 : (x + 2) % 2 = x % 2 := by omega
-  unfold litVal
-  beta_reduce
-  rw [h1, h2]
+theorem val_lt (A : Nat → Bool) (x : Nat) : (A (x / 2) != (x % 2 == 1)) = lt A x := by
+  unfold lt
   rcases Nat.mod_two_eq_zero_or_one x with h | h <;> rw [h] <;> cases A (x / 2) <;> rfl
 
-theorem val_neg (A : Nat → Bool) (x : Nat) :
-    litVal (fun v => A (v - 1)) (negL x + 2) = !(A (x / 2) != (x % 2 == 1)) := by
-  unfold negL litVal
-  beta_reduce
-  rcases Nat.mod_two_eq_zero_or_one x with h | h
-  · rw [if_pos h]
-    have e1 : (x + 1 + 2) / 2 - 1 = x / 2 := by omega
-    have e2 : (x + 1 + 2) % 2 = 1 := by omega
-    rw [e1, e2, h]; cases A (x / 2) <;> rfl
-  · rw [if_neg (by omega)]
-    have e1 : (x - 1 + 2) / 2 - 1 = x / 2 := by omega
-    have e2 : (x - 1 + 2) % 2 = 0 := by omega
-    rw [e1, e2, h]; cases A (x / 2) <;> rfl
-
-theorem bridge (Cl : List (List Nat)) (h : ¬ FormulaSat (naeF Cl)) :
-    ¬ ∃ A : Nat → Bool, ∀ c : Nat, c < Cl.length →
-      ∃ p : Nat, p < (Cl.getD c []).length ∧ ∃ q : Nat, q < (Cl.getD c []).length ∧
-        (A ((Cl.getD c []).getD p 0 / 2) != ((Cl.getD c []).getD p 0 % 2 == 1)) ≠
-        (A ((Cl.getD c []).getD q 0 / 2) != ((Cl.getD c []).getD q 0 % 2 == 1)) := by
+theorem bridge (Cl : List (List Nat)) (steps : List (List Nat × List Nat)) (hrun : run (naeF Cl) steps = true) :
+    ¬ ∃ A : Nat → Bool, ∀ c : Nat, c < Cl.length → ∃ p : Nat, p < (Cl.getD c []).length ∧ ∃ q : Nat, q < (Cl.getD c []).length ∧
+      (A ((Cl.getD c []).getD p 0 / 2) != ((Cl.getD c []).getD p 0 % 2 == 1)) ≠
+      (A ((Cl.getD c []).getD q 0 / 2) != ((Cl.getD c []).getD q 0 % 2 == 1)) := by
   rintro ⟨A, hA⟩
-  apply h
-  refine ⟨fun v => A (v - 1), ?_⟩
-  intro c hc
-  simp only [naeF, List.mem_append, List.mem_map] at hc
-  have key : ∀ d ∈ Cl, ∃ p q : Nat, p < d.length ∧ q < d.length ∧
-      (A (d.getD p 0 / 2) != (d.getD p 0 % 2 == 1)) = true ∧
-      (A (d.getD q 0 / 2) != (d.getD q 0 % 2 == 1)) = false := by
+  have key : ∀ d ∈ Cl, (∃ l ∈ d, lt A l = true) ∧ (∃ l ∈ d, lt A l = false) := by
     intro d hd
-    obtain ⟨i, hi, hdi⟩ := List.getElem_of_mem hd
-    obtain ⟨p, hp, q, hq, hne⟩ := hA i hi
-    have hg : Cl.getD i [] = d := by
-      rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hi]; simp [hdi]
-    rw [hg] at hp hq hne
-    cases hv : (A (d.getD p 0 / 2) != (d.getD p 0 % 2 == 1))
-    · rw [hv] at hne
-      refine ⟨q, p, hq, hp, ?_, hv⟩
-      revert hne; cases (A (d.getD q 0 / 2) != (d.getD q 0 % 2 == 1)) <;> simp
-    · rw [hv] at hne
-      refine ⟨p, q, hp, hq, hv, ?_⟩
-      revert hne; cases (A (d.getD q 0 / 2) != (d.getD q 0 % 2 == 1)) <;> simp
-  rcases hc with ⟨d, hd, rfl⟩ | ⟨d, hd, rfl⟩
-  · obtain ⟨p, q, hp, hq, h1, h2⟩ := key d hd
-    refine ⟨d.getD p 0 + 2, ?_, ?_⟩
-    · rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hp]
-      exact List.mem_map.mpr ⟨_, List.getElem_mem hp, rfl⟩
-    · rw [val_eq]; exact h1
-  · obtain ⟨p, q, hp, hq, h1, h2⟩ := key d hd
-    refine ⟨negL (d.getD q 0) + 2, ?_, ?_⟩
-    · rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hq]
-      exact List.mem_map.mpr ⟨_, List.getElem_mem hq, rfl⟩
-    · rw [val_neg, h2]; rfl
+    obtain ⟨c, hc, hcd⟩ := List.getElem_of_mem hd
+    obtain ⟨p, hp, q, hq, hne⟩ := hA c hc
+    have e : Cl.getD c [] = d := by
+      rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hc, Option.getD_some, hcd]
+    rw [e] at hp hq hne
+    rw [val_lt, val_lt] at hne
+    have mp : d.getD p 0 ∈ d := by
+      rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hp, Option.getD_some]
+      exact List.getElem_mem hp
+    have mq : d.getD q 0 ∈ d := by
+      rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem hq, Option.getD_some]
+      exact List.getElem_mem hq
+    cases h1 : lt A (d.getD p 0) <;> cases h2 : lt A (d.getD q 0) <;> rw [h1, h2] at hne
+    · exact absurd rfl hne
+    · exact ⟨⟨_, mq, h2⟩, ⟨_, mp, h1⟩⟩
+    · exact ⟨⟨_, mp, h1⟩, ⟨_, mq, h2⟩⟩
+    · exact absurd rfl hne
+  apply run_sound A steps (naeF Cl) _ hrun
+  intro D hD
+  rcases List.mem_append.mp hD with hD | hD
+  · exact (key D hD).1
+  · obtain ⟨d, hd, hdD⟩ := List.mem_map.mp hD
+    obtain ⟨l, hl, hf⟩ := (key d hd).2
+    rw [← hdD]
+    exact ⟨negl l, List.mem_map.mpr ⟨l, hl, rfl⟩, by rw [lt_negl, hf]; rfl⟩
 
 def clList : List (List Nat) := [[0, 2, 4], [6, 8, 10], [2, 8, 12], [0, 14, 16], [4, 12, 18], [2, 20, 22], [2, 24, 26], [4, 28, 30], [10, 22, 32], [10, 26, 18], [6, 14, 34], [6, 36, 38], [10, 40, 30], [42, 30, 34], [42, 14, 38], [42, 36, 24], [18, 44, 34], [18, 30, 38], [18, 14, 24], [16, 24, 10], [44, 30, 24], [22, 12, 30], [38, 20, 12], [38, 34, 10], [22, 40, 6], [30, 32, 8], [26, 40, 36], [12, 28, 32], [34, 24, 22]]
 
-theorem soundS (F : List (List Nat)) (fk : List Nat) (B W1 W2 : Nat)  (c0 : List Nat)
-    (h0 : feedL B W1 W2 1024 stop c0 (loadF F fk .nil) 0 false 0 0 0 = true)
-    : ¬ FormulaSat F := by
-  rintro ⟨a, ha⟩
-  have g0 := loadF_all a F fk (t := .nil) trivial ha
-  exact feedL_good a B W1 W2 1024 (stop_good a False) c0 _ _ false 0 0 0 g0 (by simp) h0
+def steps : List (List Nat × List Nat) := [([37, 39, 43, 45], [43, 40, 44, 10, 18, 45]),
+  ([35, 39, 43, 45], [44, 53, 46, 43, 10, 19, 58, 36, 22, 6, 52]),
+  ([39, 41, 43, 45], [45, 0, 12, 55, 30, 51, 23, 53, 7, 37, 33, 27, 58, 9, 31, 35, 5, 11, 50]),
+  ([7, 19, 11, 41], [44, 56, 33, 24, 28, 36, 59, 10]),
+  ([34, 38, 41, 43], [27, 45, 21, 42, 0, 15, 48, 32, 10, 41, 38, 29, 26, 35]),
+  ([41, 43, 45], [2, 0, 50, 47, 22]),
+  ([35, 38, 43, 45], [51, 48, 23]),
+  ([18, 34, 38, 45], [30, 24, 56, 35, 44, 57, 11, 34, 43]),
+  ([38, 43, 45], [2, 1, 31, 0, 46, 34, 52, 36, 14, 45, 42, 30, 39, 58, 33]),
+  ([19, 27, 39, 40], [55, 47, 21]),
+  ([43, 45], [4, 1, 53, 9, 8, 20, 36, 0, 28, 59, 45, 22, 40, 12, 35, 61, 47, 15]),
+  ([30, 18, 39, 42], [24, 63, 23, 20, 66, 26, 68, 46, 32, 16, 62]),
+  ([10, 6, 37, 31, 18], [21, 13, 67, 66, 36, 62, 16, 39, 48]),
+  ([6, 18, 37, 31], [0, 54, 37, 50, 63, 17, 40, 49]),
+  ([18, 39, 45], [3, 2, 63, 29, 54, 0]),
+  ([39, 45], [4, 0, 60, 61, 28]),
+  ([19, 45], [5, 0, 30, 61, 63, 39, 29, 44, 54, 66, 22, 38, 50]),
+  ([45], [6, 1, 31, 0, 34, 9, 66, 56, 32, 3]),
+  ([38, 31, 18], [0, 34, 60, 32, 57, 29, 4]),
+  ([6, 31, 18], [1, 35, 0, 71, 61, 5, 20, 34, 73, 76, 27]),
+  ([31, 18], [2, 36, 1, 72, 29, 0, 59, 38, 77, 55, 25, 28, 71, 74, 22]),
+  ([18], [3, 37, 0, 38, 41, 73, 78, 30, 42, 56, 72, 26]),
+  ([35, 30], [4, 0, 42, 69, 79, 43, 55, 29, 78, 30, 47, 74, 52, 36, 33, 66]),
+  ([11, 30], [5, 1, 43, 0, 36, 67, 70, 33, 61, 19, 49]),
+  ([30], [6, 2, 44, 71, 1, 34, 0, 36, 77, 45, 32, 57, 80, 31]),
+  ([39], [0, 3, 71]),
+  ([35, 7], [1, 0, 68, 65, 40]),
+  ([24, 34], [5, 2, 1, 50, 65, 55, 33, 77, 61, 49]),
+  ([34], [3, 6, 2, 51, 69, 66, 54, 0, 75, 72, 42]),
+  ([43], [0, 4, 71]),
+  ([7], [1, 3]),
+  ([14], [1, 5, 45]),
+  ([25], [0, 10, 79]),
+  ([23, 3], [8, 7, 83, 67, 55]),
+  ([22], [3, 9, 58, 75, 35, 42, 88]),
+  ([13], [0, 10, 85]),
+  ([3], [1, 2]),
+  ([26], [0, 4, 43]),
+  ([8], [1, 2, 40]),
+  ([11], [1, 17, 77]),
+  ([33], [1, 15, 94]),
+  ([16], [1, 8, 60]),
+  ([28], [1, 6, 69]),
+  ([1], [1, 11, 75]),
+  ([5], [1, 19, 80]),
+  ([], [1, 0, 8, 45])]
 
-set_option maxRecDepth 100000 in
-def c00 : List Nat := [0x12aca2b02fb699fa,0x1d2b02fb6997bb52,0x10f31558f9489aad,0x17352bbac0bedae9,0x1747e197e3173571,0x102b35525dc090e1,0x19301f885955ed69,0x12dd991a5702dae8,0x1ac37d666294672c,0x197046ab700c0bed,0x1914f11aad02fb68,0x113295cc515c0be8,0x15f00c0beda1f91b,0x17d68a519cb1a9bc,
-  0x19ae02aa5d570672,0x1efaadf0c0bed0cc,0x164278c8f14b068a,0x1340b295207c5973,0x1cc5563e4fdc9334,0x1dc12405219c832b,0x19d420491b132636,0x191b132958a6b021,0x1a0fc5f0c0be951f,0x136eb5f0c0be97c4,0x15efb4e7c302f565,0x102f0e2586ca670d,0x110f9f1f1194e7c3,0x19cea900c0521a1f,
-  0x17d00c052120410b,0x1844239d8f044ab4,0x14a7109d1f403014,0x1014102db32058f9,0x18d5279d14444403,0x1bd4103020945173,0x139ed192381e1579,0x1154103020349b0b,0x10200da7662afb0d,0x1575309285bd4103,0x1b840c0a451f8848,0x124e9ea143009947,0x119c99714310091a,0x15c51030242568b2,
-  0x102d28eb2f25a9a9,0x14091c90091ea0c9,0x1bc42406ca385280,0x10568b2143005645,0x11f6201a580c7018,0x11410050720c100f,0x104028218a040705,0x18c2984140344087,0x14ca100484d83080,0x11000c46c7080782,0x10009030801c2809,0x1001084]
-
-def c0 : List Nat := c00
-
-set_option maxRecDepth 1000000 in
-set_option maxHeartbeats 0 in
-theorem seg0 : feedL 6 6 6 1024 stop c0 (loadF (naeF clList) (keyList 1 (unpack 1 gapW)) .nil) 0 false 0 0 0 = true := by
-  decide +kernel
-
-theorem unsat : ¬ FormulaSat (naeF clList) :=
-  soundS _ (keyList 1 (unpack 1 gapW)) 6 6 6  c0 seg0
+theorem hrun : run (naeF clList) steps = true := by decide +kernel
 
 end PEqualNP.Outside.L_lib_26031
 
-theorem PEqualNP.Outside.L_lib_26031 : ∀ (Cl : List (List ℕ)),
+theorem PEqualNP.Outside.L_lib_26031 :
+∀ (Cl : List (List ℕ)),
   Cl = [[0, 2, 4], [6, 8, 10], [2, 8, 12], [0, 14, 16], [4, 12, 18], [2, 20, 22], [2, 24, 26], [4, 28, 30], [10, 22, 32], [10, 26, 18], [6, 14, 34], [6, 36, 38], [10, 40, 30], [42, 30, 34], [42, 14, 38], [42, 36, 24], [18, 44, 34], [18, 30, 38], [18, 14, 24], [16, 24, 10], [44, 30, 24], [22, 12, 30], [38, 20, 12], [38, 34, 10], [22, 40, 6], [30, 32, 8], [26, 40, 36], [12, 28, 32], [34, 24, 22]] →
   let naeL : List (List ℕ) → (ℕ → Bool) → ℕ → Prop := fun F A c =>
     ∃ p : ℕ, p < (F.getD c []).length ∧ ∃ q : ℕ, q < (F.getD c []).length ∧
@@ -204,4 +206,4 @@ theorem PEqualNP.Outside.L_lib_26031 : ∀ (Cl : List (List ℕ)),
   bad Cl := by
   intro Cl hCl naeL bad
   subst hCl
-  exact PEqualNP.Outside.L_lib_26031.bridge PEqualNP.Outside.L_lib_26031.clList PEqualNP.Outside.L_lib_26031.unsat
+  exact PEqualNP.Outside.L_lib_26031.bridge PEqualNP.Outside.L_lib_26031.clList PEqualNP.Outside.L_lib_26031.steps PEqualNP.Outside.L_lib_26031.hrun
