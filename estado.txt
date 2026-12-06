@@ -1,0 +1,862 @@
+upstream 5133443874 Land 3 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 919 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s3
+21:31:28 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+21:31:29 selecciona: reservadas primero instalado
+21:31:29 selecciona: aviso de fila reservada perdida instalado
+21:31:29 selecciona: solo filas libres instalado
+21:31:29 selecciona: reservadas se rehacen instalado
+21:31:29 selecciona: aviso de ola instalado
+21:31:29 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+21:31:29 funde_avisos: arrancado 1691
+21:31:29 selecciona: carriles sin reserva instalado
+21:31:29 via_r: arrancado 1692
+vigia hasta 09:11:27
+21:31:33 nuevos 162207 162205 162189 
+21:33:06 nuevos 162223 
+21:35:25 nuevos 162235 162233 
+21:38:14 nuevos 162248 
+21:38:38 nuevos 162251 
+21:40:16 nuevos 162259 
+21:41:00 nuevos 162261 
+21:41:23 nuevos 162263 25157 
+21:43:47 nuevos 162275 
+21:44:33 nuevos 162279 
+21:44:54 nuevos 162282 
+21:45:15 nuevos 162283 
+21:46:40 nuevos 162295 
+21:47:47 nuevos 162301 
+21:52:10 nuevos 162326 162319 162316 
+21:53:19 nuevos 162330 
+21:55:37 nuevos 162343 
+21:55:40 nuevos 162334 
+21:58:27 nuevos 162352 
+21:58:53 nuevos 162350 
+22:00:30 nuevos 162361 
+22:01:16 nuevos 162345 
+22:01:34 nuevos 162305 
+22:01:38 nuevos 162373 
+22:04:00 nuevos 162382 
+22:04:47 nuevos 162386 
+22:05:09 nuevos 162391 
+22:05:29 nuevos 162392 
+22:06:53 nuevos 162398 
+22:08:00 nuevos 162404 
+22:12:23 nuevos 162421 162416 162414 
+22:13:32 nuevos 162408 
+22:15:53 nuevos 162443 162442 
+22:18:42 nuevos 162459 
+22:19:05 nuevos 162453 
+22:20:45 nuevos 162468 
+22:21:29 nuevos 162471 
+22:21:49 nuevos 162474 
+22:21:52 nuevos 162464 
+22:24:13 nuevos 162479 
+22:24:59 nuevos 162451 
+22:25:23 nuevos 162487 
+22:25:41 nuevos 162438 
+22:28:32 nuevos 162500 
+22:29:34 nuevos 162508 
+22:32:37 nuevos 162516 162512 
+22:34:14 nuevos 162534 
+22:34:38 nuevos 162536 
+22:36:06 nuevos 162542 162539 
+22:38:57 nuevos 162552 
+22:39:17 nuevos 162551 
+22:41:00 nuevos 162559 
+22:41:44 nuevos 162558 
+22:42:01 nuevos 162568 
+22:42:05 nuevos 162549 
+22:44:26 nuevos 162572 
+22:45:11 nuevos 162584 
+22:45:38 nuevos 162571 
+22:46:35 nuevos 162590 
+22:48:47 nuevos 162593 
+22:49:48 nuevos 162603 
+22:52:50 nuevos 162616 162615 
+22:54:28 nuevos 162632 
+22:54:52 nuevos 162634 
+22:56:20 nuevos 162641 162629 
+22:59:09 nuevos 162651 
+22:59:31 nuevos 162644 
+23:01:14 nuevos 162668 
+23:01:58 nuevos 162676 
+23:02:16 nuevos 162678 162674 
+23:04:40 nuevos 162694 
+23:05:24 nuevos 162700 
+23:05:52 nuevos 162699 
+23:06:48 nuevos 162707 
+23:09:01 nuevos 162718 
+23:10:01 nuevos 162727 
+23:13:03 nuevos 162744 162740 
+23:14:41 nuevos 162753 
+23:15:04 nuevos 162751 
+23:16:35 nuevos 162763 162762 
+23:19:26 nuevos 162774 
+23:19:44 nuevos 162771 
+23:21:28 nuevos 162785 
+23:22:11 nuevos 162784 
+23:22:31 nuevos 162783 162737 
+23:24:53 nuevos 162799 
+23:25:39 nuevos 162803 
+23:26:05 nuevos 162806 
+23:27:03 nuevos 162801 
+23:29:17 nuevos 162814 
+23:30:35 nuevos 162825 
+23:33:16 nuevos 162830 162829 
+23:34:55 nuevos 162828 
+23:35:16 nuevos 162827 
+23:36:50 nuevos 162851 162848 
+23:39:39 nuevos 162863 
+23:40:01 nuevos 162862 
+23:41:41 nuevos 162871 
+23:42:26 nuevos 162870 
+23:42:43 nuevos 162881 162852 
+23:45:08 nuevos 162899 
+23:45:52 nuevos 162898 
+23:46:20 nuevos 162889 
+23:47:16 nuevos 162885 
+23:49:30 nuevos 162920 
+23:50:49 nuevos 994964 
+23:51:09 nuevos 994942 
+23:51:13 nuevos 994931 
+23:51:18 nuevos 994905 
+23:51:24 nuevos 994883 
+23:51:41 nuevos 994868 
+23:51:46 nuevos 994846 
+23:51:54 nuevos 994829 
+23:52:36 nuevos 994802 
+23:52:48 nuevos 990602 
+23:52:51 nuevos 990586 
+23:53:21 nuevos 990569 
+23:53:30 nuevos 990553 990536 
+23:53:46 nuevos 990519 
+23:53:49 nuevos 990502 
+23:53:54 nuevos 990488 
+23:53:57 nuevos 990478 
+23:54:03 nuevos 990464 990447 
+23:54:07 nuevos 990420 
+23:54:10 nuevos 990413 
+23:54:33 nuevos 990390 
+23:54:36 nuevos 990359 
+23:54:44 nuevos 990317 
+23:54:51 nuevos 990287 
+23:55:08 nuevos 990270 
+23:55:17 nuevos 990251 
+23:55:20 nuevos 990213 
+23:55:31 nuevos 990181 
+23:55:34 nuevos 990154 
+23:55:41 nuevos 990139 
+23:55:44 nuevos 990103 
+23:55:47 nuevos 162959 162958 
+23:55:55 nuevos 162953 
+23:56:18 nuevos 162950 
+23:56:30 nuevos 162935 
+23:57:08 nuevos 162884 
+23:58:01 nuevos 162970 
+23:59:55 nuevos 162977 
+00:00:18 nuevos 162982 
+00:01:55 nuevos 162987 
+00:02:40 nuevos 162986 
+00:02:58 nuevos 162975 162973 
+00:05:22 nuevos 163000 
+00:06:08 nuevos 163012 
+00:06:35 nuevos 163011 
+00:07:32 nuevos 163023 
+00:09:44 nuevos 163035 
+00:16:01 nuevos 163068 
+00:16:04 nuevos 163065 
+00:16:09 nuevos 163064 
+00:16:35 nuevos 163069 
+00:16:43 nuevos 163062 
+00:17:21 nuevos 163075 
+00:18:17 nuevos 163084 
+00:20:08 nuevos 163090 
+00:20:32 nuevos 163097 
+00:22:10 nuevos 163104 
+00:22:54 nuevos 163113 
+00:23:12 nuevos 163115 163112 
+00:25:38 nuevos 163101 
+00:26:21 nuevos 163138 
+00:26:48 nuevos 163100 
+00:27:47 nuevos 163088 
+00:29:58 nuevos 163157 
+00:36:15 nuevos 163188 163186 
+00:36:25 nuevos 163190 
+00:36:49 nuevos 163185 
+00:36:55 nuevos 163183 
+00:37:36 nuevos 163194 
+00:38:32 nuevos 163181 
+00:40:21 nuevos 163199 
+00:40:45 nuevos 163180 
+00:42:23 nuevos 163212 
+00:43:08 nuevos 163210 
+00:43:28 nuevos 163208 163179 
+00:45:51 nuevos 163228 
+00:46:33 nuevos 163176 
+00:47:01 nuevos 163175 
+00:48:01 nuevos 163246 
+00:50:11 nuevos 163257 
+00:56:29 nuevos 163295 163293 
+00:56:38 nuevos 163287 
+00:57:01 nuevos 163283 
+00:57:07 nuevos 163275 
+00:57:49 nuevos 163271 
+00:58:45 nuevos 163263 
+01:00:36 nuevos 163310 
+01:00:59 nuevos 163261 
+01:02:36 nuevos 163327 
+01:03:23 nuevos 163328 
+01:03:43 nuevos 163320 163256 
+01:06:06 nuevos 996001 
+01:06:09 nuevos 163342 
+01:06:47 nuevos 163346 
+01:07:17 nuevos 991284 
+01:07:31 nuevos 991364 
+01:07:33 nuevos 991328 
+01:08:02 nuevos 991322 
+01:08:15 nuevos 991295 
+01:08:21 nuevos 991261 
+01:08:35 nuevos 996007 991247 
+01:08:43 nuevos 991225 
+01:08:51 nuevos 991203 
+01:08:58 nuevos 991190 
+01:10:27 nuevos 991162 
+01:10:32 nuevos 991144 
+01:10:38 nuevos 991108 
+01:10:53 nuevos 991092 
+01:10:56 nuevos 991067 
+01:11:07 nuevos 991037 
+01:11:09 nuevos 991027 
+01:11:35 nuevos 991009 
+01:11:45 nuevos 990987 
+01:11:58 nuevos 996013 
+01:12:04 nuevos 990959 
+01:12:16 nuevos 990930 
+01:12:57 nuevos 996014 
+01:16:44 nuevos 996018 990907 
+01:16:51 nuevos 990896 990867 990840 
+01:16:56 nuevos 990815 
+01:16:59 nuevos 990801 
+01:17:02 nuevos 990782 
+01:17:06 nuevos 990747 
+01:17:08 nuevos 990735 
+01:17:13 nuevos 990712 990674 
+01:17:16 nuevos 990641 
+01:17:22 nuevos 163380 163373 
+01:17:24 nuevos 163366 
+01:17:27 nuevos 163365 
+01:17:30 nuevos 163361 
+01:18:06 nuevos 163393 
+01:18:58 nuevos 996021 
+01:20:49 nuevos 996025 
+01:21:13 nuevos 163409 
+01:22:49 nuevos 163415 
+01:23:37 nuevos 163414 
+01:23:57 nuevos 163402 
+01:24:13 nuevos 163423 
+01:26:22 nuevos 163429 
+01:27:02 nuevos 163433 
+01:28:46 nuevos 163447 
+01:32:25 nuevos 163468 
+01:33:12 nuevos 163473 
+01:37:36 nuevos 163501 163494 
+01:37:40 nuevos 163503 163492 
+01:37:43 nuevos 163481 
+01:38:21 nuevos 163508 
+01:39:23 nuevos 163514 
+01:41:27 nuevos 163523 
+01:42:35 nuevos 163522 
+01:43:03 nuevos 163520 
+01:43:50 nuevos 163519 
+01:44:10 nuevos 163471 
+01:44:27 nuevos 163460 
+01:46:35 nuevos 163538 
+01:48:01 nuevos 163554 
+01:49:06 nuevos 163560 
+01:52:41 nuevos 163576 
+01:53:27 nuevos 163581 
+01:57:49 nuevos 163602 163596 
+01:57:54 nuevos 163595 163583 
+01:57:57 nuevos 163580 
+01:58:36 nuevos 163570 
+01:59:39 nuevos 163614 
+02:01:41 nuevos 163622 
+02:02:49 nuevos 163629 
+02:03:19 nuevos 163632 
+02:04:05 nuevos 163631 
+02:04:24 nuevos 163625 
+02:04:40 nuevos 163624 
+02:06:49 nuevos 163643 
+02:08:14 nuevos 163657 
+02:09:19 nuevos 163618 
+02:12:57 nuevos 163687 
+02:13:40 nuevos 163692 
+02:18:03 nuevos 163726 163721 
+02:18:06 nuevos 163717 163707 
+02:18:09 nuevos 163706 
+02:18:51 nuevos 163727 
+02:19:54 nuevos 163704 
+02:21:54 nuevos 163750 
+02:23:04 nuevos 163748 
+02:23:34 nuevos 163740 
+02:24:19 nuevos 163761 
+02:24:38 nuevos 163686 
+02:24:54 nuevos 163685 
+02:27:01 nuevos 163779 
+02:28:27 nuevos 163786 
+02:29:37 nuevos 163789 
+02:33:11 nuevos 163806 
+02:33:53 nuevos 163816 
+02:38:16 nuevos 163839 163837 
+02:38:19 nuevos 163830 163829 
+02:38:22 nuevos 163826 
+02:39:04 nuevos 163844 
+02:40:08 nuevos 163850 
+02:42:07 nuevos 163858 
+02:43:16 nuevos 163864 
+02:43:48 nuevos 163866 
+02:44:35 nuevos 163862 
+02:44:53 nuevos 163875 
+02:45:08 nuevos 163847 
+02:47:14 nuevos 163882 
+02:48:41 nuevos 163891 
+02:49:49 nuevos 163878 
+02:53:26 nuevos 163908 
+02:54:06 nuevos 163918 
+02:58:29 nuevos 163943 
+02:58:31 nuevos 163939 163933 163929 
+02:58:34 nuevos 163925 
+02:59:20 nuevos 163924 
+03:00:21 nuevos 163952 
+03:02:20 nuevos 163958 
+03:03:31 nuevos 163968 
+03:04:03 nuevos 163967 
+03:04:50 nuevos 163956 
+03:05:07 nuevos 163950 
+03:05:21 nuevos 163949 
+03:07:26 nuevos 163985 
+03:08:54 nuevos 163983 
+03:10:04 nuevos 164000 
+03:13:39 nuevos 164015 
+03:14:22 nuevos 164019 
+03:18:44 nuevos 164040 164036 
+03:18:47 nuevos 164035 164030 164026 
+03:19:33 nuevos 164045 
+03:20:34 nuevos 164047 
+03:22:35 nuevos 164055 
+03:23:45 nuevos 164067 
+03:24:17 nuevos 164024 
+03:25:05 nuevos 164010 
+03:25:20 nuevos 164008 
+03:26:22 nuevos 164080 
+03:27:39 nuevos 164086 
+03:29:10 nuevos 164094 
+03:30:17 nuevos 164092 
+03:33:54 nuevos 164128 
+03:34:37 nuevos 164124 
+03:38:58 nuevos 164151 164150 
+03:39:02 nuevos 164148 164143 164140 
+03:39:50 nuevos 164139 
+03:40:50 nuevos 164117 
+03:42:47 nuevos 164172 
+03:43:59 nuevos 164183 
+03:44:31 nuevos 164184 
+03:45:19 nuevos 164182 
+03:45:34 nuevos 164190 
+03:46:35 nuevos 164195 
+03:47:51 nuevos 164200 
+03:49:24 nuevos 164207 
+03:50:31 nuevos 164206 
+03:54:07 nuevos 164227 
+03:54:50 nuevos 164220 
+03:59:13 nuevos 164246 164243 
+03:59:15 nuevos 164242 164239 
+03:59:51 nuevos 164251 
+04:00:36 nuevos 164256 
+04:01:23 nuevos 164260 
+04:02:59 nuevos 164262 
+04:04:13 nuevos 164274 
+04:04:44 nuevos 164276 
+04:05:33 nuevos 164272 
+04:05:48 nuevos 164271 
+04:06:48 nuevos 164291 
+04:08:06 nuevos 164293 
+04:09:38 nuevos 164307 
+04:10:45 nuevos 164313 
+04:14:20 nuevos 164339 
+04:15:04 nuevos 164328 
+04:19:27 nuevos 164364 164358 164354 
+04:19:30 nuevos 164353 
+04:20:09 nuevos 164327 
+04:20:49 nuevos 164319 
+04:21:39 nuevos 164379 
+04:23:12 nuevos 164318 
+04:25:37 nuevos 164394 
+04:26:03 nuevos 164396 
+04:27:22 nuevos 164399 
+04:28:06 nuevos 164402 
+04:28:30 nuevos 164404 
+04:28:53 nuevos 164406 
+04:29:53 nuevos 164408 
+04:30:59 nuevos 164413 
+04:34:35 nuevos 164426 
+04:35:19 nuevos 164421 
+04:39:42 nuevos 164442 164441 164440 164428 
+04:40:24 nuevos 164415 
+04:41:04 nuevos 164450 
+04:41:52 nuevos 164451 
+04:43:30 nuevos 164458 
+04:45:51 nuevos 164469 
+04:46:17 nuevos 164474 
+04:47:37 nuevos 164479 
+04:48:18 nuevos 164476 
+04:48:44 nuevos 164465 
+04:49:07 nuevos 164457 
+04:50:07 nuevos 164449 
+04:51:14 nuevos 164498 
+04:54:50 nuevos 164511 
+04:55:32 nuevos 164508 
+04:59:54 nuevos 164535 164534 
+04:59:57 nuevos 164530 164525 
+05:00:38 nuevos 164505 
+05:01:19 nuevos 164540 
+05:02:06 nuevos 164494 
+05:03:43 nuevos 164544 
+05:06:04 nuevos 164556 
+05:06:29 nuevos 164554 
+05:07:51 nuevos 164565 
+05:08:32 nuevos 164576 
+05:08:56 nuevos 164553 
+05:09:23 nuevos 164551 
+05:10:24 nuevos 164586 
+05:11:28 nuevos 164590 
+05:15:02 nuevos 164610 
+05:15:46 nuevos 164600 
+05:20:09 nuevos 164634 164631 164627 
+05:20:14 nuevos 164625 
+05:20:52 nuevos 164640 
+05:21:32 nuevos 164642 
+05:22:22 nuevos 164621 
+05:23:55 nuevos 164660 
+05:26:17 nuevos 164674 
+05:26:42 nuevos 164679 
+05:28:07 nuevos 164688 
+05:28:46 nuevos 164673 
+05:29:10 nuevos 164695 
+05:29:38 nuevos 164655 
+05:30:36 nuevos 164703 
+05:31:42 nuevos 164709 
+05:35:18 nuevos 164730 
+05:36:00 nuevos 164736 
+05:40:22 nuevos 164758 164751 164745 
+05:40:29 nuevos 164744 
+05:41:05 nuevos 164739 
+05:41:46 nuevos 164729 
+05:42:37 nuevos 164728 
+05:44:09 nuevos 164778 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-164553 NO_APARECE_EN_LISTA 1211 | visto 05:08:56 | T busca 05:08:57 ; T compilado 05:09:01
+marcas L-meta-164551 NO_APARECE_EN_LISTA 1212 | visto 05:09:23 | T busca 05:09:26 ; T compilado 05:09:30
+marcas L-meta-164586 NO_APARECE_EN_LISTA 1211 | visto 05:10:24 | T busca 05:10:25 ; T compilado 05:10:29
+marcas L-meta-164590 NO_APARECE_EN_LISTA 1212 | visto 05:11:28 | T busca 05:11:29 ; T compilado 05:11:33
+marcas L-meta-164610 NO_APARECE_EN_LISTA 1211 | visto 05:15:02 | T busca 05:15:04 ; T compilado 05:15:08
+marcas L-meta-164600 NO_APARECE_EN_LISTA 1211 | visto 05:15:46 | T busca 05:15:47 ; T compilado 05:15:51
+marcas L-meta-164634 NO_APARECE_EN_LISTA 1211 | visto 05:20:09 | T busca 05:20:11 ; T compilado 05:20:15
+marcas L-meta-164631 NO_APARECE_EN_LISTA 1211 | visto 05:20:09 | T busca 05:20:11 ; T compilado 05:20:15
+marcas L-meta-164627 NO_APARECE_EN_LISTA 1211 | visto 05:20:09 | T busca 05:20:11 ; T compilado 05:20:15
+marcas L-meta-164625 NO_APARECE_EN_LISTA 1210 | visto 05:20:14 | T busca 05:20:16 ; T compilado 05:20:20
+marcas L-meta-164640 NO_APARECE_EN_LISTA 1211 | visto 05:20:52 | T busca 05:20:54 ; T compilado 05:20:58
+marcas L-meta-164642 NO_APARECE_EN_LISTA 1211 | visto 05:21:32 | T busca 05:21:33 ; T compilado 05:21:37
+marcas L-meta-164621 NO_APARECE_EN_LISTA 1212 | visto 05:22:22 | T busca 05:22:24 ; T compilado 05:22:29
+marcas L-meta-164660 NO_APARECE_EN_LISTA 1211 | visto 05:23:55 | T busca 05:23:58 ; T compilado 05:24:02
+prs_rec cache 338 PR; refrescada hace 51 s; cubre 18051 s
+tok_app si, le quedan 792 s
+pr_abiertas: lee con la App instalado
+selecciona: reparto por hash ya estaba
+rol: ya estaba s3
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1691
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1692
+05:45:03 caliente: paquete 609f125012af valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+05:46:32 nuevos 164791 
+05:46:55 nuevos 164795 
+05:48:22 nuevos 164805 
+05:48:58 nuevos 164808 
+05:49:25 nuevos 164811 
+05:49:51 nuevos 164816 
+05:50:49 nuevos 164821 
+05:51:55 nuevos 164823 
+05:55:32 nuevos 164847 
+05:56:17 nuevos 164851 
+05:59:20 caliente: reparto 3/4
+06:00:36 nuevos 164879 164872 164870 
+06:00:41 nuevos 164866 
+06:01:20 nuevos 164885 
+06:01:58 nuevos 164887 
+06:02:50 nuevos 164893 
+06:04:25 caliente: reparto 3/5
+06:04:25 nuevos 164900 
+06:06:46 nuevos 164907 
+06:07:10 nuevos 164898 
+06:08:36 nuevos 164897 
+06:09:14 nuevos 164889 
+06:09:38 nuevos 164881 
+06:10:06 nuevos 164921 
+06:11:04 nuevos 164926 
+06:12:07 nuevos 164930 
+06:15:46 nuevos 164945 
+06:16:31 nuevos 164940 
+06:20:48 nuevos 164974 164970 
+06:20:50 nuevos 164959 
+06:20:53 nuevos 164955 
+06:21:35 nuevos 164979 
+06:22:14 nuevos 164977 
+06:23:05 nuevos 164987 
+06:24:40 nuevos 164990 
+06:27:01 nuevos 165004 
+06:27:24 nuevos 165009 
+06:28:49 nuevos 165015 
+06:29:28 nuevos 165020 
+06:29:52 nuevos 165022 
+06:30:22 nuevos 165025 
+06:31:19 nuevos 165013 
+06:32:21 nuevos 165037 
+06:36:01 nuevos 165057 
+06:36:46 nuevos 165060 
+06:41:03 nuevos 165088 165083 165071 
+06:41:06 nuevos 165070 
+06:41:49 nuevos 165092 
+06:42:27 nuevos 165095 
+06:43:19 nuevos 165099 
+06:44:54 nuevos 165106 
+06:47:14 nuevos 165119 
+06:47:39 nuevos 165115 
+06:49:05 nuevos 165129 
+06:49:43 nuevos 165131 
+06:50:05 nuevos 165133 
+06:50:37 nuevos 165127 
+06:51:31 nuevos 165113 
+06:52:35 nuevos 165146 
+06:56:14 nuevos 165160 
+06:57:02 nuevos 165166 
+07:01:15 nuevos 165179 165175 165164 
+07:01:18 nuevos 165159 
+07:02:01 nuevos 165150 
+07:02:40 nuevos 165184 
+07:03:35 nuevos 165183 
+07:05:08 nuevos 165193 
+07:07:29 nuevos 165203 
+07:07:52 nuevos 165204 
+07:09:18 nuevos 165212 
+07:09:57 nuevos 165214 
+07:10:19 nuevos 165198 
+07:10:49 nuevos 165190 
+07:11:43 nuevos 165187 
+07:13:55 nuevos 165232 
+07:16:50 nuevos 165247 
+07:17:15 nuevos 165249 
+07:21:32 nuevos 165267 165260 165258 
+07:23:41 nuevos 165288 
+07:24:50 nuevos 165294 
+07:25:11 nuevos 165295 
+07:25:32 nuevos 165298 165297 
+07:27:42 nuevos 165304 
+07:28:05 nuevos 165301 
+07:29:32 nuevos 165311 
+07:30:13 nuevos 165317 
+07:41:39 nuevos 165341 
+07:44:40 nuevos 165345 
+07:45:01 nuevos 165347 
+07:45:23 nuevos 165348 
+07:47:34 nuevos 165360 
+07:48:43 nuevos 165365 
+07:49:04 nuevos 165367 165366 
+07:49:51 nuevos 165370 
+07:50:56 nuevos 165376 
+07:51:19 nuevos 165379 
+07:52:06 nuevos 165383 
+07:53:12 nuevos 165388 
+07:53:38 nuevos 165392 
+07:55:28 nuevos 165402 
+07:57:20 nuevos 165415 
+07:58:07 nuevos 165419 
+07:58:51 nuevos 165423 
+08:01:52 nuevos 165434 
+08:04:53 nuevos 165450 
+08:05:15 nuevos 165442 
+08:05:40 nuevos 165430 
+08:07:46 nuevos 165462 
+08:08:59 nuevos 165466 
+08:09:18 nuevos 165457 165429 
+08:10:08 nuevos 165471 
+08:11:09 nuevos 165474 
+08:11:31 nuevos 165428 
+08:12:21 nuevos 165480 
+08:13:26 nuevos 165484 
+08:14:01 nuevos 165488 
+08:15:41 nuevos 165495 
+08:18:53 nuevos 165507 
+08:21:10 nuevos 165513 
+08:22:36 nuevos 165517 
+08:23:57 nuevos 165521 
+08:25:09 nuevos 165525 
+08:25:33 nuevos 165528 
+08:25:58 nuevos 165529 
+08:28:01 nuevos 165539 
+08:29:11 nuevos 165536 
+08:29:30 nuevos 165532 
+08:30:20 nuevos 165549 
+08:32:34 nuevos 165561 
+08:32:58 nuevos 165564 
+08:34:11 nuevos 165569 
+08:34:51 nuevos 165574 
+08:35:38 nuevos 165578 
+08:36:05 nuevos 165581 
+08:36:26 nuevos 165582 
+08:39:10 nuevos 165593 
+08:41:25 nuevos 165605 
+08:42:50 nuevos 165618 
+08:44:15 nuevos 165615 
+08:45:26 nuevos 165632 
+08:45:47 nuevos 165629 
+08:46:12 nuevos 165590 
+08:48:16 nuevos 165644 
+08:49:26 nuevos 165649 
+08:49:44 nuevos 165639 
+08:50:32 nuevos 165654 
+08:52:47 nuevos 165663 
+08:53:12 nuevos 165659 
+08:54:24 nuevos 165657 
+08:55:03 nuevos 165672 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-165513 NO_APARECE_EN_LISTA 1212 | visto 08:21:10 | T busca 08:21:13 ; T compilado 08:21:17
+marcas L-meta-165517 NO_APARECE_EN_LISTA 1212 | visto 08:22:36 | T busca 08:22:38 ; T compilado 08:22:43
+marcas L-meta-165521 NO_APARECE_EN_LISTA 1211 | visto 08:23:57 | T busca 08:23:59 ; T compilado 08:24:03
+marcas L-meta-165525 NO_APARECE_EN_LISTA 1211 | visto 08:25:09 | T busca 08:25:11 ; T compilado 08:25:15
+marcas L-meta-165528 NO_APARECE_EN_LISTA 1211 | visto 08:25:33 | T busca 08:25:36 ; T compilado 08:25:40
+marcas L-meta-165529 NO_APARECE_EN_LISTA 1211 | visto 08:25:58 | T busca 08:26:00 ; T compilado 08:26:04
+marcas L-meta-165539 NO_APARECE_EN_LISTA 1211 | visto 08:28:01 | T busca 08:28:02 ; T compilado 08:28:06
+marcas L-meta-165536 NO_APARECE_EN_LISTA 1211 | visto 08:29:11 | T busca 08:29:14 ; T compilado 08:29:18
+marcas L-meta-165532 NO_APARECE_EN_LISTA 1211 | visto 08:29:30 | T busca 08:29:32 ; T compilado 08:29:36
+marcas L-meta-165549 NO_APARECE_EN_LISTA 1211 | visto 08:30:20 | T busca 08:30:21 ; T compilado 08:30:25
+marcas L-meta-165561 NO_APARECE_EN_LISTA 1212 | visto 08:32:34 | T busca 08:32:35 ; T compilado 08:32:40
+marcas L-meta-165564 NO_APARECE_EN_LISTA 1212 | visto 08:32:58 | T busca 08:33:00 ; T compilado 08:33:04
+marcas L-meta-165569 NO_APARECE_EN_LISTA 1212 | visto 08:34:11 | T busca 08:34:13 ; T compilado 08:34:17
+marcas L-meta-165574 NO_APARECE_EN_LISTA 1211 | visto 08:34:51 | T busca 08:34:52 ; T compilado 08:34:56
+prs_rec cache 252 PR; refrescada hace 16 s; cubre 18016 s
+tok_app si, le quedan 1020 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s3
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1691
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1692
+08:55:22 caliente: paquete cdf6193a8c3b valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+08:55:50 nuevos 165637 
+08:57:06 nuevos 165683 
+08:59:06 nuevos 165692 
+08:59:25 nuevos 165693 
+09:01:38 nuevos 165700 
+09:03:54 nuevos 165715 
+09:04:29 nuevos 165716 
+09:05:41 nuevos 165722 
+09:07:19 nuevos 165728 
+09:09:31 caliente: reparto 1/3
+09:09:32 nuevos 165736 165733 
+09:09:40 nuevos 165730 
+09:09:58 nuevos 165739 
+09:10:47 nuevos 165727 
+
+== 09:10:56 RES
+    595 NO_APARECE_EN_LISTA
+      2 NO_VIVO_O_PR_EN_GAPS
+     62 SIMULACRO_OK
+L-meta-165574	NO_APARECE_EN_LISTA	1211
+L-meta-165578	NO_APARECE_EN_LISTA	1211
+L-meta-165581	NO_APARECE_EN_LISTA	1211
+L-meta-165582	NO_APARECE_EN_LISTA	1211
+L-meta-165593	NO_APARECE_EN_LISTA	1211
+L-meta-165605	NO_APARECE_EN_LISTA	1212
+L-meta-165618	NO_APARECE_EN_LISTA	1212
+L-meta-165615	NO_APARECE_EN_LISTA	1211
+L-meta-165632	NO_APARECE_EN_LISTA	1212
+L-meta-165629	NO_APARECE_EN_LISTA	1211
+L-meta-165590	NO_APARECE_EN_LISTA	1211
+L-meta-165644	NO_APARECE_EN_LISTA	1212
+L-meta-165649	NO_APARECE_EN_LISTA	1211
+L-meta-165639	NO_APARECE_EN_LISTA	1212
+L-meta-165654	NO_APARECE_EN_LISTA	1211
+== PUSH_ERR
+== GEN
+      2 STATUS NO id
+      2 STATUS NO un
+      5 STATUS OK 19
+      2 STATUS OK 99
+      3 STATUS OK K=
+      2 STATUS OK L_
+      2 STATUS OK M=
+     22 STATUS OK V=
+      2 STATUS OK b=
+      2 STATUS OK do
+      2 STATUS OK id
+      2 STATUS OK m=
+      4 STATUS OK mi
+      2 STATUS OK mo
+      4 STATUS OK n=
+      3 STATUS OK ne
+      1 STATUS OK po
+      2 STATUS OK pr
+      3 STATUS OK si
+      3 STATUS OK su
+    609 STATUS OK te
+      2 STATUS OK un
+09:09:32	165733	STATUS OK testigo6 L-meta-165733 K=7 puertas=5 bytes=10190 /pq/trabajo/gen/L_meta_165733.lean testigo6	0
+09:09:33	165736	STATUS OK testigo6 L-meta-165736 K=6 puertas=5 bytes=10178 /pq/trabajo/gen/L_meta_165736.lean testigo6	1
+09:09:42	165730	STATUS OK testigo6 L-meta-165730 K=8 puertas=6 bytes=10199 /pq/trabajo/gen/L_meta_165730.lean testigo6	2
+09:09:58	165739	STATUS OK testigo6 L-meta-165739 K=5 puertas=5 bytes=10181 /pq/trabajo/gen/L_meta_165739.lean testigo6	0
+09:10:49	165727	STATUS OK testigo6 L-meta-165727 K=8 puertas=6 bytes=10214 /pq/trabajo/gen/L_meta_165727.lean testigo6	2
