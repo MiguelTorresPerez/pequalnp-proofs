@@ -1,0 +1,189 @@
+upstream ccfc48da05 Land 4 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 795 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+16:05:44 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 1.5 s
+16:05:46 selecciona: reservadas primero instalado
+16:05:46 selecciona: aviso de fila reservada perdida instalado
+16:05:46 selecciona: solo filas libres instalado
+16:05:46 selecciona: reservadas se rehacen instalado
+16:05:46 selecciona: aviso de ola instalado
+16:05:46 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+16:05:46 funde_avisos: arrancado 1638
+16:05:46 selecciona: carriles sin reserva instalado
+16:05:46 via_r: arrancado 1639
+vigia hasta 17:55:43
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '/pq/pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba x1
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1638
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1639
+precompila lanzado 1798
+16:05:55 caliente: paquete f860796fbfd7 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+16:05:55 nuevos 12104 
+16:19:09 nuevos 993754 993739 993723 
+16:19:30 nuevos 994600 994560 994546 994525 994484 
+16:19:33 nuevos 994461 
+16:20:04 nuevos 994437 994420 994386 
+16:20:07 nuevos 994366 994337 
+16:20:13 nuevos 994286 
+16:20:16 nuevos 994235 994204 994176 
+16:20:28 nuevos 994161 
+16:20:34 nuevos 994138 
+16:20:54 nuevos 994102 
+16:20:57 nuevos 994059 994031 
+16:21:17 nuevos 994014 993986 
+16:21:22 nuevos 993949 
+16:21:25 nuevos 993932 993905 
+16:21:28 nuevos 993879 
+16:21:31 nuevos 993862 
+16:21:40 nuevos 993842 
+16:21:43 nuevos 993810 
+16:21:48 nuevos 993792 
+
+== 16:35:55 RES
+     31 SIMULACRO_OK
+L-meta-994102	SIMULACRO_OK	20
+L-meta-994031	SIMULACRO_OK	18
+L-meta-994161	SIMULACRO_OK	41
+L-meta-994059	SIMULACRO_OK	25
+L-meta-993986	SIMULACRO_OK	6
+L-meta-993949	SIMULACRO_OK	5
+L-meta-993862	SIMULACRO_OK	8
+L-meta-993932	SIMULACRO_OK	14
+L-meta-994138	SIMULACRO_OK	65
+L-meta-993842	SIMULACRO_OK	7
+L-meta-993792	SIMULACRO_OK	6
+L-meta-993905	SIMULACRO_OK	29
+L-meta-993810	SIMULACRO_OK	17
+L-meta-994014	SIMULACRO_OK	47
+L-meta-994366	SIMULACRO_OK	150
+== PUSH_ERR
+== GEN
+      1 STATUS NO fi
+      1 STATUS NO id
+      1 STATUS NO un
+      2 STATUS OK 19
+      1 STATUS OK 99
+      1 STATUS OK K=
+      1 STATUS OK L_
+      1 STATUS OK M=
+     10 STATUS OK V=
+      1 STATUS OK b=
+      1 STATUS OK do
+      1 STATUS OK id
+      1 STATUS OK m=
+      2 STATUS OK mi
+      1 STATUS OK mo
+      2 STATUS OK n=
+      1 STATUS OK ne
+      1 STATUS OK pr
+      1 STATUS OK si
+      1 STATUS OK su
+      1 STATUS OK te
+      1 STATUS OK un
+16:21:28	993879	STATUS NO id listacol	0
+16:21:31	993862	STATUS OK 19 puertas 0.00 s lado9	0
+16:21:40	993842	STATUS OK 19 puertas 0.00 s lado9	0
+16:21:45	993810	STATUS OK K=20 puertas=18 not=1 bytes=207862 t=2.7s halla6	2
+16:21:48	993792	STATUS OK dosnot6 L-meta-993792 cadena=0/16/17/19 bytes=14431 /pq/trabajo/gen/L_meta_993792.lean dosnot6	0
