@@ -1,0 +1,397 @@
+upstream 5133443874 Land 3 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1156 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s2
+21:29:54 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 3.3 s
+21:29:58 selecciona: reservadas primero instalado
+21:29:58 selecciona: aviso de fila reservada perdida instalado
+21:29:58 selecciona: solo filas libres instalado
+21:29:58 selecciona: reservadas se rehacen instalado
+21:29:58 selecciona: aviso de ola instalado
+21:29:58 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+21:29:58 funde_avisos: arrancado 12054
+21:29:58 selecciona: carriles sin reserva instalado
+21:29:58 via_r: arrancado 12055
+vigia hasta 09:09:53
+21:30:04 nuevos 162203 162199 162193 162186 162184 162183 
+21:30:43 nuevos 162212 162176 162174 162168 
+21:32:41 nuevos 162221 
+21:33:52 nuevos 162227 
+21:35:03 nuevos 162232 
+21:35:25 nuevos 162234 
+21:36:36 nuevos 162241 
+21:39:50 nuevos 162256 
+21:41:24 nuevos 162264 
+21:41:46 nuevos 162266 
+21:50:47 nuevos 162315 162314 162313 162306 162303 
+21:50:50 nuevos 162302 
+21:50:56 nuevos 162294 162293 162290 162288 
+21:52:54 nuevos 162285 
+21:54:05 nuevos 162284 
+21:55:19 nuevos 162341 
+21:55:38 nuevos 162280 
+21:56:49 nuevos 162346 
+22:00:02 nuevos 162366 
+22:01:40 nuevos 162365 
+22:02:02 nuevos 162375 
+22:11:01 nuevos 162418 162407 162402 
+22:11:04 nuevos 162399 162390 162387 
+22:11:07 nuevos 162383 
+22:11:10 nuevos 162378 162376 
+22:11:13 nuevos 162363 
+22:13:08 nuevos 162428 
+22:16:18 nuevos 162448 162447 
+22:16:43 nuevos 162450 
+22:17:33 nuevos 162452 
+22:20:18 nuevos 162467 
+22:21:53 nuevos 162475 
+22:22:15 nuevos 162473 
+22:31:14 nuevos 162513 162511 162493 
+22:31:19 nuevos 162488 162484 162469 
+22:31:23 nuevos 162520 162466 162465 
+22:31:26 nuevos 162463 
+22:33:24 nuevos 162530 
+22:36:31 nuevos 162545 162543 
+22:36:56 nuevos 162532 
+22:37:45 nuevos 162531 
+22:40:32 nuevos 162563 
+22:42:06 nuevos 162566 
+22:42:30 nuevos 162557 
+22:51:27 nuevos 162613 162605 162600 
+22:51:31 nuevos 162599 
+22:51:34 nuevos 162598 162597 
+22:51:36 nuevos 162589 162582 162580 
+22:51:39 nuevos 162579 
+22:53:39 nuevos 162624 
+22:56:45 nuevos 162645 162636 
+22:57:11 nuevos 162635 
+22:57:58 nuevos 162649 
+23:00:44 nuevos 162658 
+23:02:20 nuevos 162675 
+23:02:43 nuevos 162673 
+23:11:41 nuevos 162738 162734 162716 
+23:11:44 nuevos 162715 
+23:11:48 nuevos 162712 162705 162704 162702 162693 
+23:11:54 nuevos 162692 
+23:13:55 nuevos 162747 
+23:16:58 nuevos 162761 162756 
+23:17:24 nuevos 162752 
+23:18:12 nuevos 162767 
+23:21:01 nuevos 162778 
+23:22:34 nuevos 162786 
+23:22:58 nuevos 162741 
+23:31:55 nuevos 162821 162817 162816 162815 
+23:32:01 nuevos 162813 162810 162794 162793 
+23:33:13 nuevos 162835 
+23:33:59 nuevos 162837 
+23:34:42 nuevos 162840 
+23:37:12 nuevos 162849 
+23:37:42 nuevos 162855 
+23:39:40 nuevos 162865 
+23:42:10 nuevos 162879 
+23:44:03 nuevos 162892 162890 
+23:46:38 nuevos 162907 
+23:52:09 nuevos 994959 994939 994927 994901 
+23:52:11 nuevos 994880 
+23:52:14 nuevos 994863 994845 
+23:52:17 nuevos 994819 994798 
+23:52:26 nuevos 990601 990583 
+23:52:29 nuevos 990564 
+23:52:35 nuevos 990552 
+23:52:38 nuevos 990535 
+23:52:44 nuevos 990512 
+23:53:07 nuevos 990501 990485 
+23:53:12 nuevos 990477 990461 990442 
+23:53:15 nuevos 990419 990410 
+23:53:18 nuevos 990387 990351 
+23:53:35 nuevos 990315 
+23:53:39 nuevos 990284 
+23:53:53 nuevos 990264 
+23:53:56 nuevos 990243 
+23:53:59 nuevos 990207 
+23:54:17 nuevos 990177 
+23:54:20 nuevos 990152 
+23:54:23 nuevos 990118 
+23:54:26 nuevos 162948 
+23:54:31 nuevos 162944 162938 
+23:54:36 nuevos 162952 
+23:54:38 nuevos 162931 
+23:54:41 nuevos 162915 
+23:54:44 nuevos 162911 
+23:54:47 nuevos 162910 
+23:55:15 nuevos 162957 
+23:56:55 nuevos 162964 
+23:58:25 nuevos 162972 
+00:00:16 nuevos 162981 
+00:02:30 nuevos 162994 
+00:05:22 nuevos 163010 
+00:06:08 nuevos 163014 
+00:06:28 nuevos 163015 
+00:07:11 nuevos 163019 
+00:07:54 nuevos 163024 
+00:14:41 nuevos 163061 
+00:14:45 nuevos 163058 163053 
+00:14:50 nuevos 163052 
+00:14:53 nuevos 163050 
+00:14:58 nuevos 163044 163043 163042 
+00:15:27 nuevos 163037 
+00:17:08 nuevos 163074 
+00:18:39 nuevos 163085 
+00:20:32 nuevos 163089 
+00:22:45 nuevos 163111 
+00:25:38 nuevos 163134 
+00:26:22 nuevos 163135 
+00:26:44 nuevos 163140 
+00:27:24 nuevos 163144 
+00:28:07 nuevos 163145 
+00:34:55 nuevos 163177 
+00:34:58 nuevos 163174 163164 
+00:35:05 nuevos 163155 
+00:35:09 nuevos 163141 
+00:35:13 nuevos 163121 163119 163117 
+00:38:23 nuevos 163198 
+00:39:11 nuevos 163200 
+00:39:36 nuevos 163202 
+00:40:44 nuevos 163205 
+00:42:58 nuevos 163219 
+00:45:51 nuevos 163233 
+00:46:36 nuevos 163238 
+00:46:59 nuevos 163237 
+00:47:36 nuevos 163232 
+00:48:20 nuevos 163248 
+00:55:10 nuevos 163290 163284 163282 
+00:55:18 nuevos 163276 
+00:55:25 nuevos 163294 163272 
+00:55:29 nuevos 163270 163265 
+00:58:36 nuevos 163300 
+00:59:26 nuevos 163307 
+00:59:50 nuevos 163306 
+01:00:56 nuevos 163312 
+01:03:11 nuevos 163323 
+01:06:05 nuevos 163341 
+01:06:49 nuevos 996003 
+01:07:13 nuevos 996005 
+01:07:51 nuevos 991363 
+01:07:54 nuevos 991326 
+01:08:23 nuevos 991315 
+01:08:35 nuevos 991293 
+01:08:43 nuevos 991280 
+01:08:55 nuevos 991260 
+01:08:58 nuevos 991241 
+01:09:05 nuevos 991215 
+01:09:10 nuevos 991200 
+01:09:15 nuevos 991188 
+01:09:17 nuevos 991160 
+01:09:23 nuevos 991142 
+01:09:45 nuevos 991102 
+01:10:03 nuevos 991091 
+01:10:19 nuevos 991061 
+01:10:26 nuevos 991036 
+01:10:55 nuevos 996011 
+01:10:57 nuevos 991025 
+01:11:09 nuevos 991008 
+01:11:19 nuevos 990976 
+01:11:39 nuevos 996012 
+01:11:42 nuevos 990939 
+01:11:44 nuevos 990925 
+01:11:54 nuevos 990906 
+01:12:03 nuevos 990891 
+01:12:09 nuevos 990866 
+01:12:18 nuevos 990837 
+01:12:29 nuevos 990812 
+01:12:32 nuevos 990800 
+01:12:39 nuevos 990758 990744 
+01:12:43 nuevos 990726 
+01:12:49 nuevos 990707 
+01:12:57 nuevos 990664 
+01:12:59 nuevos 990636 
+01:13:05 nuevos 163372 
+01:13:13 nuevos 163371 
+01:15:24 nuevos 996016 163381 163370 
+01:15:30 nuevos 163364 
+01:15:38 nuevos 163363 163354 
+01:15:43 nuevos 163348 163345 
+01:18:49 nuevos 996019 
+01:19:40 nuevos 996023 
+01:20:06 nuevos 163401 
+01:21:11 nuevos 163408 
+01:23:29 nuevos 163407 
+01:26:18 nuevos 996030 
+01:27:06 nuevos 163436 
+01:27:46 nuevos 163430 
+01:33:18 nuevos 163474 
+01:33:26 nuevos 163467 
+01:35:37 nuevos 163490 163486 
+01:35:42 nuevos 163484 
+01:35:50 nuevos 163465 163461 163459 
+01:35:57 nuevos 163456 163453 
+01:39:03 nuevos 163513 
+01:39:56 nuevos 163517 
+01:40:21 nuevos 163497 
+01:41:25 nuevos 163496 
+01:43:44 nuevos 163532 
+01:46:31 nuevos 163542 
+01:47:18 nuevos 163546 
+01:47:58 nuevos 163550 
+01:53:31 nuevos 163577 
+01:53:41 nuevos 163565 
+01:55:52 nuevos 163593 163592 
+01:55:55 nuevos 163589 
+01:56:04 nuevos 163584 163563 163558 
+01:56:10 nuevos 163556 163544 
+01:59:18 nuevos 163610 
+02:00:11 nuevos 163617 
+02:00:36 nuevos 163615 
+02:01:39 nuevos 163621 
+02:04:01 nuevos 163636 
+02:06:44 nuevos 163650 
+02:07:33 nuevos 163645 
+02:08:14 nuevos 163639 
+02:13:47 nuevos 163690 
+02:13:54 nuevos 163684 
+02:16:05 nuevos 163711 163708 
+02:16:08 nuevos 163683 
+02:16:17 nuevos 163713 163681 163678 
+02:16:23 nuevos 163674 163669 
+02:19:30 nuevos 163735 
+02:20:25 nuevos 163732 
+02:20:50 nuevos 163731 
+02:21:53 nuevos 163730 
+02:24:17 nuevos 163764 
+02:26:57 nuevos 163766 
+02:27:47 nuevos 163780 
+02:28:29 nuevos 163787 
+02:33:59 nuevos 163814 
+02:34:09 nuevos 163811 
+02:36:21 nuevos 163795 163785 163758 
+02:36:29 nuevos 163757 163755 
+02:37:44 nuevos 163838 
+02:40:17 nuevos 163853 163852 
+02:40:41 nuevos 163854 
+02:41:55 nuevos 163859 
+02:44:12 nuevos 163872 
+02:45:35 nuevos 163880 
+02:46:04 nuevos 163881 
+02:47:12 nuevos 163886 
+02:48:03 nuevos 163888 
+02:48:42 nuevos 163890 
+02:54:13 nuevos 163914 
+02:54:23 nuevos 163910 
+02:56:34 nuevos 163934 163931 163930 
+02:56:42 nuevos 163923 
+02:56:45 nuevos 163899 
+02:57:58 nuevos 163941 
+03:00:30 nuevos 163948 163944 
+03:00:53 nuevos 163938 
+03:02:08 nuevos 163961 
+03:04:26 nuevos 163973 
+03:05:47 nuevos 163979 
+03:06:18 nuevos 163935 
+03:07:42 nuevos 163989 
+03:08:17 nuevos 163992 
+03:08:54 nuevos 163994 
+03:14:28 nuevos 164021 
+03:14:37 nuevos 164013 
+03:16:47 nuevos 164032 164031 164028 
+03:16:57 nuevos 164034 
+03:17:00 nuevos 164011 
+03:18:12 nuevos 164039 
+03:20:46 nuevos 164050 164046 
+03:21:06 nuevos 164044 
+
+== 03:22:12 RES
+    297 NO_APARECE_EN_LISTA
+      2 NO_VIVO_O_PR_EN_GAPS
+     61 SIMULACRO_OK
+L-meta-163881	NO_APARECE_EN_LISTA	1212
+L-meta-163886	NO_APARECE_EN_LISTA	1212
+L-meta-163888	NO_APARECE_EN_LISTA	1211
+L-meta-163890	NO_APARECE_EN_LISTA	1212
+L-meta-163914	NO_APARECE_EN_LISTA	1212
+L-meta-163910	NO_APARECE_EN_LISTA	1212
+L-meta-163930	NO_APARECE_EN_LISTA	1211
+L-meta-163934	NO_APARECE_EN_LISTA	1211
+L-meta-163931	NO_APARECE_EN_LISTA	1211
+L-meta-163923	NO_APARECE_EN_LISTA	1211
+L-meta-163899	NO_APARECE_EN_LISTA	1212
+L-meta-163941	NO_APARECE_EN_LISTA	1211
+L-meta-163944	NO_APARECE_EN_LISTA	1212
+L-meta-163948	NO_APARECE_EN_LISTA	1212
+L-meta-163938	NO_APARECE_EN_LISTA	1211
+== PUSH_ERR
+== GEN
+      2 STATUS NO id
+      2 STATUS NO un
+      4 STATUS OK 19
+      2 STATUS OK 99
+      2 STATUS OK K=
+      3 STATUS OK L_
+      3 STATUS OK M=
+     23 STATUS OK V=
+      2 STATUS OK b=
+      2 STATUS OK do
+      3 STATUS OK id
+      3 STATUS OK m=
+      3 STATUS OK mi
+      2 STATUS OK mo
+      4 STATUS OK n=
+      2 STATUS OK ne
+      2 STATUS OK pr
+      2 STATUS OK si
+      2 STATUS OK su
+    312 STATUS OK te
+      2 STATUS OK un
+03:17:01	164011	STATUS OK testigo6 L-meta-164011 K=8 puertas=5 bytes=10193 /pq/trabajo/gen/L_meta_164011.lean testigo6	1
+03:18:12	164039	STATUS OK testigo6 L-meta-164039 K=6 puertas=5 bytes=10191 /pq/trabajo/gen/L_meta_164039.lean testigo6	0
+03:20:46	164050	STATUS OK testigo6 L-meta-164050 K=6 puertas=5 bytes=10186 /pq/trabajo/gen/L_meta_164050.lean testigo6	0
+03:20:46	164046	STATUS OK testigo6 L-meta-164046 K=6 puertas=5 bytes=10191 /pq/trabajo/gen/L_meta_164046.lean testigo6	0
+03:21:06	164044	STATUS OK testigo6 L-meta-164044 K=6 puertas=5 bytes=10187 /pq/trabajo/gen/L_meta_164044.lean testigo6	0
