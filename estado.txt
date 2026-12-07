@@ -1,0 +1,1112 @@
+upstream f3e1a083f3 Land 8 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1026 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+18:17:13 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 0.6 s
+18:17:14 selecciona: reservadas primero instalado
+18:17:14 selecciona: aviso de fila reservada perdida instalado
+18:17:14 selecciona: solo filas libres instalado
+18:17:14 selecciona: reservadas se rehacen instalado
+18:17:14 selecciona: aviso de ola instalado
+18:17:14 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+18:17:14 funde_avisos: arrancado 1724
+18:17:14 selecciona: carriles sin reserva instalado
+18:17:14 via_r: arrancado 1725
+precompila lanzado 1726
+vigia hasta 05:57:13
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '/pq/pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+18:45:40 caliente: paquete d0807b59bc7d valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+18:49:57 nuevos 991251 991235 
+18:50:28 nuevos 991988 991953 991945 991922 991906 
+18:50:31 nuevos 991873 
+18:50:55 nuevos 991842 
+18:50:58 nuevos 991809 
+18:51:03 nuevos 991781 
+18:51:06 nuevos 991749 991735 991717 991690 
+18:51:12 nuevos 991646 
+18:51:16 nuevos 991622 
+18:51:34 nuevos 991595 
+18:51:41 nuevos 991566 
+18:51:44 nuevos 991542 
+18:51:47 nuevos 991517 991489 
+18:52:06 nuevos 991468 
+18:52:12 nuevos 991440 
+18:52:17 nuevos 991429 
+18:52:21 nuevos 991414 991394 
+18:52:23 nuevos 991365 
+18:52:27 nuevos 991335 
+18:52:35 nuevos 991323 991301 
+18:52:43 nuevos 991288 
+18:52:52 nuevos 991270 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+marcas L-meta-991517 SIMULACRO_OK 28 | visto 18:51:47 | T busca 18:51:48 ; T compilado 18:52:15
+marcas L-meta-991440 SIMULACRO_OK 8 | visto 18:52:12 | T busca 18:52:13 ; T compilado 18:52:20
+marcas L-meta-991595 SIMULACRO_OK 39 | visto 18:51:34 | T busca 18:51:43 ; T compilado 18:52:20
+marcas L-meta-991429 SIMULACRO_OK 5 | visto 18:52:17 | T busca 18:52:18 ; T compilado 18:52:23
+marcas L-meta-991414 SIMULACRO_OK 12 | visto 18:52:21 | T busca 18:52:22 ; T compilado 18:52:33
+marcas L-meta-991335 SIMULACRO_OK 6 | visto 18:52:27 | T busca 18:52:28 ; T compilado 18:52:34
+marcas L-meta-991323 SIMULACRO_OK 7 | visto 18:52:35 | T busca 18:52:37 ; T compilado 18:52:42
+marcas L-meta-991566 SIMULACRO_OK 66 | visto 18:51:41 | T busca 18:51:45 ; T compilado 18:52:51
+marcas L-meta-991288 SIMULACRO_OK 7 | visto 18:52:43 | T busca 18:52:45 ; T compilado 18:52:51
+marcas L-meta-991394 SIMULACRO_OK 30 | visto 18:52:21 | T busca 18:52:22 ; T compilado 18:52:51
+marcas L-meta-991301 SIMULACRO_OK 18 | visto 18:52:35 | T busca 18:52:38 ; T compilado 18:52:56
+marcas L-meta-991270 SIMULACRO_OK 5 | visto 18:52:52 | T busca 18:52:55 ; T compilado 18:52:59
+marcas L-meta-991468 SIMULACRO_OK 52 | visto 18:52:06 | T busca 18:52:13 ; T compilado 18:53:03
+marcas L-meta-991749 SIMULACRO_OK 170 | visto 18:51:06 | T busca 18:51:10 ; T compilado 18:54:00
+prs_rec cache 2329 PR; refrescada hace 5227 s; cubre 23227 s
+tok_app si, le quedan -3869 s
+pr_abiertas: lee con la App instalado
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 2.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+20:20:04 caliente: paquete a1499f3f6bf8 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+20:24:12 nuevos 992016 
+20:24:45 nuevos 992768 992756 992723 992680 992653 992630 
+20:25:08 nuevos 992603 992577 
+20:25:12 nuevos 992821 
+20:25:15 nuevos 992792 992540 
+20:25:22 nuevos 992500 992484 992470 
+20:25:25 nuevos 992448 
+20:25:47 nuevos 992425 
+20:25:58 nuevos 992375 992346 
+20:26:10 nuevos 992312 
+20:26:16 nuevos 992298 
+20:26:20 nuevos 992284 
+20:26:37 nuevos 992254 992229 
+20:26:40 nuevos 992222 
+20:26:46 nuevos 992209 992183 
+20:26:48 nuevos 992164 
+20:26:55 nuevos 992130 
+20:26:58 nuevos 992117 
+20:27:02 nuevos 992079 
+20:27:11 nuevos 992068 992046 
+21:01:12 nuevos 171562 
+21:08:34 caliente: reparto 3/4
+21:11:34 caliente: reparto 2/3
+21:13:35 caliente: reparto 3/4
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-992229 SIMULACRO_OK 6 | visto 20:26:37 | T busca 20:26:38 ; T compilado 20:26:43
+marcas L-meta-992254 SIMULACRO_OK 7 | visto 20:26:37 | T busca 20:26:38 ; T compilado 20:26:44
+marcas L-meta-992222 SIMULACRO_OK 12 | visto 20:26:40 | T busca 20:26:41 ; T compilado 20:26:52
+marcas L-meta-992164 SIMULACRO_OK 6 | visto 20:26:48 | T busca 20:26:50 ; T compilado 20:26:55
+marcas L-meta-992130 SIMULACRO_OK 6 | visto 20:26:55 | T busca 20:26:55 ; T compilado 20:27:01
+marcas L-meta-992079 SIMULACRO_OK 7 | visto 20:27:02 | T busca 20:27:03 ; T compilado 20:27:09
+marcas L-meta-992375 SIMULACRO_OK 67 | visto 20:25:58 | T busca 20:26:03 ; T compilado 20:27:10
+marcas L-meta-992209 SIMULACRO_OK 28 | visto 20:26:45 | T busca 20:26:46 ; T compilado 20:27:14
+marcas L-meta-992068 SIMULACRO_OK 5 | visto 20:27:11 | T busca 20:27:15 ; T compilado 20:27:19
+marcas L-meta-992117 SIMULACRO_OK 21 | visto 20:26:58 | T busca 20:27:02 ; T compilado 20:27:21
+marcas L-meta-992046 SIMULACRO_OK 7 | visto 20:27:11 | T busca 20:27:15 ; T compilado 20:27:21
+marcas L-meta-992284 SIMULACRO_OK 54 | visto 20:26:20 | T busca 20:26:31 ; T compilado 20:27:24
+marcas L-meta-992577 SIMULACRO_OK 173 | visto 20:25:07 | T busca 20:25:12 ; T compilado 20:28:04
+marcas L-meta-171562 NO_PASA_COMPROBACIONES 11 | visto 21:01:12 | T busca 21:01:15 ; T compilado 21:01:23
+prs_rec cache 2851 PR; refrescada hace 1598 s; cubre 19598 s
+tok_app si, le quedan -318 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 171191
+21:27:52 caliente: paquete 2aeebdd1ad39 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+21:48:59 caliente: reparto 4/5
+21:56:19 nuevos 993368 993347 993318 993294 993257 993224 
+21:56:31 nuevos 993210 
+21:56:34 nuevos 993197 993173 
+21:56:37 nuevos 993156 
+21:56:52 nuevos 993525 
+21:56:55 nuevos 993480 
+21:57:02 nuevos 993461 
+21:57:09 nuevos 993438 993405 
+21:57:39 nuevos 993393 993146 
+21:57:42 nuevos 993128 
+21:57:45 nuevos 993112 
+21:57:48 nuevos 993103 
+21:58:04 nuevos 993083 993055 
+21:58:09 nuevos 993031 
+21:58:12 nuevos 993010 992990 
+21:58:15 nuevos 992976 
+21:58:19 nuevos 992966 
+21:58:27 nuevos 992942 992932 
+21:58:33 nuevos 992900 
+21:58:41 nuevos 992873 
+21:58:44 nuevos 992856 
+21:58:50 nuevos 992837 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-993112 SIMULACRO_OK 27 | visto 21:57:45 | T busca 21:57:45 ; T compilado 21:58:12
+marcas L-meta-993031 SIMULACRO_OK 4 | visto 21:58:09 | T busca 21:58:10 ; T compilado 21:58:14
+marcas L-meta-992966 SIMULACRO_OK 7 | visto 21:58:19 | T busca 21:58:20 ; T compilado 21:58:26
+marcas L-meta-993010 SIMULACRO_OK 14 | visto 21:58:12 | T busca 21:58:13 ; T compilado 21:58:26
+marcas L-meta-992942 SIMULACRO_OK 5 | visto 21:58:27 | T busca 21:58:28 ; T compilado 21:58:32
+marcas L-meta-992900 SIMULACRO_OK 7 | visto 21:58:33 | T busca 21:58:33 ; T compilado 21:58:40
+marcas L-meta-992990 SIMULACRO_OK 30 | visto 21:58:12 | T busca 21:58:13 ; T compilado 21:58:42
+marcas L-meta-993146 SIMULACRO_OK 66 | visto 21:57:39 | T busca 21:57:43 ; T compilado 21:58:48
+marcas L-meta-992873 SIMULACRO_OK 5 | visto 21:58:41 | T busca 21:58:44 ; T compilado 21:58:49
+marcas L-meta-992932 SIMULACRO_OK 20 | visto 21:58:27 | T busca 21:58:31 ; T compilado 21:58:50
+marcas L-meta-992856 SIMULACRO_OK 7 | visto 21:58:44 | T busca 21:58:47 ; T compilado 21:58:54
+marcas L-meta-992837 SIMULACRO_OK 11 | visto 21:58:50 | T busca 21:58:50 ; T compilado 21:59:01
+marcas L-meta-993083 SIMULACRO_OK 53 | visto 21:58:04 | T busca 21:58:10 ; T compilado 21:59:02
+marcas L-meta-993294 SIMULACRO_OK 178 | visto 21:56:19 | T busca 21:56:22 ; T compilado 21:59:19
+prs_rec cache 2698 PR; refrescada hace 274 s; cubre 18274 s
+tok_app si, le quedan 3080 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.5 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+22:03:20 caliente: paquete 557892cfe379 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+22:07:56 nuevos 994394 994378 994355 994331 994267 994223 
+22:07:59 nuevos 994199 
+22:08:26 nuevos 994165 
+22:08:29 nuevos 994151 994133 
+22:08:35 nuevos 994076 
+22:08:38 nuevos 994044 994024 
+22:08:41 nuevos 993995 
+22:08:44 nuevos 993979 
+22:09:04 nuevos 993941 993927 
+22:09:13 nuevos 993894 993870 
+22:09:19 nuevos 993852 
+22:09:36 nuevos 993827 
+22:09:42 nuevos 993800 
+22:09:44 nuevos 993785 
+22:09:50 nuevos 993749 993732 
+22:09:53 nuevos 993716 
+22:09:56 nuevos 993694 
+22:10:04 nuevos 993681 993661 
+22:10:13 nuevos 993642 
+22:10:18 nuevos 993612 
+22:10:21 nuevos 993579 993552 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-993800 SIMULACRO_OK 7 | visto 22:09:42 | T busca 22:09:43 ; T compilado 22:09:49
+marcas L-meta-993785 SIMULACRO_OK 6 | visto 22:09:44 | T busca 22:09:45 ; T compilado 22:09:50
+marcas L-meta-993749 SIMULACRO_OK 12 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:03
+marcas L-meta-993694 SIMULACRO_OK 7 | visto 22:09:56 | T busca 22:09:57 ; T compilado 22:10:04
+marcas L-meta-993681 SIMULACRO_OK 6 | visto 22:10:04 | T busca 22:10:06 ; T compilado 22:10:10
+marcas L-meta-993927 SIMULACRO_OK 68 | visto 22:09:04 | T busca 22:09:09 ; T compilado 22:10:15
+marcas L-meta-993732 SIMULACRO_OK 29 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:20
+marcas L-meta-993642 SIMULACRO_OK 7 | visto 22:10:13 | T busca 22:10:14 ; T compilado 22:10:20
+marcas L-meta-993612 SIMULACRO_OK 4 | visto 22:10:18 | T busca 22:10:21 ; T compilado 22:10:25
+marcas L-meta-993661 SIMULACRO_OK 19 | visto 22:10:04 | T busca 22:10:07 ; T compilado 22:10:26
+marcas L-meta-993579 SIMULACRO_OK 8 | visto 22:10:21 | T busca 22:10:24 ; T compilado 22:10:32
+marcas L-meta-993827 SIMULACRO_OK 54 | visto 22:09:36 | T busca 22:09:43 ; T compilado 22:10:35
+marcas L-meta-993552 SIMULACRO_OK 14 | visto 22:10:21 | T busca 22:10:23 ; T compilado 22:10:36
+marcas L-meta-994133 SIMULACRO_OK 167 | visto 22:08:29 | T busca 22:08:32 ; T compilado 22:11:19
+prs_rec cache 2667 PR; refrescada hace 2805 s; cubre 20805 s
+tok_app si, le quedan -148 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 251945
+22:57:09 caliente: paquete f54d51927964 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-993800 SIMULACRO_OK 7 | visto 22:09:42 | T busca 22:09:43 ; T compilado 22:09:49
+marcas L-meta-993785 SIMULACRO_OK 6 | visto 22:09:44 | T busca 22:09:45 ; T compilado 22:09:50
+marcas L-meta-993749 SIMULACRO_OK 12 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:03
+marcas L-meta-993694 SIMULACRO_OK 7 | visto 22:09:56 | T busca 22:09:57 ; T compilado 22:10:04
+marcas L-meta-993681 SIMULACRO_OK 6 | visto 22:10:04 | T busca 22:10:06 ; T compilado 22:10:10
+marcas L-meta-993927 SIMULACRO_OK 68 | visto 22:09:04 | T busca 22:09:09 ; T compilado 22:10:15
+marcas L-meta-993732 SIMULACRO_OK 29 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:20
+marcas L-meta-993642 SIMULACRO_OK 7 | visto 22:10:13 | T busca 22:10:14 ; T compilado 22:10:20
+marcas L-meta-993612 SIMULACRO_OK 4 | visto 22:10:18 | T busca 22:10:21 ; T compilado 22:10:25
+marcas L-meta-993661 SIMULACRO_OK 19 | visto 22:10:04 | T busca 22:10:07 ; T compilado 22:10:26
+marcas L-meta-993579 SIMULACRO_OK 8 | visto 22:10:21 | T busca 22:10:24 ; T compilado 22:10:32
+marcas L-meta-993827 SIMULACRO_OK 54 | visto 22:09:36 | T busca 22:09:43 ; T compilado 22:10:35
+marcas L-meta-993552 SIMULACRO_OK 14 | visto 22:10:21 | T busca 22:10:23 ; T compilado 22:10:36
+marcas L-meta-994133 SIMULACRO_OK 167 | visto 22:08:29 | T busca 22:08:32 ; T compilado 22:11:19
+prs_rec cache 2667 PR; refrescada hace 3044 s; cubre 21044 s
+tok_app si, le quedan -387 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+23:01:07 caliente: paquete d2002c947076 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-993800 SIMULACRO_OK 7 | visto 22:09:42 | T busca 22:09:43 ; T compilado 22:09:49
+marcas L-meta-993785 SIMULACRO_OK 6 | visto 22:09:44 | T busca 22:09:45 ; T compilado 22:09:50
+marcas L-meta-993749 SIMULACRO_OK 12 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:03
+marcas L-meta-993694 SIMULACRO_OK 7 | visto 22:09:56 | T busca 22:09:57 ; T compilado 22:10:04
+marcas L-meta-993681 SIMULACRO_OK 6 | visto 22:10:04 | T busca 22:10:06 ; T compilado 22:10:10
+marcas L-meta-993927 SIMULACRO_OK 68 | visto 22:09:04 | T busca 22:09:09 ; T compilado 22:10:15
+marcas L-meta-993732 SIMULACRO_OK 29 | visto 22:09:50 | T busca 22:09:52 ; T compilado 22:10:20
+marcas L-meta-993642 SIMULACRO_OK 7 | visto 22:10:13 | T busca 22:10:14 ; T compilado 22:10:20
+marcas L-meta-993612 SIMULACRO_OK 4 | visto 22:10:18 | T busca 22:10:21 ; T compilado 22:10:25
+marcas L-meta-993661 SIMULACRO_OK 19 | visto 22:10:04 | T busca 22:10:07 ; T compilado 22:10:26
+marcas L-meta-993579 SIMULACRO_OK 8 | visto 22:10:21 | T busca 22:10:24 ; T compilado 22:10:32
+marcas L-meta-993827 SIMULACRO_OK 54 | visto 22:09:36 | T busca 22:09:43 ; T compilado 22:10:35
+marcas L-meta-993552 SIMULACRO_OK 14 | visto 22:10:21 | T busca 22:10:23 ; T compilado 22:10:36
+marcas L-meta-994133 SIMULACRO_OK 167 | visto 22:08:29 | T busca 22:08:32 ; T compilado 22:11:19
+prs_rec cache 2667 PR; refrescada hace 3706 s; cubre 21706 s
+tok_app si, le quedan -1049 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+23:12:09 caliente: paquete 6622c3b621cc valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+23:12:29 nuevos 994966 994943 994932 994911 994885 994873 
+23:12:47 nuevos 994847 
+23:12:58 nuevos 994831 
+23:13:10 nuevos 994804 
+23:13:15 nuevos 994774 994759 
+23:13:21 nuevos 994731 
+23:13:38 nuevos 994719 
+23:13:41 nuevos 994690 
+23:13:44 nuevos 994666 
+23:13:47 nuevos 994651 
+23:13:50 nuevos 994635 
+23:13:53 nuevos 994610 
+23:13:56 nuevos 994592 
+23:14:03 nuevos 994556 
+23:14:09 nuevos 994532 
+23:14:12 nuevos 994520 
+23:14:20 nuevos 994473 994447 994432 
+23:14:32 nuevos 990291 
+23:14:35 nuevos 990271 
+23:14:38 nuevos 990253 990217 
+23:14:40 nuevos 990186 990155 
+23:15:13 nuevos 990145 
+23:15:16 nuevos 990107 990100 
+23:16:54 nuevos 990783 990752 990737 990715 990677 990642 
+23:17:06 nuevos 990607 
+23:17:19 nuevos 990595 
+23:17:31 nuevos 990570 990556 
+23:17:34 nuevos 990538 
+23:17:37 nuevos 990521 
+23:17:43 nuevos 990503 
+23:17:46 nuevos 990489 
+23:17:49 nuevos 990479 990465 
+23:17:52 nuevos 990448 
+23:17:58 nuevos 990424 
+23:18:01 nuevos 990414 990393 
+23:18:13 nuevos 990362 990329 
+23:18:37 nuevos 991028 991015 990990 990962 990931 990912 
+23:18:40 nuevos 990897 
+23:19:03 nuevos 990871 
+23:19:09 nuevos 990845 990824 
+23:19:15 nuevos 990806 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-990642 SIMULACRO_OK 76 | visto 23:16:54 | T busca 23:16:58 ; T compilado 23:18:14
+marcas L-meta-990424 SIMULACRO_OK 21 | visto 23:17:58 | T busca 23:18:02 ; T compilado 23:18:22
+marcas L-meta-990362 SIMULACRO_OK 8 | visto 23:18:13 | T busca 23:18:15 ; T compilado 23:18:22
+marcas L-meta-990329 SIMULACRO_OK 13 | visto 23:18:13 | T busca 23:18:14 ; T compilado 23:18:26
+marcas L-meta-990556 SIMULACRO_OK 52 | visto 23:17:31 | T busca 23:17:38 ; T compilado 23:18:29
+marcas L-meta-990897 SIMULACRO_OK 20 | visto 23:18:40 | T busca 23:18:43 ; T compilado 23:19:01
+marcas L-meta-990931 SIMULACRO_OK 30 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:06
+marcas L-meta-990912 SIMULACRO_OK 29 | visto 23:18:37 | T busca 23:18:39 ; T compilado 23:19:08
+marcas L-meta-990871 SIMULACRO_OK 8 | visto 23:19:03 | T busca 23:19:07 ; T compilado 23:19:14
+marcas L-meta-990990 SIMULACRO_OK 36 | visto 23:18:37 | T busca 23:18:40 ; T compilado 23:19:15
+marcas L-meta-990962 SIMULACRO_OK 39 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:16
+marcas L-meta-990845 SIMULACRO_OK 10 | visto 23:19:09 | T busca 23:19:09 ; T compilado 23:19:19
+marcas L-meta-990806 SIMULACRO_OK 7 | visto 23:19:15 | T busca 23:19:17 ; T compilado 23:19:22
+marcas L-meta-991015 SIMULACRO_OK 50 | visto 23:18:37 | T busca 23:18:41 ; T compilado 23:19:31
+prs_rec cache 2958 PR; refrescada hace 60 s; cubre 18060 s
+tok_app si, le quedan 3033 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+23:20:17 caliente: paquete 2a38ea90546a valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+23:24:13 nuevos 991040 
+23:24:43 nuevos 991204 991191 991172 991147 991130 991095 
+23:24:46 nuevos 991070 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-990871 SIMULACRO_OK 8 | visto 23:19:03 | T busca 23:19:07 ; T compilado 23:19:14
+marcas L-meta-990990 SIMULACRO_OK 36 | visto 23:18:37 | T busca 23:18:40 ; T compilado 23:19:15
+marcas L-meta-990962 SIMULACRO_OK 39 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:16
+marcas L-meta-990845 SIMULACRO_OK 10 | visto 23:19:09 | T busca 23:19:09 ; T compilado 23:19:19
+marcas L-meta-990806 SIMULACRO_OK 7 | visto 23:19:15 | T busca 23:19:17 ; T compilado 23:19:22
+marcas L-meta-991015 SIMULACRO_OK 50 | visto 23:18:37 | T busca 23:18:41 ; T compilado 23:19:31
+marcas L-meta-990824 SIMULACRO_OK 127 | visto 23:19:09 | T busca 23:19:13 ; T compilado 23:21:19
+marcas L-meta-991040 SIMULACRO_OK 10 | visto 23:24:13 | T busca 23:24:14 ; T compilado 23:24:23
+marcas L-meta-991130 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991172 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991191 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991095 SIMULACRO_OK 5 | visto 23:24:43 | T busca 23:24:45 ; T compilado 23:24:50
+marcas L-meta-991070 SIMULACRO_OK 7 | visto 23:24:46 | T busca 23:24:49 ; T compilado 23:24:55
+marcas L-meta-991147 SIMULACRO_OK 14 | visto 23:24:43 | T busca 23:24:46 ; T compilado 23:25:00
+prs_rec cache 2882 PR; refrescada hace 2647 s; cubre 20647 s
+tok_app si, le quedan 118 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 327834
+00:08:52 caliente: paquete 843e26d7233e valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-990871 SIMULACRO_OK 8 | visto 23:19:03 | T busca 23:19:07 ; T compilado 23:19:14
+marcas L-meta-990990 SIMULACRO_OK 36 | visto 23:18:37 | T busca 23:18:40 ; T compilado 23:19:15
+marcas L-meta-990962 SIMULACRO_OK 39 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:16
+marcas L-meta-990845 SIMULACRO_OK 10 | visto 23:19:09 | T busca 23:19:09 ; T compilado 23:19:19
+marcas L-meta-990806 SIMULACRO_OK 7 | visto 23:19:15 | T busca 23:19:17 ; T compilado 23:19:22
+marcas L-meta-991015 SIMULACRO_OK 50 | visto 23:18:37 | T busca 23:18:41 ; T compilado 23:19:31
+marcas L-meta-990824 SIMULACRO_OK 127 | visto 23:19:09 | T busca 23:19:13 ; T compilado 23:21:19
+marcas L-meta-991040 SIMULACRO_OK 10 | visto 23:24:13 | T busca 23:24:14 ; T compilado 23:24:23
+marcas L-meta-991130 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991172 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991191 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991095 SIMULACRO_OK 5 | visto 23:24:43 | T busca 23:24:45 ; T compilado 23:24:50
+marcas L-meta-991070 SIMULACRO_OK 7 | visto 23:24:46 | T busca 23:24:49 ; T compilado 23:24:55
+marcas L-meta-991147 SIMULACRO_OK 14 | visto 23:24:43 | T busca 23:24:46 ; T compilado 23:25:00
+prs_rec cache 2882 PR; refrescada hace 4036 s; cubre 22036 s
+tok_app si, le quedan -1270 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.0 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 345278
+00:32:01 caliente: paquete e46565583e49 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-990871 SIMULACRO_OK 8 | visto 23:19:03 | T busca 23:19:07 ; T compilado 23:19:14
+marcas L-meta-990990 SIMULACRO_OK 36 | visto 23:18:37 | T busca 23:18:40 ; T compilado 23:19:15
+marcas L-meta-990962 SIMULACRO_OK 39 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:16
+marcas L-meta-990845 SIMULACRO_OK 10 | visto 23:19:09 | T busca 23:19:09 ; T compilado 23:19:19
+marcas L-meta-990806 SIMULACRO_OK 7 | visto 23:19:15 | T busca 23:19:17 ; T compilado 23:19:22
+marcas L-meta-991015 SIMULACRO_OK 50 | visto 23:18:37 | T busca 23:18:41 ; T compilado 23:19:31
+marcas L-meta-990824 SIMULACRO_OK 127 | visto 23:19:09 | T busca 23:19:13 ; T compilado 23:21:19
+marcas L-meta-991040 SIMULACRO_OK 10 | visto 23:24:13 | T busca 23:24:14 ; T compilado 23:24:23
+marcas L-meta-991130 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991172 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991191 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991095 SIMULACRO_OK 5 | visto 23:24:43 | T busca 23:24:45 ; T compilado 23:24:50
+marcas L-meta-991070 SIMULACRO_OK 7 | visto 23:24:46 | T busca 23:24:49 ; T compilado 23:24:55
+marcas L-meta-991147 SIMULACRO_OK 14 | visto 23:24:43 | T busca 23:24:46 ; T compilado 23:25:00
+prs_rec cache 2882 PR; refrescada hace 5062 s; cubre 23062 s
+tok_app si, le quedan -2296 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 356905
+00:49:07 caliente: paquete 02242ccf49d3 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+diag L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper inside `na ## NO_PASA_COMPROBACIONES
+marcas L-meta-990871 SIMULACRO_OK 8 | visto 23:19:03 | T busca 23:19:07 ; T compilado 23:19:14
+marcas L-meta-990990 SIMULACRO_OK 36 | visto 23:18:37 | T busca 23:18:40 ; T compilado 23:19:15
+marcas L-meta-990962 SIMULACRO_OK 39 | visto 23:18:37 | T busca 23:18:37 ; T compilado 23:19:16
+marcas L-meta-990845 SIMULACRO_OK 10 | visto 23:19:09 | T busca 23:19:09 ; T compilado 23:19:19
+marcas L-meta-990806 SIMULACRO_OK 7 | visto 23:19:15 | T busca 23:19:17 ; T compilado 23:19:22
+marcas L-meta-991015 SIMULACRO_OK 50 | visto 23:18:37 | T busca 23:18:41 ; T compilado 23:19:31
+marcas L-meta-990824 SIMULACRO_OK 127 | visto 23:19:09 | T busca 23:19:13 ; T compilado 23:21:19
+marcas L-meta-991040 SIMULACRO_OK 10 | visto 23:24:13 | T busca 23:24:14 ; T compilado 23:24:23
+marcas L-meta-991130 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991172 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991191 SIMULACRO_OK 6 | visto 23:24:43 | T busca 23:24:44 ; T compilado 23:24:49
+marcas L-meta-991095 SIMULACRO_OK 5 | visto 23:24:43 | T busca 23:24:45 ; T compilado 23:24:50
+marcas L-meta-991070 SIMULACRO_OK 7 | visto 23:24:46 | T busca 23:24:49 ; T compilado 23:24:55
+marcas L-meta-991147 SIMULACRO_OK 14 | visto 23:24:43 | T busca 23:24:46 ; T compilado 23:25:00
+prs_rec cache 2882 PR; refrescada hace 18825 s; cubre 36825 s
+tok_app si, le quedan -16059 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+fallo L-meta-171562 NO_PASA_COMPROBACIONES | reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## GUARD ## GUARD OK: gap-of-file ## REFUSED: line 4: `namespace PEqualNP.Outside.L_meta_171562_nr` at the top level; the only namespace allowed there is the file's own; put every helper  ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 1724
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 1725
+precompila lanzado 509634
+04:38:31 caliente: paquete 3c328ea0c617 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount
+
+== 05:51:52 RES
+      1 NO_PASA_COMPROBACIONES
+    193 SIMULACRO_OK
+L-meta-990912	SIMULACRO_OK	29
+L-meta-990871	SIMULACRO_OK	8
+L-meta-990990	SIMULACRO_OK	36
+L-meta-990962	SIMULACRO_OK	39
+L-meta-990845	SIMULACRO_OK	10
+L-meta-990806	SIMULACRO_OK	7
+L-meta-991015	SIMULACRO_OK	50
+L-meta-990824	SIMULACRO_OK	127
+L-meta-991040	SIMULACRO_OK	10
+L-meta-991130	SIMULACRO_OK	6
+L-meta-991172	SIMULACRO_OK	6
+L-meta-991191	SIMULACRO_OK	6
+L-meta-991095	SIMULACRO_OK	5
+L-meta-991070	SIMULACRO_OK	7
+L-meta-991147	SIMULACRO_OK	14
+== PUSH_ERR
+== GEN
+      7 STATUS NO id
+      1 STATUS NO on
+      6 STATUS NO un
+      1 STATUS OK 17
+     14 STATUS OK 19
+      6 STATUS OK 99
+      7 STATUS OK K=
+      6 STATUS OK L_
+      5 STATUS OK M=
+     61 STATUS OK V=
+      7 STATUS OK b=
+      7 STATUS OK do
+      6 STATUS OK id
+      6 STATUS OK m=
+     12 STATUS OK mi
+      6 STATUS OK mo
+     12 STATUS OK n=
+      6 STATUS OK ne
+      6 STATUS OK pr
+      7 STATUS OK si
+      6 STATUS OK su
+      7 STATUS OK te
+      6 STATUS OK un
+23:24:43	991191	STATUS OK 19 puertas 0.00 s lado9	0
+23:24:43	991130	STATUS OK dosnot6 L-meta-991130 cadena=0/16/17/19 bytes=14431 /pq/trabajo/gen/L_meta_991130.lean dosnot6	0
+23:24:45	991095	STATUS OK size=14 G=14 K=6 bytes=16173 t=1.92s dos_salidas	2
+23:24:46	991147	STATUS OK K=20 puertas=18 not=1 bytes=207862 t=2.7s halla6	3
+23:24:48	991070	STATUS OK b=7 m=4 neg L=3 bytes=5865 b2hull	2
