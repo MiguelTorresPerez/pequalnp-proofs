@@ -1,0 +1,556 @@
+upstream 4db4bf9514 Land 59 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 1032 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+reintenta re-1204-013121 ['testigo6'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+09:27:08 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 1.1 s
+09:27:09 selecciona: reservadas primero instalado
+09:27:09 selecciona: aviso de fila reservada perdida instalado
+09:27:09 selecciona: solo filas libres instalado
+09:27:09 selecciona: reservadas se rehacen instalado
+09:27:09 selecciona: aviso de ola instalado
+09:27:09 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+09:27:09 funde_avisos: arrancado 35358
+09:27:09 selecciona: carriles sin reserva instalado
+09:27:09 via_r: arrancado 35359
+precompila lanzado 35360
+vigia hasta 21:07:07
+09:27:12 caliente: reparto 0/4
+10:13:32 caliente: reparto 0/5
+10:18:37 nuevos 994170 994155 
+10:18:59 nuevos 994933 994919 994890 994875 994848 994841 
+10:20:19 nuevos 994813 994781 994760 994732 994720 994699 
+10:20:30 nuevos 994947 
+10:20:34 nuevos 994674 994654 
+10:20:37 nuevos 994637 
+10:20:46 nuevos 994611 
+10:20:52 nuevos 994597 
+10:20:58 nuevos 994557 994541 
+10:21:04 nuevos 994523 
+10:21:13 nuevos 994479 
+10:21:22 nuevos 994456 
+10:21:25 nuevos 994435 
+10:21:28 nuevos 994418 
+10:21:31 nuevos 994382 994365 
+10:21:34 nuevos 994332 
+10:21:37 nuevos 994270 994233 
+10:21:43 nuevos 994201 
+11:25:45 nuevos 996000 
+11:45:11 nuevos 996006 
+11:46:21 nuevos 996009 
+11:47:17 nuevos 996010 
+11:56:53 nuevos 996020 
+11:58:16 nuevos 996022 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+bin mono2 /tmp/mono2_noop
+reintenta re-1207-115713 ['mono2'] pasos devueltos: 1
+diag L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+marcas L-meta-994479 SIMULACRO_OK 9 | visto 10:21:13 | T busca 10:21:14 ; T compilado 10:21:22
+marcas L-meta-994557 SIMULACRO_OK 27 | visto 10:20:58 | T busca 10:21:00 ; T compilado 10:21:26
+marcas L-meta-994637 SIMULACRO_OK 42 | visto 10:20:37 | T busca 10:20:49 ; T compilado 10:21:29
+marcas L-meta-994456 SIMULACRO_OK 6 | visto 10:21:22 | T busca 10:21:24 ; T compilado 10:21:29
+marcas L-meta-994435 SIMULACRO_OK 11 | visto 10:21:25 | T busca 10:21:26 ; T compilado 10:21:35
+marcas L-meta-994365 SIMULACRO_OK 6 | visto 10:21:31 | T busca 10:21:31 ; T compilado 10:21:36
+marcas L-meta-994332 SIMULACRO_OK 8 | visto 10:21:34 | T busca 10:21:36 ; T compilado 10:21:42
+marcas L-meta-994233 SIMULACRO_OK 6 | visto 10:21:37 | T busca 10:21:38 ; T compilado 10:21:43
+marcas L-meta-994201 SIMULACRO_OK 7 | visto 10:21:43 | T busca 10:21:46 ; T compilado 10:21:52
+marcas L-meta-994418 SIMULACRO_OK 28 | visto 10:21:28 | T busca 10:21:28 ; T compilado 10:21:56
+marcas L-meta-994270 SIMULACRO_OK 18 | visto 10:21:37 | T busca 10:21:40 ; T compilado 10:21:57
+marcas L-meta-994611 SIMULACRO_OK 68 | visto 10:20:46 | T busca 10:20:51 ; T compilado 10:21:59
+marcas L-meta-994523 SIMULACRO_OK 52 | visto 10:21:04 | T busca 10:21:15 ; T compilado 10:22:07
+marcas L-meta-996000 NO_APARECE_EN_LISTA 1218 | visto 11:25:45 | T busca 11:25:48 ; T compilado 11:25:57
+prs_rec cache 12 PR; refrescada hace 97 s; cubre 18097 s
+tok_app si, le quedan 1451 s
+pr_abiertas: lee con la App instalado
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+fallo L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.5 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 35358
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 35359
+11:59:56 caliente: paquete d4022b7a7721 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount mono2
+12:00:29 nuevos 996029 996028 996027 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+bin mono2 /tmp/mono2_noop
+diag L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+marcas L-meta-994233 SIMULACRO_OK 6 | visto 10:21:37 | T busca 10:21:38 ; T compilado 10:21:43
+marcas L-meta-994201 SIMULACRO_OK 7 | visto 10:21:43 | T busca 10:21:46 ; T compilado 10:21:52
+marcas L-meta-994418 SIMULACRO_OK 28 | visto 10:21:28 | T busca 10:21:28 ; T compilado 10:21:56
+marcas L-meta-994270 SIMULACRO_OK 18 | visto 10:21:37 | T busca 10:21:40 ; T compilado 10:21:57
+marcas L-meta-994611 SIMULACRO_OK 68 | visto 10:20:46 | T busca 10:20:51 ; T compilado 10:21:59
+marcas L-meta-994523 SIMULACRO_OK 52 | visto 10:21:04 | T busca 10:21:15 ; T compilado 10:22:07
+marcas L-meta-996000 NO_APARECE_EN_LISTA 1218 | visto 11:25:45 | T busca 11:25:48 ; T compilado 11:25:57
+marcas L-meta-996006 NO_APARECE_EN_LISTA 1217 | visto 11:45:11 | T busca 11:45:12 ; T compilado 11:45:21
+marcas L-meta-996009 NO_APARECE_EN_LISTA 1221 | visto 11:46:21 | T busca 11:46:22 ; T compilado 11:46:35
+marcas L-meta-996010 NO_APARECE_EN_LISTA 1221 | visto 11:47:17 | T busca 11:47:18 ; T compilado 11:47:32
+marcas L-meta-996020 NO_APARECE_EN_LISTA 1224 | visto 11:56:53 | T busca 11:56:55 ; T compilado 11:57:11
+marcas L-meta-996022 NO_APARECE_EN_LISTA 1211 | visto 11:58:16 | T busca 11:58:18 ; T compilado 11:58:22
+marcas L-meta-996029 NO_APARECE_EN_LISTA 1211 | visto 12:00:29 | T busca 12:00:31 ; T compilado 12:00:34
+marcas L-meta-996028 NO_APARECE_EN_LISTA 1215 | visto 12:00:29 | T busca 12:00:31 ; T compilado 12:00:38
+prs_rec cache 12 PR; refrescada hace 1239 s; cubre 19239 s
+tok_app si, le quedan 176 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+fallo L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 35358
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 35359
+12:21:10 caliente: paquete 408a76b0e183 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount mono2
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+bin mono2 /tmp/mono2_noop
+diag L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+marcas L-meta-994233 SIMULACRO_OK 6 | visto 10:21:37 | T busca 10:21:38 ; T compilado 10:21:43
+marcas L-meta-994201 SIMULACRO_OK 7 | visto 10:21:43 | T busca 10:21:46 ; T compilado 10:21:52
+marcas L-meta-994418 SIMULACRO_OK 28 | visto 10:21:28 | T busca 10:21:28 ; T compilado 10:21:56
+marcas L-meta-994270 SIMULACRO_OK 18 | visto 10:21:37 | T busca 10:21:40 ; T compilado 10:21:57
+marcas L-meta-994611 SIMULACRO_OK 68 | visto 10:20:46 | T busca 10:20:51 ; T compilado 10:21:59
+marcas L-meta-994523 SIMULACRO_OK 52 | visto 10:21:04 | T busca 10:21:15 ; T compilado 10:22:07
+marcas L-meta-996000 NO_APARECE_EN_LISTA 1218 | visto 11:25:45 | T busca 11:25:48 ; T compilado 11:25:57
+marcas L-meta-996006 NO_APARECE_EN_LISTA 1217 | visto 11:45:11 | T busca 11:45:12 ; T compilado 11:45:21
+marcas L-meta-996009 NO_APARECE_EN_LISTA 1221 | visto 11:46:21 | T busca 11:46:22 ; T compilado 11:46:35
+marcas L-meta-996010 NO_APARECE_EN_LISTA 1221 | visto 11:47:17 | T busca 11:47:18 ; T compilado 11:47:32
+marcas L-meta-996020 NO_APARECE_EN_LISTA 1224 | visto 11:56:53 | T busca 11:56:55 ; T compilado 11:57:11
+marcas L-meta-996022 NO_APARECE_EN_LISTA 1211 | visto 11:58:16 | T busca 11:58:18 ; T compilado 11:58:22
+marcas L-meta-996029 NO_APARECE_EN_LISTA 1211 | visto 12:00:29 | T busca 12:00:31 ; T compilado 12:00:34
+marcas L-meta-996028 NO_APARECE_EN_LISTA 1215 | visto 12:00:29 | T busca 12:00:31 ; T compilado 12:00:38
+prs_rec cache 12 PR; refrescada hace 1420 s; cubre 19420 s
+tok_app si, le quedan -4 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+fallo L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 1.1 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 35358
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 35359
+12:24:11 caliente: paquete 132a809b2185 valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount mono2
+12:25:12 nuevos 994975 990300 990273 990257 990226 990198 
+12:25:20 nuevos 990157 990148 
+12:25:24 nuevos 990109 
+12:25:31 nuevos 991018 
+12:25:34 nuevos 990999 990969 
+12:25:39 nuevos 990933 990914 
+12:25:42 nuevos 990899 
+12:25:45 nuevos 990885 
+12:25:47 nuevos 990857 
+12:25:52 nuevos 991597 991575 991548 
+12:25:55 nuevos 991527 
+12:25:57 nuevos 991492 991475 
+12:26:05 nuevos 991443 
+12:26:29 nuevos 991430 
+12:26:34 nuevos 991416 991397 991367 
+12:26:37 nuevos 991349 
+12:26:39 nuevos 991324 
+12:26:42 nuevos 991302 
+12:26:45 nuevos 991290 
+12:26:51 nuevos 991272 
+12:27:05 nuevos 991252 
+12:27:17 nuevos 991236 991210 991193 
+12:27:25 nuevos 991176 
+12:27:31 nuevos 991152 
+12:27:33 nuevos 991131 
+12:27:41 nuevos 991097 
+12:27:44 nuevos 991072 991048 
+12:27:47 nuevos 991031 
+12:27:49 nuevos 990830 
+12:27:55 nuevos 990809 
+12:28:03 nuevos 990792 
+12:28:25 nuevos 990754 
+12:28:33 nuevos 990741 990723 
+12:28:38 nuevos 990687 
+12:28:44 nuevos 990646 990625 
+12:28:49 nuevos 990596 990573 990558 
+12:28:55 nuevos 990542 
+12:28:58 nuevos 990533 990507 
+12:29:15 nuevos 990491 
+12:29:24 nuevos 990483 
+12:29:32 nuevos 990466 990449 990434 
+12:29:40 nuevos 990416 
+12:29:43 nuevos 990395 
+12:29:54 nuevos 990372 990337 
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+bin mono2 /tmp/mono2_noop
+diag L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-990109 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990109.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-990899 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990899.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-991236 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta991236.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+diag L-meta-990483 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990483.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module Mathlib doe ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+marcas L-meta-990533 SIMULACRO_OK 9 | visto 12:28:58 | T busca 12:29:02 ; T compilado 12:29:11
+marcas L-meta-990558 SIMULACRO_OK 32 | visto 12:28:49 | T busca 12:28:50 ; T compilado 12:29:21
+marcas L-meta-990483 NO_PASA_COMPROBACIONES 5 | visto 12:29:24 | T busca 12:29:26 ; T compilado 12:29:29
+marcas L-meta-990573 SIMULACRO_OK 39 | visto 12:28:49 | T busca 12:28:50 ; T compilado 12:29:29
+marcas L-meta-990542 SIMULACRO_OK 34 | visto 12:28:55 | T busca 12:28:58 ; T compilado 12:29:30
+marcas L-meta-990625 SIMULACRO_OK 35 | visto 12:28:44 | T busca 12:29:03 ; T compilado 12:29:37
+marcas L-meta-990449 SIMULACRO_OK 19 | visto 12:29:32 | T busca 12:29:33 ; T compilado 12:29:51
+marcas L-meta-990395 SIMULACRO_OK 9 | visto 12:29:43 | T busca 12:29:44 ; T compilado 12:29:52
+marcas L-meta-990507 SIMULACRO_OK 45 | visto 12:28:58 | T busca 12:29:11 ; T compilado 12:29:55
+marcas L-meta-990466 SIMULACRO_OK 27 | visto 12:29:32 | T busca 12:29:32 ; T compilado 12:29:58
+marcas L-meta-990372 SIMULACRO_OK 5 | visto 12:29:54 | T busca 12:29:55 ; T compilado 12:29:59
+marcas L-meta-990337 SIMULACRO_OK 10 | visto 12:29:54 | T busca 12:29:55 ; T compilado 12:30:03
+marcas L-meta-990491 SIMULACRO_OK 60 | visto 12:29:15 | T busca 12:29:20 ; T compilado 12:30:20
+marcas L-meta-990434 SIMULACRO_OK 47 | visto 12:29:32 | T busca 12:29:44 ; T compilado 12:30:29
+prs_rec cache 18 PR; refrescada hace 11813 s; cubre 29813 s
+tok_app si, le quedan -8596 s
+pr_abiertas: App ya estaba
+selecciona: reparto por hash ya estaba
+rol: ya estaba s0
+fallo L-meta-990483 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990483.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-991236 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta991236.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-990899 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990899.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-990109 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta990109.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-994597 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994597.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+fallo L-meta-994170 NO_PASA_COMPROBACIONES | PEqualNP/Outside/TmpEmeta994170.lean:1:0: error: object file '/opt/pq/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean' of module M ## rc 1 ## EJES_RAROS ## reglas_mesa {'a_comandos': True, 'd_atributos': True, 'd_opciones': True, 'numeral20': True, 'e_instancia': True} ## formato [True, True, True, True, True, True, True, True, True, True, True, True, True] ## REGLAS_MESA OK ## NO_PASA_COMPROBACIONES
+toma: envoltorio ya estaba
+toma prueba: PRUEBA_OK a los 0.6 s
+selecciona: reservadas primero ya estaba
+selecciona: aviso de fila reservada perdida ya estaba
+selecciona: solo filas libres ya estaba
+selecciona: reservadas se rehacen ya estaba
+selecciona: aviso de ola ya estaba
+selecciona: huecos para reservadas ya estaba
+selecciona: holgura sin regla de 60 s ya estaba
+funde_avisos: ya estaba 35358
+selecciona: carriles sin reserva ya estaba
+via_r: ya estaba 35359
+15:46:48 caliente: paquete fea96f26001f valor_tnr valor_activa b2hull tablaN2 negrep2 onenot8 mono8 lado9 lado7 sideneg sideneg2 valor8 valor6g lit3 dos_salidas antimono8 mono9 mono7nn onenot6 subcubo sideneg6 halla6 prof6 testigo6 dosnot6 suelo36 unonot6 listacol mis8b2 mis8lb mis_andcount mono2
+18:02:47 caliente: reparto 0/4
+18:05:51 caliente: reparto 0/5
+18:21:35 nuevos 991821 991784 991764 991738 991720 991691 
+18:21:43 nuevos 991655 991628 
+18:21:58 nuevos 992450 992429 992382 992348 992314 992301 
+18:22:09 nuevos 992285 
+18:22:29 nuevos 992257 992236 992225 
+18:22:35 nuevos 992213 992189 
+18:22:40 nuevos 992176 992132 
+18:22:43 nuevos 992120 
+18:22:59 nuevos 992081 992069 
+18:23:13 nuevos 992049 
+18:23:16 nuevos 992022 992001 
+18:23:19 nuevos 991966 991947 
+18:23:22 nuevos 991925 
+18:23:33 nuevos 991907 
+18:23:36 nuevos 991875 
+18:23:41 nuevos 991844 
+18:29:12 caliente: reparto 0/4
+18:29:13 nuevos 992409 992373 992346 992312 992306 992304 
+18:29:46 nuevos 992283 992262 992243 992229 
+18:29:54 nuevos 992222 992215 
+18:29:57 nuevos 992179 992164 992139 
+18:29:59 nuevos 992130 992124 
+18:30:20 nuevos 992094 992068 
+18:30:28 nuevos 992056 
+18:30:31 nuevos 992037 992016 
+18:30:34 nuevos 991973 991950 991938 
+18:30:37 nuevos 991931 
+18:30:45 nuevos 991910 
+18:30:48 nuevos 991906 
+18:30:50 nuevos 991904 
+18:30:53 nuevos 991793 
+18:30:56 nuevos 991739 
+18:31:03 nuevos 991732 991637 
+18:57:37 caliente: reparto 0/5
+19:02:48 nuevos 992655 992637 992607 992583 992551 992522 
+19:02:56 nuevos 992486 992478 
+19:03:15 nuevos 993202 993180 993157 993148 993130 993113 
+19:03:18 nuevos 993106 
+19:03:39 nuevos 993085 
+19:03:45 nuevos 993056 
+19:03:48 nuevos 993039 
+19:03:51 nuevos 993011 
+19:03:54 nuevos 992997 
+19:03:57 nuevos 992983 992967 
+19:03:59 nuevos 992949 
+19:04:15 nuevos 992937 
+19:04:18 nuevos 992904 
+19:04:28 nuevos 992879 992861 992838 
+19:04:34 nuevos 992824 
+19:04:45 nuevos 992793 
+19:04:48 nuevos 992777 
+19:04:51 nuevos 992761 
+19:04:59 nuevos 992724 992683 
+21:02:16 caliente: reparto 0/4
+
+== 21:02:39 RES
+      8 NO_APARECE_EN_LISTA
+     12 NO_PASA_COMPROBACIONES
+    178 SIMULACRO_OK
+L-meta-992949	SIMULACRO_OK	11
+L-meta-992967	SIMULACRO_OK	29
+L-meta-992983	SIMULACRO_OK	30
+L-meta-992997	SIMULACRO_OK	33
+L-meta-992879	NO_PASA_COMPROBACIONES	4
+L-meta-993039	SIMULACRO_OK	34
+L-meta-992838	SIMULACRO_OK	20
+L-meta-992777	SIMULACRO_OK	8
+L-meta-992861	SIMULACRO_OK	28
+L-meta-992761	SIMULACRO_OK	6
+L-meta-992937	SIMULACRO_OK	37
+L-meta-992724	SIMULACRO_OK	11
+L-meta-992683	SIMULACRO_OK	21
+L-meta-992904	SIMULACRO_OK	58
+L-meta-992824	SIMULACRO_OK	43
+== PUSH_ERR
+== GEN
+      5 AssertionErr
+      1 STATUS NO be
+      2 STATUS NO id
+      5 STATUS NO un
+     11 STATUS OK 19
+      7 STATUS OK 99
+      6 STATUS OK K=
+      7 STATUS OK L_
+      6 STATUS OK M=
+     62 STATUS OK V=
+      5 STATUS OK b=
+      6 STATUS OK do
+      7 STATUS OK id
+      4 STATUS OK li
+      6 STATUS OK m=
+     15 STATUS OK mi
+      6 STATUS OK mo
+     15 STATUS OK n=
+      5 STATUS OK ne
+      8 STATUS OK pr
+      4 STATUS OK si
+      6 STATUS OK su
+      7 STATUS OK te
+      5 STATUS OK un
+19:04:46	992824	STATUS OK V=11 mono7nn	12
+19:04:48	992777	STATUS OK L_meta_992777 POS S=3<=3 bytes=9063 mis_andcount	0
+19:04:51	992761	STATUS OK mis8lb2 L-meta-992761 N=3 mis=10 modo=pig bytes=10562 /pq/trabajo/gen/L_meta_992761.lean mis8b2	0
+19:04:59	992724	STATUS OK mis8lb2 L-meta-992724 N=3 mis=7 modo=abs nodos=32519 bytes=36995 /pq/trabajo/gen/L_meta_992724.lean mis8b2	0
+19:04:59	992683	STATUS OK neg L_meta_992683 mode=nonmono_fnot nodes=8 bytes=219594 t=0.10s -> /pq/trabajo/gen/L_meta_992683.lean lit3	0
