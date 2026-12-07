@@ -1,0 +1,136 @@
+upstream 4db4bf9514 Land 59 proofs (record-first archive); toolchain leanprover/lean4:v4.36.0
+node v22.11.0
+secreto fork_push_token
+secreto pr upstream_pr_token
+modo envio
+paralelo 6 (memoria 30 GB); preparado en 11 s
+bin valor_tnr /tmp/tnr_plan
+bin valor_tnr /tmp/tnr_valor
+bin valor_activa /tmp/activa_noop
+bin valor_activa /tmp/activa6_sup
+bin b2hull /tmp/b2hull_noop
+bin tablaN2 /tmp/tablaN2_eng
+bin tablaN2 /tmp/tablaN2_mono
+bin negrep2 /tmp/negrep2_ls5
+bin onenot8 /root/onenot8_neon/onenot8_plan
+bin onenot8 /root/onenot8_neon/find_witness
+bin mono8 /tmp/fnot256_m8
+bin lado9 /tmp/lado9_fast_bin
+bin lado7 /tmp/lado7_fast_bin
+bin sideneg /tmp/side_rfz
+bin sideneg2 /tmp/side_rfz2
+bin valor8 /root/v8_valor8/fnot256_plan
+bin valor8 /root/v8_neon/dag8_plan
+bin valor6g /root/v6g_bin_lib_b/valor6g_plan
+bin valor6g /tmp/rfz6_plan
+bin lit3 /tmp/lit3_plan
+bin dos_salidas /tmp/dos_salidas_bin
+bin antimono8 /tmp/fnot256_m8
+bin mono9 /tmp/fnot512_m9
+bin mono7nn /tmp/fnot128_nonot_plan
+bin onenot6 /tmp/onenot6_sup
+bin onenot6 /tmp/onenot6_lb
+bin subcubo /tmp/subcubo_solver
+bin sideneg6 /tmp/dag36_plan_sn6
+bin sideneg6 /tmp/sn6_onenot6_lb
+bin halla6 /tmp/halla6_sup
+bin prof6 /tmp/prof6_noop
+bin testigo6 /tmp/testigo6_noop
+bin dosnot6 /tmp/dosnot6_noop
+bin suelo36 /tmp/suelo36_plan
+bin unonot6 /tmp/unonot6_noop
+bin listacol /tmp/listacol_noop
+bin mis8b2 /tmp/mis8b2_noop
+bin mis8lb /tmp/mis8lb_noop
+bin mis_andcount /tmp/mis_andcount_noop
+bin mono2 /tmp/mono2_noop
+reintenta re-1207-115713 ['mono2'] pasos devueltos: 0
+prs_rec cache: no existe todavia
+tok_app NO: no hay token de la App (prs_rec lee con la llave de Miguel)
+pr_abiertas: error [Errno 2] No such file or directory: '//pr_abiertas.py'
+selecciona: reparto por hash ya estaba
+rol: ya estaba s4
+18:22:21 toma: envoltorio de prs_mira instalado
+toma prueba: PRUEBA_OK a los 1.1 s
+18:22:22 selecciona: reservadas primero instalado
+18:22:22 selecciona: aviso de fila reservada perdida instalado
+18:22:22 selecciona: solo filas libres instalado
+18:22:22 selecciona: reservadas se rehacen instalado
+18:22:22 selecciona: aviso de ola instalado
+18:22:22 selecciona: huecos para reservadas instalado
+selecciona: holgura sin regla de 60 s ya estaba
+18:22:22 funde_avisos: arrancado 1286
+18:22:22 selecciona: carriles sin reserva instalado
+18:22:22 via_r: arrancado 1287
+precompila lanzado 1288
+vigia hasta 06:02:20
+18:22:26 nuevos 992470 992448 992425 992375 992346 992312 
+18:22:29 nuevos 992298 992284 
+18:22:31 nuevos 992254 992229 992222 992209 
+18:22:34 nuevos 992183 992164 992130 992117 
+18:22:36 nuevos 992079 992068 992046 
+18:22:39 nuevos 992016 991988 
+18:22:47 nuevos 991953 991945 991922 991906 
+18:22:49 nuevos 991873 991842 991809 991781 991749 
+18:22:52 nuevos 991735 991717 991690 
+18:22:55 nuevos 991646 
+18:29:28 caliente: reparto 4/4
+18:56:53 caliente: reparto 4/5
+19:02:50 nuevos 992653 992630 992603 992577 992540 992500 
+19:02:55 nuevos 992484 
+19:03:13 nuevos 993210 993197 993173 993156 993146 993128 
+19:03:16 nuevos 993112 993103 993083 
+19:03:18 nuevos 993055 993031 
+19:03:21 nuevos 993010 992990 992976 992966 992942 
+19:03:24 nuevos 992932 992900 
+19:03:26 nuevos 992873 992856 992837 
+19:03:29 nuevos 992821 992792 
+19:03:32 nuevos 992768 992756 992723 992680 
+
+== 19:07:40 RES
+     52 NO_PASA_COMPROBACIONES
+     12 SIMULACRO_NO_PASA
+L-meta-992976	NO_PASA_COMPROBACIONES	2
+L-meta-993010	NO_PASA_COMPROBACIONES	3
+L-meta-992966	NO_PASA_COMPROBACIONES	2
+L-meta-992900	NO_PASA_COMPROBACIONES	2
+L-meta-992942	NO_PASA_COMPROBACIONES	4
+L-meta-992856	NO_PASA_COMPROBACIONES	2
+L-meta-992873	NO_PASA_COMPROBACIONES	2
+L-meta-993055	NO_PASA_COMPROBACIONES	3
+L-meta-992932	SIMULACRO_NO_PASA	3
+L-meta-992792	NO_PASA_COMPROBACIONES	2
+L-meta-992837	NO_PASA_COMPROBACIONES	2
+L-meta-992768	NO_PASA_COMPROBACIONES	2
+L-meta-992680	NO_PASA_COMPROBACIONES	2
+L-meta-992756	NO_PASA_COMPROBACIONES	2
+L-meta-992723	NO_PASA_COMPROBACIONES	2
+== PUSH_ERR
+== GEN
+      2 AssertionErr
+      2 STATUS NO un
+      4 STATUS OK 19
+      2 STATUS OK 99
+      2 STATUS OK K=
+      2 STATUS OK L_
+      2 STATUS OK M=
+     20 STATUS OK V=
+      2 STATUS OK b=
+      2 STATUS OK do
+      2 STATUS OK id
+      2 STATUS OK li
+      2 STATUS OK m=
+      4 STATUS OK mi
+      2 STATUS OK mo
+      4 STATUS OK n=
+      2 STATUS OK ne
+      2 STATUS OK pr
+      2 STATUS OK si
+      2 STATUS OK su
+      2 STATUS OK te
+      2 STATUS OK un
+19:03:31	992837	STATUS OK V=11 mono7nn	5
+19:03:32	992680	STATUS OK listacol L-lib-992680 bytes=1881 /pq/trabajo/gen/L_meta_992680.lean listacol	0
+19:03:32	992768	STATUS OK mis8lb2 L-meta-992768 N=3 mis=10 modo=pig bytes=10562 /pq/trabajo/gen/L_meta_992768.lean mis8b2	0
+19:03:32	992756	STATUS OK mis8lb2 L-meta-992756 N=3 mis=7 modo=abs nodos=32519 bytes=36995 /pq/trabajo/gen/L_meta_992756.lean mis8b2	0
+19:03:32	992723	STATUS OK neg L_meta_992723 mode=nonmono_fnot nodes=8 bytes=219594 t=0.09s -> /pq/trabajo/gen/L_meta_992723.lean lit3	0
